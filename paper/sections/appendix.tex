@@ -1,0 +1,238 @@
+\section{Data Construction}\label{app:data}
+\setcounter{table}{0}\renewcommand{\thetable}{A\arabic{table}}
+\setcounter{figure}{0}\renewcommand{\thefigure}{A\arabic{figure}}
+
+\paragraph{Transparency.} The analyses were not pre-registered, and some data-construction decisions were made after preliminary estimates had been seen. Appendix Table~\ref{tab:datacheck} reports the estimates under the alternatives. I made every hand decision without reference to athletes' later careers. Separate AI sessions without access to the project files reviewed the documented data construction against public sources, and blindly re-coded a random sample of the hand-resolved cases; their reports and the agreement rates are in the replication materials.
+
+\paragraph{Sources.} Round-by-round results were compiled from the public competition results pages of World Athletics for each championship. Athlete career histories (season's bests by discipline and season, scoring-table points, and world-list positions) were compiled from public athlete profile pages. Results for the 1984, 1988, and 1992 Olympic Games were compiled from Olympedia, and the links between Olympedia and World Athletics identifiers from Wikidata. Advancement rules and qualification markers were compiled from the World Athletics Championships Statistics Handbook (Doha 2019 edition), Olympedia, and English-language Wikipedia event pages. The scripts in the replication materials (\texttt{01}--\texttt{38}) reproduce every step.
+
+\paragraph{The 1984, 1988, and 1992 Olympic Games.} The World Athletics results database does not hold round-by-round results for these Games. I therefore take their heat-by-heat results (places, times, and qualification marks) from Olympedia and process them exactly like the World Athletics results. As in World Athletics' own results, athletes whose results were later annulled enter with their original times.
+
+Olympedia does not carry World Athletics identifiers, so I link each athlete in three steps. First, for \NOlyWD{} of the \NOlyAll{} athletes, Wikidata records both the Olympedia and the World Athletics identifier. In \NOlyWDElse{} of these cases the World Athletics athlete also appears elsewhere in my championship data; the other \NOlyWDOnly{} ran at no other championship in my data but have a World Athletics profile. Second, I link \NOlyFuzzy{} athletes by fuzzy matching on name (Jaro--Winkler similarity), date of birth, sex, and country, allowing for the successor states of the Soviet Union, Czechoslovakia, Yugoslavia, and the two Germanys. Third, I link \NOlyHand{} athletes by hand. The remaining \NOlyUnlinked{} are not linked; they keep an Olympedia-based identifier, and their later championship counts are correctly zero.
+
+Every case in which Wikidata and fuzzy matching disagree is listed for review in the replication materials. In four of the five cases flagged as a possible duplicate profile, the athlete holds two World Athletics profiles; I use the profile that appears in my championship data and add the season's bests recorded under the second. In the fifth, World Athletics had conflated two athletes of the same name: the 1988 Olympian Paul Osland and a masters athlete who ran at the 2015 World Championships. I use Wikidata's link, the Olympian's own profile.
+
+\paragraph{Documenting advancement rules.} An athlete is coded as having advanced if she appears (including as a non-starter) in the next round of the same event. For every competition-by-event-by-round cell I document the rule ``first $k$ in each heat plus the $q$ fastest'' from three sources. (i) The World Athletics Championships Statistics Handbook (Doha 2019 edition) reprints every round of every World Championships from 1983 to 2017 under headings such as ``First round (First 3 \& 5 fastest to second round)''. Because the handbook's running heads are unreliable guides to the event and sex on a page, I link each handbook round to a World Athletics results cell by matching the winning times of its heats (at least two heat winners, or one heat winner when the stated rule also reproduces the number of advancers). (ii) Olympedia states a format for every Olympic round (``Top 2 in each heat and next 6 fastest advanced to the semi-finals'') and marks each qualifier Q or q. (iii) Wikipedia event pages state the rule for most rounds and mark qualifiers in their results tables. Each candidate rule is checked against the number of athletes observed in the next round; the documented rule is the most authoritative candidate that passes this check. Table~\ref{tab:rules} summarizes the result. The full table, with every source's rule, the number of advancers implied and observed, and a flag for every overruled source, is \texttt{data/clean/round\_rules\_documented.csv}; the cells flagged for hand verification are in \texttt{data/verification/hand\_check\_round\_rules.csv}. World Athletics' results pages carry no usable qualification markers, so the markers come from Olympedia and Wikipedia, and from the handbook's notes on protests and appeals (e.g., ``Cram advanced to semi-finals on protest''), which I use to code appeal advancements. Non-automatic advancers who were slower than a non-advancing, non-automatic finisher in the same round cannot have advanced on time; where no document records the decision, I presume them to be referee or jury advancements and exclude them.
+
+Of the \NRuleDoc{} documented cells, \NRuleTimeq{} include time-qualifying places and \NRulePlaceOnly{} do not; \NRulePlaceOnlyPF{} of the latter immediately precede a final. I verified \NRuleHV{} rules by hand against official results, start lists, and event reports. These are every cell in which no source gave a rule consistent with observed advancement, and every cell implicated in a disagreement between advancement and the documented rule (Section~\ref{sec:data}). Documentation matters: inferring the rule from advancement alone, as I did in an earlier version of the data, misclassifies whether a round had any time qualifiers in \NRuleInfWrong{} documented cells, largely because withdrawals and appeals mimic changes in the number of automatic places.
+
+\paragraph{Place within the heat.} For some championships (notably the 2004 Olympic Games), World Athletics reports each athlete's overall rank in the round rather than her place in the heat, and its places omit athletes whose results were later annulled. I therefore order each heat as it finished on the day: by time, with World Athletics' place (or the recovered original place) breaking ties within the same hundredth of a second.
+
+\paragraph{Athletes later disqualified for doping.} For athletes who advanced but whose results were later annulled, I recover the original mark from, in order, the Statistics Handbook (which prints, e.g., ``Johnson DQ (r10.8) (10.24)'', where the rule code distinguishes anti-doping annulments, r10.x, from in-race infractions, r16x--r17x), Olympedia (which keeps the annulled time in brackets with a note on the reason), and Wikipedia. Because a Handbook page can print the same round of more than one championship under the same heading, a Handbook mark that could belong to more than one championship is used only where it fits the athlete's heat. Where no source states the reason, I classify the case as an anti-doping annulment if the athlete's later rounds at the same championship are also annulled. The cases and recovered marks are listed in \texttt{data/verification/retroactive\_dq\_advancers.csv}. The same recovery applies to athletes who did not advance and whose results were later annulled for doping (Section~\ref{sec:data}; \texttt{retroactive\_dq\_nonadvancers.csv}). These athletes set cutoffs and places, but those whose own result was annulled are not observations, because the annulment also removes their later marks from their profiles (Section~\ref{sec:data}).
+
+\paragraph{Career histories.} World Athletics' own indoor indicator is never set in the profiles, but indoor marks carry ``(i)'' in the venue, and ``short track'' disciplines are indoor by definition. In the primary sample, every short-track mark and 99.6 percent of marks from meetings with indoor names carry the flag; the unflagged 60-meter and winter marks are outdoor races, mostly in the southern hemisphere. A few progressions list the same season's best twice; I keep one. Hand-timed marks appear only in events from 1500 meters up, where the scoring tables prescribe no conversion to electronic times \citep{wa2025scoring}; dropping them leaves the estimates unchanged.
+
+\input{tables/tab_round_rules.tex}
+
+\paragraph{The leave-one-out cutoff.} For each non-automatic finisher $i$ in round $r$, the cutoff $c_{-i}$ is the $n_r$-th fastest time among the other non-automatic finishers, where $n_r$ is the number of time-qualifying places. Athletes who did not finish, did not start, or were disqualified during the race have no time and are excluded; athletes whose results were later annulled enter with their original times (see above).
+
+\section{Additional Results}
+\setcounter{table}{0}\renewcommand{\thetable}{B\arabic{table}}
+\setcounter{figure}{0}\renewcommand{\thefigure}{B\arabic{figure}}
+% Figures first, then tables, each in the order the main text first cites them; \FloatBarrier keeps each in place.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.7\textwidth]{density_first_last.pdf}
+\caption{Distribution of the running variable, first versus last heat}\label{fig:density}
+\begin{minipage}{.9\textwidth}\footnotesize \textit{Notes:} Histograms of the margin relative to the leave-one-out qualifying time for non-automatic finishers in the first heat (top) and the last heat (bottom) of the round before the final. Bins are 0.1 percent wide.\end{minipage}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{placebo_cutoffs.pdf}
+\caption{Placebo cutoffs}\label{fig:placebo}
+\begin{minipage}{.95\textwidth}\footnotesize \textit{Notes:} Regression-discontinuity estimates at placebo cutoffs placed 0.5, 0.75, and 1 percent below (using only athletes below the true cutoff) and above (using only athletes above the true cutoff) the true cutoff, alongside the estimate at the true cutoff (filled marker). 95 percent robust bias-corrected confidence intervals.\end{minipage}
+\end{figure}
+\FloatBarrier
+
+\clearpage
+\begin{table}[htbp]\centering\scriptsize
+\caption{Data-construction checks}\label{tab:datacheck}
+\begin{threeparttable}
+\input{tables/tab_datacheck.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Regression-discontinuity estimates for the primary sample (top panel) and the secondary sample (bottom panel), with championships through 2022, as in Table~\ref{tab:main}: local linear, triangular kernel, MSE-optimal bandwidth, robust bias-corrected 95 percent confidence intervals. Most checks were recommended by a review of the documented data construction, carried out by separate AI sessions without access to the project files. Athletes whose results were later annulled set cutoffs and places in every row; the second row also counts them as observations. In the row in which annulled non-advancers' original times are not restored, athletes who did not advance and whose results were later annulled are left out of the cutoffs, as in the official results. The two baseline rows measure the pre-championship best without the focal race (earlier rounds of the championship still count) or with no round of the championship; they apply only to the change in best time. Because the profiles hold one season's best per season, the strictly pre-championship baseline omits season $t$ whenever that season's best came at or after the championship. Sanctioned athletes are those with a doping annulment in the championship data or a hand-checked name and country match in Wikipedia's list of doping cases in athletics or the Athletics Integrity Unit's list of ineligible persons (July 2026); they are dropped from the outcomes only. Hand-timed marks occur only in events from 1500 meters up. Presumed appeal advancers are non-automatic advancers slower than a non-advancing, non-automatic finisher, with no documentary record of a referee or jury decision; the check treats them as time qualifiers, in the cutoffs and as observations. Outcome-ordered ties are pairs that no source distinguishes and that I order by who advanced; none is in the primary sample. $^{*}p<0.10$, $^{**}p<0.05$, $^{***}p<0.01$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\begin{table}[htbp]\centering\small
+\caption{Composition of the primary sample, overall and within the bandwidth}\label{tab:comp}
+\begin{threeparttable}
+\input{tables/tab_composition.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Primary sample at championships from 1983 to 2022 (four seasons of follow-up). ``Within the bandwidth'' is the MSE-optimal bandwidth of the primary persistence estimate (\DescH{} percent of the qualifying time); ``above'' includes athletes exactly at the cutoff. The shares within the bandwidth are raw shares, not discontinuities at the cutoff. The year of the championship is balanced at the cutoff in a local linear regression-discontinuity estimate.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\begin{table}[htbp]\centering\scriptsize
+\caption{Covariate balance in alternative samples}\label{tab:balalt}
+\begin{threeparttable}
+\input{tables/tab_balance_alt.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} As in Table~\ref{tab:balance}, Panel~A. ``All championships'': the primary sample at championships from 1983 to 2025, including those without four seasons of follow-up (the first-stage sample). ``No prior global final'': athletes in the analytic sample who had not reached a global final, in any event, at an earlier championship. ``One random appearance'': one randomly chosen appearance per athlete instead of the first, at championships through 2022. Joint test as in Table~\ref{tab:balance}, at the bandwidth used there. $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$ (robust).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\begin{table}[htbp]\centering\small
+\caption{Sensitivity to the estimator}\label{tab:est}
+\begin{threeparttable}
+\input{tables/tab_estimators.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Average marginal effects of crossing the cutoff, evaluated at the cutoff, from models of the outcome on an indicator for being above the cutoff, the running variable, and their interaction, estimated within the MSE-optimal bandwidth with triangular kernel weights. Logit for binary outcomes and Poisson for counts (quasi-likelihood). Covariates: all pre-determined characteristics in Table~\ref{tab:balance} and age squared, with missing values set to zero and flagged by indicators. Heteroskedasticity-robust (HC1) standard errors in parentheses.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\begin{table}[htbp]\centering\scriptsize
+\caption{Alternative inference}\label{tab:inference}
+\begin{threeparttable}
+\input{tables/tab_inference.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Primary sample, as in Table~\ref{tab:main}. ``Robust'': conventional estimate and robust bias-corrected 95 percent confidence interval (Table~\ref{tab:main}). ``Clustered'': the same estimates with standard errors clustered by round (championship $\times$ event $\times$ sex $\times$ round) or by championship, at the primary bandwidths. ``Honest'': estimates and 95 percent confidence intervals of \citet{armstrong2020}, computed with \texttt{RDHonest}, which bound the worst-case bias of a local linear estimator given a bound $M$ on the second derivative of the conditional mean (H\"older class) and remain valid with a discrete running variable \citep{kolesar2018}. $M$ is set by the rule of thumb of \citet{armstrong2020}, or twice it; triangular kernel; bandwidth MSE-optimal for that bound. $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\begin{table}[htbp]\centering\small
+\caption{Bounds on the effect on the percent change in best time}\label{tab:lee}
+\begin{threeparttable}
+\input{tables/tab_lee.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Bounds in the spirit of \citet{lee2009}, applied locally at the cutoff. The outcome is the percent change from the pre-championship personal best to the best time in the event in $t+1$ to $t+4$ (positive = faster). This outcome is defined only for athletes who record a time in the event in that period. ``Share recording a time'' reports the intercepts, just below and just above the cutoff, of triangular-weighted local linear fits of an indicator for recording a time, estimated within the outcome's MSE-optimal bandwidth. Because these are intercepts of linear fits, they can exceed 100 percent. On the side with the higher share, the observed outcomes within the bandwidth are trimmed by the stated share, from the top or the bottom of their kernel-weighted distribution. The effect is then re-estimated on each trimmed sample at the same bandwidth. The 95 percent confidence interval runs from the lower robust bias-corrected limit for the lower bound to the upper limit for the upper bound \citep{imbens2004}. When very little is trimmed, the two trimmed estimates can cross because the sample changes slightly; I report them in ascending order. Subgroups are defined as in Table~\ref{tab:het}.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\clearpage
+{\scriptsize
+\input{tables/tab_robustness_full.tex}
+}
+\FloatBarrier
+
+\begin{table}[htbp]\centering\small
+\caption{Local randomization inference}\label{tab:locrand}
+\begin{threeparttable}
+\IfFileExists{tables/tab_locrand.tex}{\input{tables/tab_locrand.tex}}{}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Difference in means between athletes just above and just below the cutoff within symmetric windows, with permutation $p$-values (2,000 permutations) under the local randomization framework of \citet{cattaneo2015}.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\begin{table}[htbp]\centering\scriptsize
+\caption{Exploratory: heterogeneity by age, separately for women and men}\label{tab:hetcells}
+\begin{threeparttable}
+\input{tables/tab_het_sexage_cells.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} As in Table~\ref{tab:het}. Younger and older split at the sex-specific median age (\MedAgeW{} years for women, \MedAgeM{} for men). ``Records a time in the event'' is an indicator for recording any time in the event in $t+1$ to $t+4$, the condition for observing the percent change in best time. $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$ (robust).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\begin{table}[htbp]\centering\scriptsize
+\caption{Exploratory: heterogeneity by age, fixed age bands and pooled interaction models}\label{tab:hetrob}
+\begin{threeparttable}
+\input{tables/tab_het_sexage_rob.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Panel A: as in Table~\ref{tab:het}, splitting by age at the championship into fixed bands. Panel B: a single local linear model, estimated within the MSE-optimal bandwidth for the full primary sample with triangular kernel weights. The model regresses the outcome on an indicator for being above the cutoff, the running variable, the moderator, and all of their interactions. The coefficient reported is on the interaction of the above-cutoff indicator with the moderator: female; older (at or above the sex-specific median age); or age in years, centered at the sex-specific median. Heteroskedasticity-robust (HC1) standard errors, with conventional rather than bias-corrected inference. $N$ is the number of athletes within the bandwidth. $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\begin{table}[htbp]\centering\scriptsize
+\caption{Exploratory: heterogeneity by prior championship experience}\label{tab:hetexp}
+\begin{threeparttable}
+\input{tables/tab_het_exp.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} As in Table~\ref{tab:het}. Left panel: athletes who had or had not reached a global final, in any event, at an earlier championship in my data (1983 onward), so that qualifying here would be their first global final. Right panel: athletes who had or had not appeared at an earlier global championship. Finals and championships before 1983 are not observed; because there were no World Championships before 1983 and the 1980 and 1984 Olympic Games were boycotted, few athletes are likely to be misclassified. Romano--Wolf adjusted $p$-values for the differences by earlier global final, computed as in Table~\ref{tab:het}, are all \RWMinPExp{} or greater; the differences by earlier global championship are not part of the adjusted family. A pooled interaction model at the primary bandwidth gives the same conclusion: the $p$-values on the interaction of the above-cutoff indicator with having reached an earlier final are \HetIntPFPersistP{} (persistence), \HetIntPFImproveP{} (improvement), \HetIntPFPctP{} (change in best time), \HetIntPFGlobP{} (later global championships), and \HetIntPFFinalP{} (later global final). $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$ (robust).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\begin{table}[htbp]\centering\scriptsize
+\caption{Secondary analysis: advancing to the next round in earlier rounds}\label{tab:secondary}
+\begin{threeparttable}
+\input{tables/tab_secondary.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} As in Table~\ref{tab:main}, for first-heat, non-automatic finishers in first-round heats and quarterfinals. The treatment is advancement to the next round. The one estimate that reaches conventional significance (the change in scoring-table points among athletes who continue to compete, with covariates) is not significant without covariates.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\begin{table}[htbp]\centering\small
+\caption{Placings in the final}\label{tab:placings}
+\begin{threeparttable}
+\input{tables/tab_final_placings.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Places in the final, at championships from 1983 to 2022. ``Time qualifiers within the bandwidth'': athletes in the primary sample who reached the final as time qualifiers and finished within the MSE-optimal bandwidth of the primary persistence estimate. ``Automatic qualifiers, same rounds'': athletes in any heat of the same rounds who qualified by place. Mean place is among athletes who finished; ``Last'' and ``Bottom two'' are relative to the athletes who finished the final; athletes who did not finish or were disqualified count in the denominators of the shares. Finals in the longer events have more than eight starters.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier
+
+\clearpage
+\subsection{Exploratory analysis: the material rewards of advancing}\label{app:era}
+
+Reaching the next round bundles a signal of success with material rewards (Section~\ref{sec:setting}). I cannot observe those rewards directly, so I compare settings in which they plausibly differ. If material rewards drive the effect of advancing, the effect should be larger where the rewards are larger. If the effect instead reflects the experience of succeeding, there is less reason to expect a difference. These comparisons were not pre-specified, and I present them as exploratory.
+
+\paragraph{Era and round of qualification.} Material rewards have grown enormously as athletics moved from a semi-professional sport in the 1980s to a fully professional one. The World Championships have paid prize money since 1997, when individual winners received \$60,000 \citep{rowbottom2023}, and pay it only to the top eight in each final \citep{iaaf2003prize}. Sponsorship has since become far more widespread and more often tied to championship results. National performance funding now also uses ``top eight at a global championship'' as a criterion \citep{usatfopgold}. Advancing from an early round in the semi-professional era therefore carried little direct material return, whereas qualifying for a final in the professional era has carried the largest material return available to a marginal athlete.
+
+I compare four groups of first-heat athletes, each observed at their first appearance in the group:
+\begin{enumerate}
+  \item[(a)] those advancing from an early round in 1983--1991 (\NEraEarly{} athletes);
+  \item[(b)] those qualifying for a final in 1983--1991;
+  \item[(c)] those advancing from an early round in 2000--2025;
+  \item[(d)] those qualifying for a final from a semifinal in 2000--2025 (\NEraLate{} athletes).
+\end{enumerate}
+My focal contrast is (d) versus (a). Groups (b) and (c) complete the grid, so that era and round can be separated, if only roughly. The early era comprises the 1983, 1987, and 1991 World Championships and the 1984 and 1988 Olympic Games.
+
+Table~\ref{tab:era} reports the estimates. I find no evidence that the effect of advancing is larger where its material return is larger. For later global championships attended, the estimate is \EraEarlyGlob{} for (a) (95 percent confidence interval \EraEarlyGlobLo{} to \EraEarlyGlobHi{}) and \EraLateGlob{} for (d) (\EraLateGlobLo{} to \EraLateGlobHi{}); the difference is \EraDiffGlob{} (\EraDiffGlobLo{} to \EraDiffGlobHi{}; $p = \EraDiffGlobP$). For the share of available championships attended, the estimates for (a) and (d) are nearly identical (\EraEarlyShare{} versus \EraLateShare{}; difference \EraDiffShare{}, \EraDiffShareLo{} to \EraDiffShareHi{}). For competing at the next global championship and for reaching a later final, the difference changes sign. For persistence and improvement, the differences are positive but very imprecise. The intermediate groups (b) and (c) do not suggest that either era or round alone matters.
+
+These estimates are imprecise, especially in the early era, where few athletes fall near the cutoff. Era and round of qualification also differ in ways other than the material return to advancing:
+\begin{itemize}
+  \item The mix of events differs: the early-round sample includes long-distance events, which have no semifinals in the later era.
+  \item The championship calendar differs: the World Championships were held every four years until 1991.
+  \item The means below the cutoff differ, and so does the scope for later participation.
+  \item The rules governing entry to championships changed over the period.
+\end{itemize}
+
+\paragraph{Event type.} Finals from the 100 meters to the 800 meters are run in lanes, and \FinalEightShare{} percent of them in my data have exactly eight starters. Every finalist in these events therefore places in the top eight, which World Championships prize money \citep{iaaf2003prize} and many national funding schemes \citep{usatfopgold} reward. Finals from the 1500 meters up have \FinalDistMin{} or more starters (median \FinalDistMedian{}), so a marginal qualifier often finishes outside the top eight (Appendix Table~\ref{tab:placings}). If material rewards drive the effect, it should be larger in the shorter events. Table~\ref{tab:material}, Panel~A, reports separate estimates for the two groups of events in the primary sample. Persistence is higher after reaching a final in the shorter events, by \MatLanePersist{} seasons (95 percent confidence interval \MatLanePersistLo{} to \MatLanePersistHi{}; $p = \MatLanePersistP$). This difference, however, combines a positive estimate in one group with a negative estimate in the other, and neither is distinguishable from zero on its own. For the other four outcomes, the differences are small relative to their standard errors and change sign.
+
+\paragraph{Olympic Games and World Championships.} The Olympic Games paid no prize money in athletics during my period, so this comparison rests on a further assumption: that the greater exposure of an Olympic final, and the sponsor bonuses and national funding tied to Olympic results, translate into larger material rewards. The assumption is not innocuous: some national schemes reward fewer places in Olympic years, such as USA Track \& Field's Operation Gold, which pays for a top-eight finish at the World Championships but only for a medal at the Olympic Games \citep{usatfopgold}. If so, the effect of reaching the final should be larger at the Olympic Games. Table~\ref{tab:material}, Panel~B, shows the reverse for later participation: reaching an Olympic final is followed by fewer later global championships than reaching a World Championships final, by \MatOGGlob{} (\MatOGGlobLo{} to \MatOGGlobHi{}; $p = \MatOGGlobP$). This is the Olympic subsample discussed in Section~\ref{sec:robust}. For the other four outcomes, the differences are statistically indistinguishable from zero and change sign.
+
+\paragraph{Summary.} Across the three comparisons, the estimates are imprecise and their signs change across outcomes. \NMechSigFive{} of the \NMechDiff{} differences are significant at the 5 percent level, roughly what chance alone would produce, and those two point in opposite directions relative to a material channel. Each comparison is also confounded with other differences: the mix of events, the size of the field, the scope for later participation, and the calendar of championships. I therefore read these comparisons as noisy nulls that offer no support for the view that material rewards drive the effect of reaching the next round.
+
+\begin{table}[htbp]\centering\scriptsize
+\caption{Exploratory: the effect of advancing, by era and round of qualification}\label{tab:era}
+\begin{threeparttable}
+\input{tables/tab_het_era.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Local linear regression-discontinuity estimates for first-heat, non-automatic finishers, one observation per athlete (the athlete's first appearance in the column's sample). (a) Advancing from a first-round heat or quarterfinal to a later round other than the final, at the 1983, 1987, and 1991 World Championships and the 1984 and 1988 Olympic Games. (b) Qualifying for the final at the same championships. (c) Advancing from a first-round heat or quarterfinal, 2000--2025. (d) Qualifying for the final from a semifinal, 2000--2025. Outcomes measured over $t+1$ to $t+4$ use championships through 2022. Triangular kernel and MSE-optimal bandwidth; conventional point estimates, with robust bias-corrected 95 percent confidence intervals in brackets. Below the intervals: the mean just below the cutoff, and $N_{-}/N_{+}$ within the bandwidth. The last column is the difference (d) $-$ (a), with a confidence interval and significance marker from the bias-corrected estimates and robust standard errors of the two independent samples. $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$ (robust).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[htbp]\centering\scriptsize
+\caption{Exploratory: the effect of reaching the final, by event type and championship}\label{tab:material}
+\begin{threeparttable}
+\input{tables/tab_het_material.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Primary sample, championships from 1983 to 2022, as in Table~\ref{tab:het}. Panel~A splits the sample by event: 100 meters to 800 meters (including the hurdles), whose finals almost always have eight starters, and 1500 meters and up. Panel~B splits it by championship. Each subgroup is estimated with its own MSE-optimal bandwidth (triangular kernel); conventional point estimates, with robust bias-corrected 95 percent confidence intervals in brackets. Below the intervals: the mean just below the cutoff, and $N_{-}/N_{+}$ within the bandwidth. ``Difference'' columns report the difference between the subgroup estimates, with a confidence interval and significance marker from the bias-corrected estimates and robust standard errors (independent samples). ``Athletes'' is the subgroup's sample size for the first stage. $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$ (robust).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+\FloatBarrier

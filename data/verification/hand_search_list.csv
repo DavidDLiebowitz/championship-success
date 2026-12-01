@@ -1,0 +1,25 @@
+file,entry,cell,source,source_url,matters,status,priority
+hand_check_round_rules.csv,3+4,1987_WC_F_100H_H,verifier,"",TRUE,TO ADD (DL hand search),2: other
+hand_check_round_rules.csv,5+2,1987_WC_M_200_H,verifier,"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Delisa WALTON-FLOYD,1991_WC_F_800_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_check_round_rules.csv,3+7,1991_WC_M_200_H,verifier,"",TRUE,TO ADD (DL hand search),2: other
+hand_check_round_rules.csv,5+2,1997_WC_M_110H_H,verifier,"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Davidson EZINWA,1999_WC_M_100m_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Davidson EZINWA,1999_WC_M_100m_QF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Marion JONES,2001_WC_F_200_SF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Kelli WHITE,2001_WC_F_200_SF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Ramon CLAY,2001_WC_M_200_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Jerome YOUNG,2003_WC_M_400_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Yuliya CHIZHENKO,2007_WC_F_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Naman KEITA,2007_WC_M_400H_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Marcin LEWANDOWSKI,2009_WC_M_800_SF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_check_round_rules.csv,4+3,2011_WC_F_100H_H,verifier,"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Yekaterina SHARMINA,2011_WC_F_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Asli CAKIR ALPTEKIN,2011_WC_F_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Kalkidan GEZAHEGNE,2011_WC_F_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_check_round_rules.csv,3+3,2011_WC_M_110H_H,verifier (assumed),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Asli CAKIR ALPTEKIN,2012_OG_F_1500_SF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Svetlana KARAMASHEVA,2013_WC_F_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Olesya POVH,2016_OG_F_100m_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Richard DOUMA,2017_WC_M_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Sadik MIKHOU,2017_WC_M_1500_SF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other

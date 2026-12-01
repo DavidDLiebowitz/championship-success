@@ -1,0 +1,16 @@
+contrast,outcome,diff_bc,se_diff,ga,gb,t,p_unadj,p_rw,B
+Women minus men,final_later_h,-0.062492519489914,0.262651290452816,Het: Women,Het: Men,-0.237929611471452,0.811935688275506,1,999
+Women minus men,glob_h,-0.355320368596541,0.507823621321097,Het: Women,Het: Men,-0.699692479196181,0.48411937427646,0.997997997997998,999
+Women minus men,improve_h,-0.0733656389553685,0.255853974869191,Het: Women,Het: Men,-0.286748091339514,0.774305211540044,1,999
+Women minus men,pct_change_h,-0.184652557787387,1.25057486538615,Het: Women,Het: Men,-0.147654141225979,0.882615724825053,1,999
+Women minus men,persist_h,0.137298900215002,0.696149979114519,Het: Women,Het: Men,0.197226035098992,0.843650657670823,1,999
+Older minus younger,final_later_h,-0.370724568216078,0.244284755540185,Het: Older (at or above sex-specific median age),Het: Younger (below sex-specific median age),-1.51759190783845,0.129117308108507,0.744744744744745,999
+Older minus younger,glob_h,-0.777801586736702,0.497083315232381,Het: Older (at or above sex-specific median age),Het: Younger (below sex-specific median age),-1.56473082660819,0.117646037190905,0.732732732732733,999
+Older minus younger,improve_h,0.16312747180391,0.238139358551032,Het: Older (at or above sex-specific median age),Het: Younger (below sex-specific median age),0.685008445460109,0.493338591659952,0.997997997997998,999
+Older minus younger,pct_change_h,-1.81015483989678,1.11841909587445,Het: Older (at or above sex-specific median age),Het: Younger (below sex-specific median age),-1.61849421793132,0.105556131910143,0.70970970970971,999
+Older minus younger,persist_h,-1.05117800069671,0.602087044470457,Het: Older (at or above sex-specific median age),Het: Younger (below sex-specific median age),-1.74589041626237,0.0808299955197522,0.641641641641642,999
+Prior final minus first final,final_later_h,0.144003437438283,0.259638919283776,Het: Prior global final,Het: First global final,0.554629628853494,0.57914801869751,0.997997997997998,999
+Prior final minus first final,glob_h,0.108306223915256,0.545219696712141,Het: Prior global final,Het: First global final,0.198646939148346,0.842538933114975,1,999
+Prior final minus first final,improve_h,-0.0276700559704967,0.247746377410931,Het: Prior global final,Het: First global final,-0.111687025496244,0.911071567114394,1,999
+Prior final minus first final,pct_change_h,-1.48243116747218,1.12212905882296,Het: Prior global final,Het: First global final,-1.32108794065734,0.18647204356156,0.841841841841842,999
+Prior final minus first final,persist_h,-0.241652413948392,0.623599512849391,Het: Prior global final,Het: First global final,-0.387512191669647,0.698377060985561,1,999

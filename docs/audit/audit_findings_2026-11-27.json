@@ -1,0 +1,345 @@
+{
+  "overall_verdict": "Broadly sound, and better documented than most hand-built sports datasets. The source hierarchy is sensible; the leave-one-out running variable and annulled-mark restoration are well designed; and every checked tiebreak, round rule and recovered mark matched the public sources (16 of 18 checks confirmed, 2 inconclusive, none contradicted). Treatment assignment at the cutoff looks reliable for the primary sample. The main risks are on the outcome side, plus a few documentation gaps: (1) sanctioned athletes are kept as estimation observations, although their outcomes are truncated by bans in a way plausibly correlated with treatment; (2) the C1 linking order sends some 1984-1992 Olympians to broken WA placeholder profiles when Wikidata gives a working one, which produces most of the 69 'unretrievable' profiles; (3) scoring indoor marks on outdoor tables can move athlete-seasons across the 1,100-point floor, and the checkpoints are incomplete; (4) hand verification has a single coder, one date and uncited 'verifier' sources, and a few resolutions fit the rule to the observed outcome. None of these is a clear error that would overturn treatment coding. Each should get a targeted fix or a sensitivity check before publication.",
+  "steps": [
+    {
+      "id": "A1",
+      "verdict": "appropriate",
+      "severity": "low",
+      "assessment": "Calendar-window lookup is a sound way to get competition identifiers, and the URL pattern still works: the August 2013 window returns the Moscow World Championships (id 7003368, legacy iaafId 4873, which is also the media-server folder named in A8). Minor wording inconsistency: the step says Olympic Games 1996-2024, but n_championships = 31 only adds up (20 WC + 11 OG) if 1984-1992 (taken from Olympedia, A5) are counted.",
+      "recommendations": [
+        "State that 31 = 20 World Championships (1983-2025) + 11 Olympic Games (1984-2024), three of which come from Olympedia."
+      ]
+    },
+    {
+      "id": "A2",
+      "verdict": "appropriate_with_caveats",
+      "severity": "low",
+      "assessment": "The results URL pattern works, but the base page embeds only the first day's events (2013: men's 100 m, 800 m, women's 400 m, etc.); the day/event parameters the scraper used to reach the other events are not documented. Checked men's 100 m round 1 (Moscow 2013): places and times for Lemaitre, Zhang, Effah and Yamagata match the manifest's cases, and the fastest non-automatic times (Su 10.16, Adams 10.18, Dasaolu 10.20, then Effah/Yamagata 10.21) are consistent with the hand-verified 3+3 rule (case N20). WA's 'qualified' field was false or null for all 86 results on that page, so WA supplies no Q/q markers: everything downstream relies on rules, Wikipedia/Olympedia markers or the E1 presumption.",
+      "recommendations": [
+        "Document the exact per-event/per-day request parameters used by 02_scrape_championships.js.",
+        "State explicitly that WA page data carry no usable Q/q flags, since E1 depends on this."
+      ]
+    },
+    {
+      "id": "A3",
+      "verdict": "appropriate_with_caveats",
+      "severity": "low",
+      "assessment": "Using Wikipedia as a third-ranked validation source is reasonable, and its rule sentences matched the hand-verified rules in every sampled case (2016 OG W 100 m heats 2+8; 2020 OG M 400 m H heats 4+4). Caveat: Wikipedia's Q/q colouring is often derived by editors from who advanced, not from the official rule, so it is not independent of the outcome (e.g., 1991 WC M 1500 m heats colours Cram 'q' although he was slower than two non-advancers). Using Wikipedia markers to auto-verify rules (several 'auto: Wikipedia Q/q marks' cells) is therefore partly circular.",
+      "recommendations": [
+        "Treat Wikipedia Q/q colouring as outcome-derived; do not let it alone verify a rule where it conflicts with times."
+      ]
+    },
+    {
+      "id": "A4",
+      "verdict": "appropriate_with_caveats",
+      "severity": "low",
+      "assessment": "Olympedia is the right second source for Olympic formats and bracketed annulled marks. Spot check of results/65115 (1996 W 100 m H) confirms the round-1 format 'Top 4 in each heat and next 8 fastest' and Shekhodanova's bracketed [13.24]. The known format-text errors are real: six hand-verified cells overrule an Olympedia format (2008 W 1500, 2012 W 100, 2016 W 100/100H/400H, 2021 M 400H/800).",
+      "recommendations": [
+        "Report how many accepted 'Olympedia format' cells (352) were later contradicted, as an error-rate estimate for the cells that were not hand-checked."
+      ]
+    },
+    {
+      "id": "A5",
+      "verdict": "appropriate_with_caveats",
+      "severity": "low",
+      "assessment": "Converting Olympedia pages to the WA structure is a pragmatic way to add 1984-1992. Olympedia is a secondary compilation, and these Games are also the ones whose athletes most often lack clean WA identifiers (C1) and profiles (A7), so measurement error in both running variable and outcomes is concentrated in these three Games.",
+      "recommendations": [
+        "Run a sensitivity check that drops 1984-1992 Olympic rounds.",
+        "Where the LA84 official reports exist for 1984-1992, cross-check the times at the cutoff for the primary-sample rounds."
+      ]
+    },
+    {
+      "id": "A6",
+      "verdict": "appropriate_with_caveats",
+      "severity": "medium",
+      "assessment": "The handbook is the right top authority for World Championships rules, and linking handbook rounds to WA cells by heat-winner times is clever. But the 'weak link' (one heat winner matches plus the rule reproduces the advancer count) is permissive, and the manifest itself documents at least seven mislinked or wrong handbook rules (1987 W 400 H, 1993 M 1500 H, 1993 M 3000SC H, 1997 M 200 H, 1999 M 110H SF, 2003 M 1500 H '2+8', 2013 M 100 H, 2017 W 1500 H). All were caught only through J1 mismatches. Handbook cells are 516 of 1,091 (47 percent).",
+      "recommendations": [
+        "Report the strong/weak link split among the 516 handbook cells and hand-check a random sample of weak links that produced no mismatch."
+      ]
+    },
+    {
+      "id": "A7",
+      "verdict": "concern",
+      "severity": "medium",
+      "assessment": "Profiles load and contain the documented fields: three sampled profiles (Kenteris, McCormack, Xu) returned HTTP 200 with season-best progressions. Every entry has indoor=false, and indoor marks show only as '(i)' venues, as described. Problems: (1) 61 of the 69 open errors are WA identifiers with the prefix 01486/01487. These appear to be placeholder or duplicate profiles for historical athletes. The sampled one (Ruth Enang Mesode, 014872786) still returns HTTP 500 after a redirect, while the profile Wikidata gives (14550131) loads normally with 1980-1984 marks. So the missing data come from the C1 linking choice, not only from the server, and they are concentrated among 1984-1992 Olympians from small federations. (2) 29 of the 69 errors have only one logged attempt, so 'HTTP 500 on every attempt' says more than the log shows. (3) Deleting and re-requesting the 80 blank day-1 profiles was the right call, but the episode shows the scraper could save blank pages. Pages that parse but come back partly hydrated (no progression) would be saved as valid profiles with no marks, and would look like non-persistence. (4) Progressions contain duplicate season rows (e.g., Xu 100 m 2011 listed twice with different scores; Kenteris 200 m 1997 twice). (5) Counts: n_athletes_to_profile = 10,460, but saved + errors = 10,395 + 69 = 10,464 = n_athletes.",
+      "recommendations": [
+        "For profiles that fail, especially 01486/01487 placeholders, use the Wikidata WA identifier where one exists (as was done for Osland) and re-scrape.",
+        "Count saved profiles with zero study-event marks, cross-tab them against later championship appearances (which imply marks exist), and re-request any inconsistent ones.",
+        "Make 'every attempt' match the log (or retry the single-attempt errors) and reconcile 10,460 vs 10,464."
+      ]
+    },
+    {
+      "id": "A8",
+      "verdict": "appropriate_with_caveats",
+      "severity": "low",
+      "assessment": "Official PDFs are the right tiebreak source; the cited 2015 M 400 m H summary (folder 4875, RS4) prints 'BIB 693 - 0.371, BIB 222 - 0.372, BIB 773 - 0.380', exactly as recorded (case A3). The 2009 photo-finish measurement (case B2) is reasonable in principle but sits at the limit of the method. The two images have different time scales (heat 3 about 150 px per 0.1 s; heat 4 about 140 px per 0.1 s with a compressed, spliced axis), the cursor lines were placed by an operator, and the files are re-saved JPEGs. The 0.003 s gap claimed (11.637 vs 11.640) is about 4 pixels. Reproducing each finisher's official hundredth constrains a reading only to within 0.005 s, so it does not validate a 0.003 s ordering. The measured order also agrees with who advanced, so it does not change coding.",
+      "recommendations": [
+        "Label B2 as 'measured, unofficial' and treat it as an unresolved tie in the tie sensitivity check (it appears to be outside the primary sample: 2009 W 100 m heats precede quarter-finals)."
+      ]
+    },
+    {
+      "id": "A9",
+      "verdict": "appropriate",
+      "severity": "none",
+      "assessment": "The page-text API is a light, appropriate way to use the official reports. Confirmed case B4: 'Official Results 2004 page 169' ranks Tesarik 23rd (49.44 q) and El Idrissi 24th (49.44, no q).",
+      "recommendations": [
+        "Record the CONTENTdm pointer (e.g., 56059) for each cited page so checks need no search."
+      ]
+    },
+    {
+      "id": "B1",
+      "verdict": "appropriate_with_caveats",
+      "severity": "low",
+      "assessment": "Ordering within the hundredth by the place on the day, not WA's rank field, is correct. The exhibition rule removes the 19 masters runners correctly (9 W 400 m, 10 M 800 m, including the Paul George Osland who caused the C1 error). But 'finalist who did not run the preceding round' is keyed on the athlete identifier. It would also drop a real finalist whose identifier differs between rounds (duplicate profiles or name changes, C2), and it would miss an exhibition race whose runners did run an earlier round. The full-scan result (no other cases) is reassuring, but the rule is a proxy.",
+      "recommendations": [
+        "Identify exhibition races by WA's race label or a second 'Final' within the event, and keep the participation rule as a check, not as the definition."
+      ]
+    },
+    {
+      "id": "C1",
+      "verdict": "concern",
+      "severity": "medium",
+      "assessment": "The ordering (hand, Wikidata-in-data, fuzzy, Wikidata-other) is sensible, and Wikidata confirms the sampled links: Sally Hamilton-Fleming = 14350385 and Susan Morley = 14385129, despite 4- and 6-year DOB gaps in WA, and Paul Osland = 14173688 (the hand link). However, the Osland lesson has not been applied. Four other cases carry the same 'possible duplicate World Athletics profile' flag (Ruth Enang Mesode, Chen Wen-Xing, Adam Hassan Sakak, Miguel Vargas), and each keeps the fuzzy link to a 01487/01486 placeholder against Wikidata's identifier. Enang's placeholder is one of the 69 unretrievable profiles, while her Wikidata profile loads. Because rule (1) requires the Wikidata identifier to already be in the data, a placeholder created by WA beats a correct Wikidata link.",
+      "recommendations": [
+        "Resolve all four flagged duplicates by hand, as for Osland.",
+        "Give a Wikidata link precedence over a fuzzy match whenever the fuzzy target is a placeholder (01486/01487) or fails to load."
+      ]
+    },
+    {
+      "id": "C2",
+      "verdict": "appropriate_with_caveats",
+      "severity": "low",
+      "assessment": "Merging second profiles found through Wikidata and confirming name changes by date of birth is appropriate. The description is too thin to reproduce: it gives no count of merged profiles and no rule for conflicting season bests. extra_profile_slugs.csv is not in the manifest records.",
+      "recommendations": [
+        "Add the count and list of merged profiles and the merge rule (e.g., maximum per season) to the manifest."
+      ]
+    },
+    {
+      "id": "D1",
+      "verdict": "appropriate_with_caveats",
+      "severity": "medium",
+      "assessment": "Choosing the most authoritative documented rule that reproduces the observed advancer count is a good design, and much better than inferring rules from advancement. The +4/-2 tolerance is loose relative to typical time-place counts (2-8). The manifest shows it accepting wrong rules several times: 2008 W 1500 3+2 (implied 11 vs 12 observed), 2012 W 100 3+1 (22 vs 24), 2016 W 100 3+1 (25 vs 24), 2016 W 400H 3+4 (22 vs 24), 2021 M 800 3+3 (21 vs 24). Each was caught only because it produced J1 mismatches. Because any wrong q or k generally produces a J1 mismatch, the combined procedure is self-correcting. The tolerance is acceptable only with J1 behind it. Hand-rule spot checks: 3 of 3 confirmed against Wikipedia or Olympedia (2016 W 100 H 2+8; 2020 M 400H H 4+4; 1996 W 100H H 4+8). One hand cell is 'source not stated' (2021 M 400H) and one is coded 'as observed' against the documented rule (1991 M 1500 H, below).",
+      "recommendations": [
+        "Report rule results by tolerance band (exact, +1..+4, -1..-2), and re-run the main estimate on exact-match rounds only (1,024 of 1,091 cells).",
+        "Tighten the tolerance to the number of documented appeal/withdrawal cases in the cell, or require a second source when the match is not exact."
+      ]
+    },
+    {
+      "id": "E1",
+      "verdict": "appropriate_with_caveats",
+      "severity": "medium",
+      "assessment": "Excluding qR/qJ, replacement and rerun advancements from both the cutoff and the sample is standard and correct where they are documented; the hand-coded cases checked are well described. The presumption for missing markers is reasonable once the rule is right, but it is outcome-conditioned: only advancers can be removed. Its validity also depends on automatic places being correct, and those places are distorted by annulled results (cases 13-18, N5, N6, N11, N14, N16, N19) and by 7 unrecovered marks. Because WA supplies no Q/q flags (A2), the presumption may be doing much of the work. The manifest does not say how many of the 56 exclusions are documented and how many are presumed.",
+      "recommendations": [
+        "Split the 56 exclusions into documented (WA PDF / Wikipedia / Olympedia marker) vs presumed, and list the presumed ones.",
+        "Sensitivity: keep presumed (undocumented) exclusions as treated observations and estimate a fuzzy RD."
+      ]
+    },
+    {
+      "id": "E2",
+      "verdict": "appropriate",
+      "severity": "low",
+      "assessment": "A leave-one-out cutoff is the right construction for first-heat athletes who cannot observe later heats, and the percentage margin is a sensible running variable. Excluding DNF/DNS/in-race DQ (no time) is unavoidable; including later-annulled athletes' times in the cutoff is correct (they set the bar others faced). Treatment at x >= 0 with true ties coded as advancing matches the tie rule.",
+      "recommendations": [
+        "State how a running variable is computed for a three-way tie where ordering is partial (D4, D5), and confirm that both athletes 'behind' get the same x."
+      ]
+    },
+    {
+      "id": "F1",
+      "verdict": "appropriate_with_caveats",
+      "severity": "low",
+      "assessment": "The priority order is right, and Wikipedia/Olympedia rankings are used only for true ties where everyone advanced, where they are harmless. Ordering the 7 'assumed from outcome' pairs by who advanced is defensible as a last resort. It cannot bias later-career outcomes mechanically, because it uses only treatment, not Y. Its only effect is to impose a sharp design where the true assignment (thousandths, lot or jury) is unknown. It also places these athletes at x of about 0, where a triangular kernel gives them the most weight. Checks: B3 (2007 M 400 m H): Wikipedia ranks Benjamin (Q), Blackwood (q) and Swillims all =23 at 45.44 with no tiebreak. D5 (1991 M 400 m H): Wikipedia lists Dia Ba, Wallenlind and Demirev at 49.77 with no thousandths or overall rank. Neither page distinguishes the athletes beyond the outcome. Swillims and Dia Ba ran first heats, but these are round-1 heats followed by semi-finals, so they appear to enter only secondary samples. B7 is mislabelled: an official report marking only Tuffour q is documentary evidence, not 'assumed from outcome'.",
+      "recommendations": [
+        "Report a donut sensitivity check (drop |x| < 0.01 percent) and one that drops the seven outcome-ordered pairs plus B2.",
+        "Relabel B7 (and DQ10, whose 'official order' source is not cited) consistently."
+      ]
+    },
+    {
+      "id": "G1",
+      "verdict": "concern",
+      "severity": "high",
+      "assessment": "Restoring annulled marks so that cutoffs, places and automatic qualifiers reflect the race as run is correct and well executed: spot checks confirmed Montgomery 2001 (heat 9.92, semi-final 10.07) and Yanit/Galitskaya/Kondakova 2012 (12.70/12.89/13.10) on Wikipedia. Keeping the sanctioned athletes as estimation observations is a different decision, and it is risky. Their outcomes are mechanically affected by bans and by WA annulling their later marks (missing seasons look like non-persistence). Sample re-testing and investigations have concentrated on medallists and finalists, so the chance of a ban that truncates outcomes is plausibly higher for the treated, which biases persistence effects. Dropping whole rounds as the only sensitivity check also discards the clean athletes in those rounds. Internal issues: the reason is inferred from 'later rounds also annulled' for 63 records. Petr Svoboda (2015 M 110 m H heat 2) is 'unclassified' with no recovered mark although he advanced, which is unlikely to be doping. Many hand marks cite only 'verifier' although public sources exist.",
+      "recommendations": [
+        "Primary specification: keep sanctioned athletes' marks for cutoffs and places, but exclude them as observations (or report both). Replace the drop-the-round sensitivity check with this.",
+        "Resolve and document the Svoboda 2015 record and the 7 unrecovered marks; cite the public source for each 'verifier' mark."
+      ]
+    },
+    {
+      "id": "H1",
+      "verdict": "concern",
+      "severity": "medium",
+      "assessment": "Pre-championship covariates that exclude the race are correct, since including the race would put the running variable into a covariate and break the balance tests. Scoring checks against the WA profile scores are consistent with the checkpoints: McCormack 5000 m 15:31.26 is 1103 (checkpoint 1100 = 933.21 s), 10,000 m 32:32.45 is 1111, and Kenteris 200 m 20.76 is 1103 (1100 = 20.78). Scoring indoor marks on the outdoor tables is conservative for a floor, because it lowers indoor marks. But it can move athlete-seasons across 1,100: McCormack's 2013 1500 m best (4:13.96 indoor, 1116 on WA's short-track table) falls just below the 1,100 checkpoint (4:13.48) on the outdoor table. Indoor racing (and invitations to it) plausibly differs by finalist status, so the classification error may correlate with treatment, in an unknown direction. The text also contradicts itself: 'best outdoor mark' vs A7's decision to keep indoor marks. The checkpoints are incomplete: 78 of 84 expected rows; men's 100 m is absent; the 1,100 row is missing for women's 100 m and men's 110 m H. Hand-timed historical marks (e.g., 12.40 in 1980 on a sampled profile) would be scored as if electronic. Duplicate season rows need de-duplication.",
+      "recommendations": [
+        "Sensitivity checks: outdoor-only marks, and indoor marks scored with WA's own short-track points.",
+        "Fix the 'best outdoor mark' wording; complete the checkpoints (men's 100 m; 1,100 rows for sprints/hurdles, interpolated if no exact row exists); flag or adjust hand-timed marks."
+      ]
+    },
+    {
+      "id": "I1",
+      "verdict": "appropriate_with_caveats",
+      "severity": "low",
+      "assessment": "Sample definitions follow the design, and restricting outcomes to championships up to 2022 is right for four follow-up seasons. Including Paris 2024 in design checks (first stage, density, balance) while excluding it from estimation is inconsistent, given that its repechage and place-only rounds were the reason for excluding it.",
+      "recommendations": [
+        "Run the design checks on the estimation universe (exclude Paris 2024) or report both."
+      ]
+    },
+    {
+      "id": "J1",
+      "verdict": "concern",
+      "severity": "medium",
+      "assessment": "Checking every athlete-round against rule and cutoff is the strongest validation in the pipeline. The 75 logged resolutions are specific enough to follow, and the ones checked against public pages hold up (N9, N15, N20, N23, N25). Weaknesses: (1) 'zero mismatches' is the residual after resolution, not an independent validation; (2) one person did everything, and all 75 entries carry the same date (2026-11-25), so no second coder and no time trail; (3) many entries cite only 'verifier' or '(Wikipedia)' without URL or page; (4) several resolutions fit the rule to the outcome, which the manifest elsewhere rejects: N30, N31 (assumed 0.001 tie, flagged), N35, and N36/1991 M 1500 m heats. In N36, Wikipedia's table colours Cram as a seventh time qualifier, not as an appeal, and the manifest cites no source for the appeal; (5) several decisions are dated 2026-11-27, at the end of the build (outcome-based tie ordering, indoor marks, profile deletion), and the manifest does not say whether results had been seen.",
+      "recommendations": [
+        "Have a second person independently re-resolve a random 20 of the 75 cases plus all 'ASSUMPTION' cases, and report agreement.",
+        "Add a source URL/page to every hand entry and a separate date for each decision.",
+        "State whether the 2026-11-27 decisions were made before any outcome estimates were seen."
+      ]
+    }
+  ],
+  "spot_checks": [
+    {
+      "step": "A1",
+      "record": "calendar window Aug 2013",
+      "request": "https://worldathletics.org/competition/calendar-results?startDate=2013-08-01&endDate=2013-08-31&offset=0",
+      "expected": "Moscow 2013 World Championships listed with an identifier",
+      "found": "HTTP 200; 'IAAF World Championships', Luzhniki Stadion, id 7003368, iaafId 4873 (= media folder in A8)",
+      "result": "confirmed"
+    },
+    {
+      "step": "A2",
+      "record": "Moscow 2013 results page; cases A4/N20 (M 100 m)",
+      "request": "https://worldathletics.org/competition/calendar-results/results/7003368",
+      "expected": "Round-by-round results with places, marks and athlete IDs",
+      "found": "HTTP 200, but only day-1 events are embedded; M 100 m R1: Effah 5th h3 10.21, Yamagata 4th h7 10.21, fastest non-automatic 10.16/10.18/10.20, which fits 3+3 (N20); 'qualified' flag false/null for all 86 results",
+      "result": "confirmed"
+    },
+    {
+      "step": "F1 / A8",
+      "record": "hand_tiebreaks case A3 (2015 WC M 400 m H heats)",
+      "request": "https://media.aws.iaaf.org/competitiondocuments/pdf/4875/AT-400H-M-h----.RS4.pdf",
+      "expected": "Photo-finish note BIB 693 0.371, BIB 222 0.372, BIB 773 0.380",
+      "found": "Exactly as expected on page 3; bib 693 = Haron Koech, 222 = Bultheel, 773 = Ukaoma",
+      "result": "confirmed"
+    },
+    {
+      "step": "F1 / A9",
+      "record": "hand_tiebreaks case B4 (2004 OG M 400 m H heats)",
+      "request": "https://digital.la84.org/digital/bl/dmwebservices/index.php?q=dmQuery/p17103coll8/CISOSEARCHALL^Tesarik%20Idrissi^all^and/title/title/40/1/0/0/0/0/json ; ...dmGetItemInfo/p17103coll8/56059/json",
+      "expected": "Official Results 2004 p.169: Tesarik rank 23, El Idrissi rank 24",
+      "found": "'23 1519 TESARIK Stepan CZE ... 49.44 q', '24 3046 EL IDRISSI Cedric SUI ... 49.44' (no q)",
+      "result": "confirmed"
+    },
+    {
+      "step": "F1",
+      "record": "hand_tiebreaks case B3 (2007 WC M 400 m heats), assumed from outcome",
+      "request": "https://en.wikipedia.org/w/api.php?action=parse&page=2007 World Championships in Athletics – Men's 400 metres&prop=wikitext",
+      "expected": "No public source distinguishes Blackwood and Swillims",
+      "found": "Benjamin (Q), Blackwood (q), Swillims all ranked =23 at 45.44; no thousandths or official order",
+      "result": "confirmed"
+    },
+    {
+      "step": "F1",
+      "record": "hand_tiebreaks case D5 (1991 WC M 400 m H heats), assumed from outcome",
+      "request": "https://en.wikipedia.org/w/api.php?action=parse&page=1991 World Championships in Athletics – Men's 400 metres hurdles&prop=wikitext",
+      "expected": "No public source distinguishes Wallenlind, Dia Ba, Demirev",
+      "found": "All three at 49.77 (Dia Ba 4th h1, Wallenlind 4th h2 coloured q, Demirev 3rd h4); no thousandths or overall rank",
+      "result": "confirmed"
+    },
+    {
+      "step": "A8",
+      "record": "case B2 (2009 WC W 100 m heats 3 and 4), measured thousandths",
+      "request": "https://media.aws.iaaf.org/competitiondocuments/photofinish/3658/W_100_H_3.jpg ; .../W_100_H_4.jpg",
+      "expected": "Images with cursor lines and time scale permitting a 0.003 s distinction",
+      "found": "Images load (1697x1224 JPEG). Scale about 0.00067 s/px (h3) and 0.00071 s/px with a spliced axis (h4); operator cursor lines; the 0.003 s gap is about 4 px. The method is plausible, but the validation does not establish 0.003 s precision",
+      "result": "inconclusive"
+    },
+    {
+      "step": "D1",
+      "record": "hand_verified_round_rules 2016 OG W 100 m heats (2+8; case N15)",
+      "request": "https://en.wikipedia.org/w/api.php?action=parse&page=Athletics at the 2016 Summer Olympics – Women's 100 metres&prop=wikitext",
+      "expected": "first 2 + 8 fastest; Bingham 11.41, Baptiste 11.42 outside",
+      "found": "'Qualification rule: first 2 of each heat (Q) plus the 8 fastest times (q)'; Bingham 11.41, Baptiste 11.42 without q",
+      "result": "confirmed"
+    },
+    {
+      "step": "D1",
+      "record": "hand_verified_round_rules 2021 OG M 400 m H heats (4+4; case N9; source not stated)",
+      "request": "https://en.wikipedia.org/w/api.php?action=parse&page=Athletics at the 2020 Summer Olympics – Men's 400 metres hurdles&prop=wikitext",
+      "expected": "first 4 + 4 fastest; Smidt Q, Muller q 49.59, Vaillant q 49.23",
+      "found": "Rule sentence 4+4; Smidt 49.55 Q, Muller 49.59 q, Vaillant 49.23 q",
+      "result": "confirmed"
+    },
+    {
+      "step": "D1 / A4",
+      "record": "hand_verified_round_rules 1996 OG W 100 m H heats (4+8) and DQ10 Shekhodanova 13.24",
+      "request": "https://www.olympedia.org/results/65115",
+      "expected": "Format 'Top 4 + next 8'; Shekhodanova bracketed 13.24",
+      "found": "Format confirmed; 'DQ Nataliya Shekhodanova [13.24]'; Agyepong 13.24 ranked 32nd without q. The order of the two 13.24s (6th vs 7th) is not shown on Olympedia",
+      "result": "confirmed"
+    },
+    {
+      "step": "D1 / J1",
+      "record": "hand_verified_round_rules 1991 WC M 1500 m heats (coded 6+6 'as observed'; case N36)",
+      "request": "https://en.wikipedia.org/w/api.php?action=parse&page=1991 World Championships in Athletics – Men's 1500 metres&prop=wikitext",
+      "expected": "Some public support for Cram advancing on appeal",
+      "found": "Wikipedia colours seven time qualifiers including Cram (3:44.69) and leaves out Roba (3:42.76) and Ozturk (3:42.86); no mention of an appeal. The manifest's appeal assumption is uncited",
+      "result": "inconclusive"
+    },
+    {
+      "step": "G1",
+      "record": "hand_recovered_marks Tim Montgomery 2001 WC M 100 m (heat 10 9.92; SF2 10.07)",
+      "request": "https://en.wikipedia.org/w/api.php?action=parse&page=2001 World Championships in Athletics – Men's 100 metres&prop=wikitext",
+      "expected": "Struck-through 9.92 (heat 10) and 10.07 (semi-final)",
+      "found": "Heat 10: struck 9.92 (DQ); semi-final: struck 10.07 (DQ)",
+      "result": "confirmed"
+    },
+    {
+      "step": "G1",
+      "record": "hand_recovered_marks 2012 OG W 100 m H heats: Yanit 12.70, Galitskaya 12.89, Kondakova 13.10 (case N25)",
+      "request": "https://en.wikipedia.org/w/api.php?action=parse&page=Athletics at the 2012 Summer Olympics – Women's 100 metres hurdles&prop=wikitext",
+      "expected": "Struck marks 12.70 (Q), 12.89 (Q), 13.10 (q); Tomic 13.10",
+      "found": "Yanit 12.70 Q, Galitskaya 12.89 Q (heat 4), Kondakova 13.10 q (heat 6), Tomic 13.10 5th heat 1; no tiebreak for Kondakova/Tomic shown",
+      "result": "confirmed"
+    },
+    {
+      "step": "C1",
+      "record": "olympedia_link_review / hand_olympedia_links (8 Olympedia IDs)",
+      "request": "https://query.wikidata.org/sparql (one query: P8286 in {64516,68736,66602,66203,75716,76842,66704,72795} -> P1146)",
+      "expected": "Wikidata WA IDs equal the linked IDs",
+      "found": "Confirmed: Hamilton-Fleming 14350385, Morley 14385129, Osland 14173688 (hand link). Disagreements: Enang 14550131 (data 014872786), Sakak 14555198 (014871310), Chen 14549654 (14560201), Vargas 14555258 (14560208). Korir has no WA ID on Wikidata (hand link)",
+      "result": "confirmed"
+    },
+    {
+      "step": "A7",
+      "record": "profile_sample greece/konstantinos-kenteris-14195223",
+      "request": "https://worldathletics.org/athletes/greece/konstantinos-kenteris-14195223",
+      "expected": "Page loads with season bests; indoor flagged only by '(i)'",
+      "found": "HTTP 200; progressions for 100/200/400 m; 400 m 1996 46.94 (i) inside the outdoor 400 m progression; indoor=false everywhere; 200 m 1997 listed twice",
+      "result": "confirmed"
+    },
+    {
+      "step": "A7 / H1",
+      "record": "profile_sample ireland/fionnuala-mccormack-14283143",
+      "request": "https://worldathletics.org/athletes/ireland/fionnuala-mccormack-14283143",
+      "expected": "Page loads with season bests; scores consistent with checkpoints",
+      "found": "HTTP 200; 5000 m 2011 15:31.26 = 1103, 10,000 m 2014 32:32.45 = 1111 (consistent with the checkpoints); 1500 m 2013 4:13.96 (i) = 1116 on WA, but below 1,100 on the outdoor table (1,100 = 4:13.48)",
+      "result": "confirmed"
+    },
+    {
+      "step": "A7",
+      "record": "profile_sample pr-of-china/zhouzheng-xu-14462111",
+      "request": "https://worldathletics.org/athletes/pr-of-china/zhouzheng-xu-14462111",
+      "expected": "Page loads with season bests",
+      "found": "HTTP 200; 100 m progression 2011-2021 (2011 listed twice with 1011 and 1008 points); 60 m all (i)",
+      "result": "confirmed"
+    },
+    {
+      "step": "A7 / C1",
+      "record": "profile_errors_open cameroon/ruth-enang-mesode-014872786",
+      "request": "https://worldathletics.org/athletes/cameroon/ruth-enang-mesode-014872786 (302) -> .../ruth-enang-mesode-14872786",
+      "expected": "Profile still unavailable",
+      "found": "302 redirect to the ID without the leading zero, which returns HTTP 500. The Wikidata ID profile https://worldathletics.org/athletes/cameroon/ruth-enang-14550131 returns 200 with 1980-1984 season bests",
+      "result": "confirmed"
+    }
+  ],
+  "time_spent_minutes": 60,
+  "web_requests": 23
+}

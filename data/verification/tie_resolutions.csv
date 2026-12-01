@@ -1,0 +1,67 @@
+comp_year,comp_type,sex,discipline,round,heat,wa_place,heat_place,name,mark,advanced,wikipedia_rank,wikipedia_ranks_overall,olympedia_overall,olympedia_heat_place,level,status,basis,time_note,group
+1983,WC,M,1500,H,2,6,6,Niels Kim HJORT,3:41.29,1,6,,,,1,true tie,official outcome (no overall ranking); all tied athletes advanced,"",1
+1983,WC,M,1500,H,3,8,8,José Luis GONZÁLEZ,3:41.29,1,8,,,,1,true tie,official outcome (no overall ranking); all tied athletes advanced,"",1
+1984,OG,M,100m,H,4,4,4,Audrick LIGHTBOURNE,10.64,1,4,TRUE,36,4,1,ordered: ahead,place in heat,"",2
+1984,OG,M,100m,H,4,5,5,Gus YOUNG,10.64,0,5,TRUE,37,5,2,ordered: behind,place in heat,"",2
+1987,WC,M,400,QF,3,5,5,Aleksandr KUROCHKIN,45.76,1,,,,,1,true tie,official outcome (no overall ranking); all tied athletes advanced,"",3
+1987,WC,M,400,QF,4,4,4,Marcel ARNOLD,45.76,1,,,,,1,true tie,official outcome (no overall ranking); all tied athletes advanced,"",3
+1991,WC,M,400H,H,2,4,4,Niklas WALLENLIND,49.77,1,,,,,1,ordered: ahead,hand-verified tiebreak,"",4
+1991,WC,M,400H,H,1,4,4,Amadou DIA BÂ,49.77,0,,,,,2,ordered: behind,hand-verified tiebreak,"",4
+1991,WC,M,400H,H,4,3,3,Krasimir DEMIREV,49.77,0,,,,,2,ordered: behind,hand-verified tiebreak,"",4
+1992,OG,F,100H,QF,1,5,5,Brigita BUKOVEC,13.28,1,5,,,,1,true tie,official outcome (no overall ranking); place in heat; all tied athletes advanced,"",5
+1992,OG,F,100H,QF,1,6,6,Zhang YU,13.28,1,6,,,,1,true tie,place in heat; official outcome (no overall ranking); all tied athletes advanced,"",5
+1992,OG,F,100H,QF,3,5,5,Gabi ROTH,13.28,1,5,,,,1,true tie,official outcome (no overall ranking); all tied athletes advanced,"",5
+1992,OG,M,110H,H,1,6,6,Richard BUCKNOR,13.91,1,6,TRUE,=24,6,1,true tie,Olympedia overall ranking; all tied athletes advanced,"",6
+1992,OG,M,110H,H,2,5,5,Philippe TOURRET,13.91,1,5,TRUE,=24,5,1,true tie,Olympedia overall ranking; all tied athletes advanced,"",6
+1993,WC,M,110H,H,5,4,4,Vladimir BELOKON,13.83,1,,,,,1,ordered: ahead,place in heat,"",7
+1993,WC,M,110H,H,5,5,5,Kobus SCHOEMAN,13.83,0,,,,,2,ordered: behind,place in heat,"",7
+1995,WC,F,100H,H,4,4,4,Nicole RAMALALANIRINA,13.13,1,16,TRUE,,,1,ordered: ahead,hand-verified tiebreak,"",8
+1995,WC,F,100H,H,1,4,4,Caren JUNG-SONN,13.13,0,17,TRUE,,,2,ordered: behind,hand-verified tiebreak,"",8
+1995,WC,F,100H,H,2,3,3,Monique ÉWANJÉ-ÉPÉE,13.13,0,17,TRUE,,,2,ordered: behind,hand-verified tiebreak,"",8
+1996,OG,F,100H,H,1,,6,Natalya SHEKHODANOVA,DQ,1,"",TRUE,,,1,ordered: ahead,hand-verified tiebreak,,9
+1996,OG,F,100H,H,1,6,6,Jacqueline AGYEPONG,13.24,0,32,TRUE,,,2,ordered: behind,hand-verified tiebreak,"",9
+1996,OG,M,100m,H,3,5,5,Raymond STEWART,10.38,1,5,FALSE,35,5,1,ordered: ahead,place in heat,"",10
+1996,OG,M,100m,H,3,6,6,Stefano TILLI,10.38,0,6,FALSE,36,6,2,ordered: behind,place in heat,"",10
+1996,OG,M,100m,QF,2,4,4,Emmanuel TUFFOUR,10.18,1,4,FALSE,=12,4,1,ordered: ahead,hand-verified tiebreak,"",11
+1996,OG,M,100m,QF,3,4,4,Raymond STEWART,10.18,0,4,FALSE,=12,4,2,ordered: behind,hand-verified tiebreak,"",11
+1997,WC,F,100H,H,5,3,3,Yuliya GRAUDYN-FILIPPOVA,13.07,1,16,TRUE,,,1,ordered: ahead,hand-verified tiebreak,"",12
+1997,WC,F,100H,H,2,4,4,Sriyani KULAWANSA-FONSEKA,13.07,0,16,TRUE,,,2,ordered: behind,hand-verified tiebreak,"",12
+1997,WC,F,100m,QF,3,4,4,Frédérique BANGUÉ,11.31,1,16,TRUE,,,1,ordered: ahead,place in heat,"",13
+1997,WC,F,100m,QF,3,5,5,Beverly MCDONALD,11.31,0,17,TRUE,,,2,ordered: behind,place in heat,"",13
+1997,WC,M,110H,QF,2,5,5,Jonathan N'SENGA,13.50,1,,,,,1,ordered: ahead,hand-verified tiebreak,"",14
+1997,WC,M,110H,QF,1,4,4,Mike FENNER,13.50,0,,,,,2,ordered: behind,hand-verified tiebreak,"",14
+2000,OG,F,100H,QF,2,6,6,Yvonne SCOTT-KANAZAWA,13.11,1,,,,,1,ordered: ahead,hand-verified tiebreak,"",15
+2000,OG,F,100H,QF,3,7,7,Angela ATEDE,13.11,0,,,,,2,ordered: behind,hand-verified tiebreak,"",15
+2000,OG,M,100m,H,1,4,4,Martin LACHKOVICS,10.41,1,4,FALSE,=33,4,1,true tie,Olympedia overall ranking; all tied athletes advanced,"",16
+2000,OG,M,100m,H,3,4,4,Bruny SURIN,10.41,1,4,FALSE,=33,4,1,true tie,Olympedia overall ranking; all tied athletes advanced,"",16
+2001,WC,F,100m,H,2,4,4,Efrosyni PATSOU,11.53,1,29,TRUE,,,1,ordered: ahead,place in heat,"",17
+2001,WC,F,100m,H,2,5,5,Louise AYETOTCHÉ,11.53,0,30,TRUE,,,2,ordered: behind,place in heat,"",17
+2004,OG,F,100H,H,2,3,3,Angela WHYTE,13.01,1,3,FALSE,,,1,ordered: ahead,hand-verified tiebreak,"",18
+2004,OG,F,100H,H,4,3,3,Aurelia TRYWIAŃSKA-KOLLASCH,13.01,0,3,FALSE,,,2,ordered: behind,hand-verified tiebreak,"",18
+2004,OG,M,400,H,7,4,4,Matija ŠESTAK,45.88,1,4,FALSE,=22,4,1,ordered: ahead,hand-verified tiebreak,"",20
+2004,OG,M,400,H,5,5,5,California MOLEFE,45.88,0,5,FALSE,=22,5,2,ordered: behind,hand-verified tiebreak,"",20
+2004,OG,M,400H,H,2,5,5,Štěpán TESAŘÍK,49.44,1,,,=23,5,1,ordered: ahead,hand-verified tiebreak,"",19
+2004,OG,M,400H,H,4,6,6,Cédric EL-IDRISSI,49.44,0,,,=23,6,2,ordered: behind,hand-verified tiebreak,"",19
+2005,WC,F,100H,SF,1,3,3,Jenny KALLUR,12.85,1,,,,,1,ordered: ahead,hand-verified tiebreak,"",21
+2005,WC,F,100H,SF,2,4,4,Olena KRASOVSKA,12.85,0,,,,,2,ordered: behind,hand-verified tiebreak,"",21
+2007,WC,M,400,H,6,5,5,Michael BLACKWOOD,45.44,1,23,TRUE,,,1,ordered: ahead,hand-verified tiebreak,"",22
+2007,WC,M,400,H,1,4,4,Bastian SWILLIMS,45.44,0,23,TRUE,,,2,ordered: behind,hand-verified tiebreak,"",22
+2012,OG,F,100H,H,6,,4,Yuliya KONDAKOVA,DQ,1,DSQ,TRUE,,,1,ordered: ahead,hand-verified tiebreak,"",23
+2012,OG,F,100H,H,1,5,5,Marina TOMIĆ,13.10,0,5,TRUE,,,2,ordered: behind,hand-verified tiebreak,"",23
+2012,OG,F,100m,H,3,5,5,Abiodun OYEPITAN,11.22,1,5,FALSE,=20,5,1,ordered: ahead,hand-verified tiebreak,"",24
+2012,OG,F,100m,H,6,3,4,Guzel KHUBBIEVA,11.22,0,4,FALSE,,,2,ordered: behind,hand-verified tiebreak,"",24
+2012,OG,F,1500,SF,2,4,7,Laura WEIGHTMAN,4:02.99,1,4,TRUE,4,4,1,true tie,place in heat; all tied athletes advanced,"",25
+2012,OG,F,1500,SF,2,5,8,Lucia KLOCOVÁ,4:02.99,1,5,TRUE,5,5,1,true tie,place in heat; all tied athletes advanced,"",25
+2015,WC,M,100m,SF,1,4,4,Bingtian SU,9.99,1,7,TRUE,,,1,true tie,hand-verified tiebreak,"",26
+2015,WC,M,100m,SF,1,3,3,Trayvon BROMELL,9.99,1,7,TRUE,,,1,true tie,hand-verified tiebreak,"",26
+2015,WC,M,100m,SF,3,3,3,Jimmy VICAUT,9.99,1,7,TRUE,,,1,true tie,Wikipedia overall ranking; all tied athletes advanced,"",26
+2016,OG,M,100m,H,5,4,4,Cejhae GREENE,10.20,1,4,FALSE,=22,4,1,ordered: ahead,place in heat,"",27
+2016,OG,M,100m,H,5,5,5,Keston BLEDMAN,10.20,0,5,FALSE,24,5,2,ordered: behind,place in heat,"",27
+2016,OG,M,100m,SF,2,3,3,Trayvon BROMELL,10.01,1,3,FALSE,7,3,1,ordered: ahead,place in heat,"",28
+2016,OG,M,100m,SF,2,4,4,Chijindu UJAH,10.01,0,4,FALSE,8,4,2,ordered: behind,place in heat,"",28
+2016,OG,M,800,H,2,4,4,Hamada MOHAMED,1:46.65,1,4,FALSE,16,4,1,ordered: ahead,place in heat,"",29
+2016,OG,M,800,H,2,5,5,Rafith RODRÍGUEZ,1:46.65,0,5,FALSE,17,5,2,ordered: behind,place in heat,"",29
+2021,OG,F,200,H,1,4,4,Gloria HOOPER,23.16,1,4,FALSE,=22,4,1,true tie,Olympedia overall ranking; all tied athletes advanced,"",30
+2021,OG,F,200,H,2,5,5,Rafailia SPANOUDAKI-CHATZIRIGA,23.16,1,5,FALSE,=22,5,1,true tie,Olympedia overall ranking; all tied athletes advanced,"",30
+2023,WC,F,100m,SF,1,3,3,Ewa SWOBODA,11.01,1,8,TRUE,,,1,true tie,hand-verified tiebreak,"",31
+2023,WC,F,100m,SF,3,3,3,Dina ASHER-SMITH,11.01,1,,,,,1,true tie,hand-verified tiebreak,"",31

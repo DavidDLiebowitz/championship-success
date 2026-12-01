@@ -1,0 +1,22 @@
+Warning messages:
+1: package 'data.table' was built under R version 4.6.2 
+2: package 'stringr' was built under R version 4.6.2 
+RD rows: 16762 ; pre-final first-heat: 2469 ; with profile: 0 
+    round pre_final     N share_timeq appeal  wp_cells
+   <char>     <int> <int>       <num>  <int>     <num>
+1:      H         0  9541   0.2088880      0 0.2289068
+2:     SF         1  3934   0.1265887      0 0.2376716
+3:      H         1  2519   0.1842001      0 0.1754665
+4:     QF         0   768   0.1653646      0 0.3111979
+   doc_ok             doc_source     N cells
+    <int>                 <char> <int> <int>
+1:      1 WA Statistics Handbook  1300   182
+2:      1       Olympedia format   637    81
+3:      1    Wikipedia rule text   444    69
+4:      1      Hand verification    83    13
+5:      1    Olympedia Q/q marks     5     1
+   doc_ok dq_cell dq_unrec     N cells recovered_dq_obs mismatch
+    <int>   <int>    <int> <int> <int>            <int>    <num>
+1:      1       1        0   274    40                6        0
+2:      1       0        0  2177   303                0        0
+3:      1       1        1    18     3                0        0

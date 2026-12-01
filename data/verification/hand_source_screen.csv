@@ -1,0 +1,194 @@
+file,entry,cell,source,source_url,matters,status,priority
+hand_tiebreaks.csv,19,2005_WC_F_100H_SF,verifier,"https://worldathletics.org/results/world-athletics-championships/2005/10th-iaaf-world-championships-in-athletics-6937596/women/100-metres-hurdles/semi-final/result (official ranking: Kallur q); corroborated by WA photo-finish images media.aws.iaaf.org/competitiondocuments/photofinish/3365/W_100H_SF_1.jpg and W_100H_SF_2.jpg, measured Kallur 12.848 vs Krasovska 12.850 (unofficial)",TRUE,source recorded,1: primary-sample round with an athlete inside the bandwidth
+hand_tiebreaks.csv,20,2011_WC_M_100m_SF,verifier,"https://media.aws.iaaf.org/competitiondocuments/pdf/4147/AT-100-M-sf----.RS6.pdf (photo-finish reading: BIB 111 10.136, BIB 1007 10.139; cached data/raw/wa_pdfs/2011_WC_M_100m_SF.pdf)",TRUE,source recorded,1: primary-sample round with an athlete inside the bandwidth
+hand_tiebreaks.csv,21;22,2015_WC_M_100m_SF,verifier,https://digital.la84.org/digital/collection/p17103coll8,TRUE,source recorded,""
+hand_tiebreaks.csv,23,2019_WC_F_100m_SF,verifier,"https://media.aws.iaaf.org/competitiondocuments/pdf/6033/AT-100-W-sf----.RS6.pdf (revised official results: Daniels 11.10 (.092) q, Kambundji 11.10 (.097); cached data/raw/wa_pdfs/2019_WC_F_100m_SF.pdf)",TRUE,source recorded,1: primary-sample round with an athlete inside the bandwidth
+hand_tiebreaks.csv,24,2023_WC_F_100m_SF,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_tiebreaks.csv,N23,2012_OG_F_100m_H,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_tiebreaks.csv,N25,2012_OG_F_100H_H,verifier,https://en.wikipedia.org/wiki/Athletics_at_the_2012_Summer_Olympics_–_Women's_100_metres_hurdles (audit spot check),TRUE,source recorded,2: other
+hand_tiebreaks.csv,DQ10,1996_OG_F_100H_H,verifier,"LA84 Official Report 1996 v.3 p.98 (CONTENTdm pointer 35836), round 1 heat 1 (blind coding)",TRUE,source recorded,2: other
+hand_tiebreaks.csv,T-2021-200H,2021_OG_M_200_H,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_tiebreaks.csv,T-2025-100HH,2025_WC_F_100H_H,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_tiebreaks.csv,T-2025-110HSF,2025_WC_M_110H_SF,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_tiebreaks.csv,T-2025-110HSF,2025_WC_M_110H_SF,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_tiebreaks.csv,T-2025-200H,2025_WC_M_200_H,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_tiebreaks.csv,T-2025-200H,2025_WC_M_200_H,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_tiebreaks.csv,T-2023-100H,2023_WC_F_100m_H,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_tiebreaks.csv,T-2021-100SF,2021_OG_F_100m_SF,WA official results PDF (media.aws.iaaf.org),"",TRUE,source recorded,""
+hand_tiebreaks.csv,T-2021-110HH,2021_OG_M_110H_H,WA official results PDF (media.aws.iaaf.org),"",TRUE,source recorded,""
+hand_tiebreaks.csv,T-2021-110HH,2021_OG_M_110H_H,WA official results PDF (media.aws.iaaf.org),"",TRUE,source recorded,""
+hand_tiebreaks.csv,T-2022-100HH,2022_WC_F_100H_H,WA official results PDF (media.aws.iaaf.org),"",TRUE,source recorded,""
+hand_tiebreaks.csv,T-2022-100HH,2022_WC_F_100H_H,WA official results PDF (media.aws.iaaf.org),"",TRUE,source recorded,""
+hand_tiebreaks.csv,T-2022-100HH,2022_WC_F_100H_H,WA official results PDF (media.aws.iaaf.org),"",TRUE,source recorded,""
+hand_tiebreaks.csv,T-2022-100H,2022_WC_M_100m_H,WA official results PDF (media.aws.iaaf.org),https://digital.la84.org/digital/collection/p17103coll8,TRUE,source recorded,""
+hand_tiebreaks.csv,T-2022-110HH,2022_WC_M_110H_H,WA official results PDF (media.aws.iaaf.org),"",TRUE,source recorded,""
+hand_tiebreaks.csv,T-2019-100H,2019_WC_M_100m_H,WA official results PDF (media.aws.iaaf.org),"",TRUE,source recorded,""
+hand_tiebreaks.csv,T-2019-100SF,2019_WC_M_100m_SF,WA official results PDF (media.aws.iaaf.org),"",TRUE,source recorded,""
+hand_tiebreaks.csv,T-2019-110HH,2019_WC_M_110H_H,WA official results PDF (media.aws.iaaf.org),"",TRUE,source recorded,""
+hand_tiebreaks.csv,B1,2012_OG_M_100m_H,Official Results London 2012 p.7 (LA84 digital library),"",TRUE,source recorded,""
+hand_tiebreaks.csv,B1,2012_OG_M_100m_H,Official Results London 2012 p.7 (LA84 digital library),"",TRUE,source recorded,""
+hand_tiebreaks.csv,C1,2008_OG_M_100m_H,Official Results Beijing 2008 p.4 (LA84 digital library),"",TRUE,source recorded,""
+hand_tiebreaks.csv,C1,2008_OG_M_100m_H,Official Results Beijing 2008 p.4 (LA84 digital library),"",TRUE,source recorded,""
+hand_tiebreaks.csv,B4,2004_OG_M_400H_H,Official Results Athens 2004 p.169 (LA84 digital library),"",TRUE,source recorded,""
+hand_tiebreaks.csv,B5,2004_OG_M_400_H,Official Results Athens 2004 p.122 (LA84 digital library),"",TRUE,source recorded,""
+hand_tiebreaks.csv,D1,2004_OG_F_100H_H,Official Results Athens 2004 p.314 (LA84 digital library),"",FALSE,source recorded,""
+hand_tiebreaks.csv,A3,2015_WC_M_400H_H,WA official results summary AT-400H-M-h----.RS4 p.3 photo finish note,"",TRUE,source recorded,""
+hand_tiebreaks.csv,A3,2015_WC_M_400H_H,WA official results summary AT-400H-M-h----.RS4 p.3 photo finish note,"",TRUE,source recorded,""
+hand_tiebreaks.csv,A5,2013_WC_M_200_H,WA official results AT-200-M-h----.RS6 pp.2-3 photo finish notes (heats 3 and 5),"",TRUE,source recorded,""
+hand_tiebreaks.csv,B2,2009_WC_F_100m_H,WA photo-finish images W_100_H_3.jpg and W_100_H_4.jpg (competition 3658),https://media.aws.iaaf.org/competitiondocuments/pdf/3658/AT-100-W-H----.RS6.pdf?v=1056744209,TRUE,source recorded,""
+hand_tiebreaks.csv,B3,2007_WC_M_400_H,WA official results AT-400-M-H----.RS6 (competition 3653): hundredths only; no photo-finish images online,https://media.aws.iaaf.org/competitiondocuments/pdf/3653/AT-400-M-H----.RS6.pdf?v=-972609546,TRUE,source recorded,""
+hand_tiebreaks.csv,B6,1997_WC_F_100H_H,WA results page (competition 6913256): no official PDF or photo finish; WA marks both q but only Graudyn-Filippova appears in the semi-finals; Wikipedia marks only Graudyn q,"",TRUE,source recorded,""
+hand_tiebreaks.csv,B7,1996_OG_M_100m_QF,1996 Official Report (LA84 digital library): hundredths only; Olympedia =12; no photo-finish images online,"",TRUE,source recorded,""
+hand_tiebreaks.csv,D2,2000_OG_F_100H_QF,Sydney 2000 official results (LA84): equal 16th with no tiebreak note,"",TRUE,source recorded,""
+hand_tiebreaks.csv,D3,1997_WC_M_110H_QF,no thousandths or official order found,"",TRUE,source recorded,""
+hand_tiebreaks.csv,D4,1995_WC_F_100H_H,no thousandths or official order found,"",TRUE,source recorded,""
+hand_tiebreaks.csv,D5,1991_WC_M_400H_H,no thousandths or official order found,"",TRUE,source recorded,""
+hand_tiebreaks.csv,A1,2017_WC_M_100m_H,WA official results AT-100-M-h----.RS6 p.1 (competition folder 5151),"",TRUE,source recorded,""
+hand_tiebreaks.csv,A1,2017_WC_M_100m_H,WA official results AT-100-M-h----.RS6 p.1 (competition folder 5151),"",TRUE,source recorded,""
+hand_tiebreaks.csv,A2,2015_WC_F_100m_H,WA official results AT-100-W-h----.RS4 and RS6 photo finish notes (competition folder 4875),"",TRUE,source recorded,""
+hand_tiebreaks.csv,A4,2013_WC_M_100m_SF,WA official results AT-100-M-sf----.RS6 v2 p.1 photo finish note (competition folder 4873),"",FALSE,source recorded,""
+hand_tiebreaks.csv,A6,2011_WC_F_100m_H,WA official results AT-100-W-h----.RS6 photo finish note (competition folder 4147),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Natalya SHEKHODANOVA,1996_OG_F_100H_SF,Wikipedia (hand verified),"",FALSE,source recorded,""
+hand_recovered_marks.csv,Tim MONTGOMERY,2001_WC_M_100m_SF,Wikipedia (hand verified),"",FALSE,source recorded,""
+hand_recovered_marks.csv,Tim MONTGOMERY,2003_WC_M_100m_SF,Wikipedia (hand verified),"",FALSE,source recorded,""
+hand_recovered_marks.csv,Dwain CHAMBERS,2003_WC_M_100m_SF,Wikipedia (hand verified),"",FALSE,source recorded,""
+hand_recovered_marks.csv,Sandra GASSER,1987_WC_F_1500_H,hand verification (verifier),"https://en.wikipedia.org/wiki/1987_World_Championships_in_Athletics_–_Women's_1500_metres, heat 2: Gasser 2nd 4:05.48 (supplied by the author, checked)",TRUE,source recorded,1: primary-sample round with an athlete inside the bandwidth
+hand_recovered_marks.csv,Gloria KITE,2022_WC_F_5000_H,Wikipedia event page (cached: data/raw/wikipedia/2022_WC_F_5000.json),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Marion JONES,2001_WC_F_200_SF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Moad ZAHAFI,2022_WC_M_800_H,Wikipedia event page (cached: data/raw/wikipedia/2022_WC_M_800.json),"",FALSE,source recorded,""
+hand_recovered_marks.csv,Sheoran NIRMLA,2017_WC_F_400_H,hand verification (verifier),"",FALSE,not needed: cannot affect estimates (screen),""
+hand_recovered_marks.csv,Kabange MUPOPO,2017_WC_F_400_SF,Wikipedia event page (cached: data/raw/wikipedia/2017_WC_F_400.json),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Sadik MIKHOU,2017_WC_M_1500_H,Wikipedia event page (cached: data/raw/wikipedia/2017_WC_M_1500.json),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Olesya POVH,2016_OG_F_100m_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Olha ZEMLYAK,2016_OG_F_400_H,Wikipedia event page (cached: data/raw/wikipedia/2016_OG_F_400.json),"",FALSE,source recorded,""
+hand_recovered_marks.csv,Joyce SAKARI,2015_WC_F_400_H,Wikipedia event page (cached: data/raw/wikipedia/2015_WC_F_400.json),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Svetlana KARAMASHEVA,2013_WC_F_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Irina KOLESNICHENKO,2013_WC_F_400H_H,hand verification (verifier),"",FALSE,not needed: cannot affect estimates (screen),""
+hand_recovered_marks.csv,Asli CAKIR ALPTEKIN,2012_OG_F_1500_H,Wikipedia event page (cached: data/raw/wikipedia/2012_OG_F_1500.json),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Natallia KAREIVA,2012_OG_F_1500_H,Wikipedia event page (cached: data/raw/wikipedia/2012_OG_F_1500.json),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Nevin YANIT,2012_OG_F_100H_H,Wikipedia event page (cached: data/raw/wikipedia/2012_OG_F_100H.json),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Yekaterina GALITSKAYA,2012_OG_F_100H_H,Wikipedia event page (cached: data/raw/wikipedia/2012_OG_F_100H.json),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Yuliya KONDAKOVA,2012_OG_F_100H_H,Wikipedia event page (cached: data/raw/wikipedia/2012_OG_F_100H.json),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Nevin YANIT,2012_OG_F_100H_SF,Wikipedia event page (cached: data/raw/wikipedia/2012_OG_F_100H.json),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Irina KOLESNICHENKO,2012_OG_F_400H_H,hand verification (verifier),"",FALSE,not needed: cannot affect estimates (screen),""
+hand_recovered_marks.csv,Yuliya STEPANOVA,2011_WC_F_800_H,hand verification (verifier),https://en.wikipedia.org/wiki/2011_World_Championships_in_Athletics_–_Women's_800_metres (listed as Yuliya Rusanova: SF1 winner 1:58.73 Q; heat 1 2:01.38 q; later disqualified),TRUE,source recorded,2: other
+hand_recovered_marks.csv,Yekaterina SHARMINA,2011_WC_F_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Asli CAKIR ALPTEKIN,2011_WC_F_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Svetlana USOVICH,2008_OG_F_800_H,Wikipedia event page (cached: data/raw/wikipedia/2008_OG_F_800.json),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Myra MAYBERRY,1996_OG_F_100m_H,auto: Wikipedia row ( 1996_OG_F_100m.json ),"",FALSE,source recorded,""
+hand_recovered_marks.csv,Myra MAYBERRY,1996_OG_F_200_H,auto: Wikipedia row ( 1996_OG_F_200.json ),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Zhanna BLOCK,2004_OG_F_100m_H,auto: Wikipedia row ( 2004_OG_F_100m.json ),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Zhanna BLOCK,2004_OG_F_100m_QF,auto: Wikipedia row ( 2004_OG_F_100m.json ),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Josephine ONYIA,2008_OG_F_100H_H,auto: Wikipedia row ( 2008_OG_F_100H.json ),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Asli CAKIR ALPTEKIN,2012_OG_F_1500_SF,auto: Wikipedia row ( 2012_OG_F_1500.json ),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Natallia KAREIVA,2012_OG_F_1500_SF,auto: Wikipedia row ( 2012_OG_F_1500.json ),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Olha ZEMLYAK,2016_OG_F_400_SF,auto: Wikipedia row ( 2016_OG_F_400.json ),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Sadik MIKHOU,2017_WC_M_1500_SF,auto: Wikipedia row ( 2017_WC_M_1500.json ),"",TRUE,source recorded,""
+hand_recovered_marks.csv,Sibusiso MATSENJWA,2021_OG_M_200_H,auto: Wikipedia row ( 2021_OG_M_200.json ),"",FALSE,source recorded,""
+hand_recovered_marks.csv,Zerfe WONDEMAGEGN,2023_WC_F_3000SC_H,auto: Wikipedia row ( 2023_WC_F_3000SC.json ),"",FALSE,source recorded,""
+hand_recovered_marks.csv,Jonah KOECH,2025_WC_M_1500_H,auto: Wikipedia row ( 2025_WC_M_1500.json ),"",FALSE,source recorded,""
+hand_recovered_marks.csv,Jonah KOECH,2025_WC_M_1500_SF,auto: Wikipedia row ( 2025_WC_M_1500.json ),"",FALSE,source recorded,""
+hand_recovered_marks.csv,Naman KEITA,2007_WC_M_400H_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Jerome YOUNG,2003_WC_M_400_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Tim MONTGOMERY,2001_WC_M_100m_H,hand verification (verifier),"https://en.wikipedia.org/wiki/2001_World_Championships_in_Athletics_–_Men's_100_metres, heat 10 (audit and blind coding)",TRUE,source recorded,2: other
+hand_recovered_marks.csv,Ramon CLAY,2001_WC_M_200_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Natallia SALAHUB,2001_WC_F_400_H,hand verification (verifier),"",FALSE,not needed: cannot affect estimates (screen),""
+hand_recovered_marks.csv,Davidson EZINWA,1999_WC_M_100m_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Davidson EZINWA,1999_WC_M_100m_QF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_recovered_marks.csv,Ibrahim Mohamed ADEN,1999_WC_M_1500_H,hand verification (verifier),"https://en.wikipedia.org/wiki/1999_World_Championships_in_Athletics_–_Men's_1500_metres, heat 3 (blind coding)",TRUE,source recorded,2: other
+hand_recovered_marks.csv,Natalya SHEKHODANOVA,1996_OG_F_100H_H,hand verification (verifier),"LA84 Official Report 1996 v.3 p.98 (CONTENTdm pointer 35836), round 1 heat 1 (blind coding)",TRUE,source recorded,2: other
+hand_recovered_marks.csv,Liliya NURUTDINOVA,1993_WC_F_800_H,hand verification (verifier),"https://en.wikipedia.org/wiki/1993_World_Championships_in_Athletics_–_Women's_800_metres, heat 3 (blind coding)",TRUE,source recorded,2: other
+hand_recovered_marks.csv,Delisa WALTON-FLOYD,1991_WC_F_800_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Juan Carlos HIGUERO,2007_WC_M_1500_SF,hand verification (verifier),"https://en.wikipedia.org/wiki/2007_World_Championships_in_Athletics_–_Men's_1500_metres, semi-final note (blind coding)",TRUE,source recorded,2: other
+hand_advancement_codes.csv,Youssef BABA,2007_WC_M_1500_SF,hand verification (verifier),"https://en.wikipedia.org/wiki/2007_World_Championships_in_Athletics_–_Men's_1500_metres, semi-final note (blind coding)",TRUE,source recorded,2: other
+hand_advancement_codes.csv,Ali ABDOSH,2009_WC_M_5000_H,hand verification (verifier),https://worldathletics.org/news/report/event-report-mens-5000m-heats (blind coding),TRUE,source recorded,1: primary-sample round with an athlete inside the bandwidth
+hand_advancement_codes.csv,Marcin LEWANDOWSKI,2009_WC_M_800_SF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Bram SOM,2009_WC_M_800_SF,hand verification (verifier),https://digital.la84.org/digital/collection/p17103coll8,TRUE,source recorded,""
+hand_advancement_codes.csv,Hassan MEAD,2016_OG_M_5000_H,hand verification (verifier),"https://www.twincities.com/2016/08/17/olympics-after-review-hassan-mead-advances-to-5k-final/ (tripped with about 250 m left, finished 13th; protest initially denied, then the IAAF moved him into the final after reviewing new video); fall also in https://worldathletics.org/news/report/rio-2016-men-5000m-heats",TRUE,source recorded,1: primary-sample round with an athlete inside the bandwidth
+hand_advancement_codes.csv,Shane BRATHWAITE,2019_WC_M_110H_SF,hand verification (verifier),"",FALSE,not needed: cannot affect estimates (screen),""
+hand_advancement_codes.csv,Cory Ann MCGEE,2021_OG_F_1500_SF,hand verification (verifier),"https://www.womensrunning.com/events/olympics/olympics-2021-updates-track-and-field/ (Aug 4 semi-final 1: tripped when Chebet fell, finished 11th in 4:10.39; 'McGee was advanced to the next round by the referee')",TRUE,source recorded,1: primary-sample round with an athlete inside the bandwidth
+hand_advancement_codes.csv,Kelli WHITE,2001_WC_F_200_SF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Yuliya CHIZHENKO,2007_WC_F_1500_SF,hand verification (verifier),"",FALSE,not needed: cannot affect estimates (screen),""
+hand_advancement_codes.csv,Yuliya STEPANOVA,2011_WC_F_800_SF,hand verification (verifier),https://en.wikipedia.org/wiki/2011_World_Championships_in_Athletics_–_Women's_800_metres (listed as Yuliya Rusanova: SF1 winner 1:58.73 Q; heat 1 2:01.38 q; later disqualified),TRUE,source recorded,1: primary-sample round with an athlete inside the bandwidth
+hand_advancement_codes.csv,Asli CAKIR ALPTEKIN,2012_OG_F_1500_SF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Sadik MIKHOU,2017_WC_M_1500_SF,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Andrew HUDSON,2023_WC_M_200_SF,hand verification (verifier),"",FALSE,not needed: cannot affect estimates (screen),""
+hand_advancement_codes.csv,Sasha ZHOYA,2025_WC_M_110H_H,WA start list (verifier),"",FALSE,source recorded,""
+hand_advancement_codes.csv,Shunsuke IZUMIYA,2025_WC_M_110H_H,WA start list (verifier),"",FALSE,source recorded,""
+hand_advancement_codes.csv,Owe FISCHER-BREIHOLZ,2025_WC_M_400H_H,WA start list (verifier),"",FALSE,source recorded,""
+hand_advancement_codes.csv,Jesús David DELGADO,2025_WC_M_400H_H,WA start list (verifier),"",FALSE,source recorded,""
+hand_advancement_codes.csv,Blessing OKAGBARE,2021_OG_F_100m_H,hand verification (verifier),https://www.theguardian.com/sport/2021/jul/31/nigerias-blessing-okagbare-out-of-womens-100m-semis-after-doping-ban,TRUE,source recorded,2: other
+hand_advancement_codes.csv,Kévin BORLÉE,2021_OG_M_400_H,WA start list (verifier),"",TRUE,source recorded,""
+hand_advancement_codes.csv,Richard DOUMA,2017_WC_M_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Kalkidan GEZAHEGNE,2011_WC_F_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Steve CRAM,1991_WC_M_1500_H,"WA Statistics Handbook (Doha 2019), past results","",TRUE,source recorded,""
+hand_advancement_codes.csv,Yuliya CHIZHENKO,2007_WC_F_1500_H,hand verification (verifier),"",TRUE,TO ADD (DL hand search),2: other
+hand_advancement_codes.csv,Seaksarn BOONRAT,1992_OG_M_200_H,Olympedia (Q mark and note),"",FALSE,source recorded,""
+hand_advancement_codes.csv,Abdi BILE,1993_WC_M_1500_H,"WA Statistics Handbook (Doha 2019), past results","",TRUE,source recorded,""
+hand_advancement_codes.csv,Marc DAVIS,1993_WC_M_3000SC_H,"WA Statistics Handbook (Doha 2019), past results","",TRUE,source recorded,""
+hand_advancement_codes.csv,Janeth JEPKOSGEI,2009_WC_F_800_H,"WA Statistics Handbook (Doha 2019), past results","",FALSE,source recorded,""
+hand_advancement_codes.csv,Mehdi BAALA,2011_WC_M_1500_H,"WA Statistics Handbook (Doha 2019), past results","",TRUE,source recorded,""
+hand_advancement_codes.csv,Petr SVOBODA,2015_WC_M_110H_H,"WA Statistics Handbook (Doha 2019), past results","",FALSE,source recorded,""
+hand_advancement_codes.csv,Shannon ROWBURY,2009_WC_F_1500_H,"WA Statistics Handbook (Doha 2019), past results","",TRUE,source recorded,""
+hand_check_round_rules.csv,5+7,1983_WC_F_100H_H,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_check_round_rules.csv,4+0,1983_WC_F_100H_QF,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_check_round_rules.csv,3+11,1983_WC_F_100m_H,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_check_round_rules.csv,4+0,1983_WC_F_200_QF,Wikipedia,"",FALSE,source recorded,""
+hand_check_round_rules.csv,3+4,1987_WC_F_100H_H,verifier,"",TRUE,TO ADD (DL hand search),2: other
+hand_check_round_rules.csv,4+0,1987_WC_F_100H_SF,Wikipedia,"",FALSE,source recorded,""
+hand_check_round_rules.csv,3+6,1987_WC_F_400_H,auto: Wikipedia Q/q marks,"",TRUE,source recorded,""
+hand_check_round_rules.csv,5+2,1987_WC_M_200_H,verifier,"",TRUE,TO ADD (DL hand search),2: other
+hand_check_round_rules.csv,3+4,1987_WC_M_200_QF,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,4+8,1987_WC_M_400_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,2+4,1987_WC_M_400H_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,4+9,1987_WC_M_800_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,2+6,1991_WC_F_800_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,3+0,1991_WC_M_110H_H,verifier,"",FALSE,not needed: cannot affect estimates (screen),""
+hand_check_round_rules.csv,6+6,1991_WC_M_1500_H,WA Statistics Handbook (Doha 2019): First 6 & 6 fastest,"",TRUE,source recorded,""
+hand_check_round_rules.csv,5+2,1991_WC_M_1500_SF,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,3+7,1991_WC_M_200_H,verifier,"",TRUE,TO ADD (DL hand search),2: other
+hand_check_round_rules.csv,4+0,1991_WC_M_200_SF,Wikipedia,"",FALSE,source recorded,""
+hand_check_round_rules.csv,4+3,1991_WC_M_5000_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,2+2,1993_WC_F_100H_SF,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,2+2,1993_WC_F_400H_SF,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,5+4,1993_WC_M_1500_H,"WA Statistics Handbook (Doha 2019), past results, men's 1500m","",TRUE,source recorded,""
+hand_check_round_rules.csv,3+5,1993_WC_M_200_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,4+3,1993_WC_M_3000SC_H,"WA Statistics Handbook (Doha 2019), past results, men's 3000m steeplechase","",TRUE,source recorded,""
+hand_check_round_rules.csv,4+0,1995_WC_M_100m_SF,Wikipedia,"",FALSE,source recorded,""
+hand_check_round_rules.csv,4+0,1995_WC_M_200_SF,Wikipedia,"",FALSE,source recorded,""
+hand_check_round_rules.csv,4+8,1996_OG_F_100H_H,Wikipedia,https://www.olympedia.org/results/65115,TRUE,source recorded,""
+hand_check_round_rules.csv,4+0,1996_OG_F_100H_QF,Wikipedia,https://www.olympedia.org/results/65115,FALSE,source recorded,""
+hand_check_round_rules.csv,4+0,1996_OG_F_100H_SF,Wikipedia,https://www.olympedia.org/results/65115,FALSE,source recorded,""
+hand_check_round_rules.csv,5+2,1997_WC_M_110H_H,verifier,"",TRUE,TO ADD (DL hand search),2: other
+hand_check_round_rules.csv,3+5,1997_WC_M_200_H,auto: Wikipedia Q/q marks,"",TRUE,source recorded,""
+hand_check_round_rules.csv,4+0,1999_WC_M_100m_SF,Wikipedia,"",FALSE,source recorded,""
+hand_check_round_rules.csv,4+0,1999_WC_M_110H_SF,Wikipedia,"",FALSE,source recorded,""
+hand_check_round_rules.csv,4+4,2000_OG_F_100H_H,Wikipedia,https://www.olympedia.org/results/65773,TRUE,source recorded,""
+hand_check_round_rules.csv,4+4,2000_OG_F_100H_QF,Wikipedia,https://www.olympedia.org/results/65773,TRUE,source recorded,""
+hand_check_round_rules.csv,4+0,2000_OG_F_100H_SF,Wikipedia,https://www.olympedia.org/results/65773,FALSE,source recorded,""
+hand_check_round_rules.csv,4+0,2001_WC_M_100m_SF,Wikipedia,"",FALSE,source recorded,""
+hand_check_round_rules.csv,5+5,2003_WC_F_5000_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,4+0,2003_WC_M_100m_SF,Wikipedia,"",FALSE,source recorded,""
+hand_check_round_rules.csv,6+6,2003_WC_M_1500_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,5+2,2007_WC_M_1500_SF,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,4+0,2008_OG_F_100H_SF,auto: Wikipedia Q/q marks,https://www.olympedia.org/results/257632,FALSE,source recorded,""
+hand_check_round_rules.csv,3+3,2008_OG_F_1500_H,Wikipedia,https://www.olympedia.org/results/257619,TRUE,source recorded,""
+hand_check_round_rules.csv,4+3,2011_WC_F_100H_H,verifier,"",TRUE,TO ADD (DL hand search),2: other
+hand_check_round_rules.csv,3+3,2011_WC_M_110H_H,verifier (assumed),"",TRUE,TO ADD (DL hand search),2: other
+hand_check_round_rules.csv,3+3,2012_OG_F_100m_H,Wikipedia; WA,https://www.olympedia.org/results/302089,FALSE,source recorded,""
+hand_check_round_rules.csv,3+3,2013_WC_M_100m_H,Wikipedia,"",FALSE,source recorded,""
+hand_check_round_rules.csv,2+2,2016_OG_F_100H_SF,Wikipedia,https://www.olympedia.org/results/359067,TRUE,source recorded,""
+hand_check_round_rules.csv,2+8,2016_OG_F_100m_H,verifier,https://www.olympedia.org/results/358986,TRUE,source recorded,""
+hand_check_round_rules.csv,3+6,2016_OG_F_400H_H,Wikipedia,https://www.olympedia.org/results/359080,TRUE,source recorded,""
+hand_check_round_rules.csv,4+4,2016_OG_M_110H_H,verifier; Olympedia format,https://www.olympedia.org/results/358640,FALSE,source recorded,""
+hand_check_round_rules.csv,6+6,2017_WC_F_1500_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,2+2,2017_WC_F_200_SF,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,4+4,2017_WC_M_110H_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,3+6,2017_WC_M_800_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,4+4,2021_OG_M_400H_H,verifier (source not stated),https://www.olympedia.org/results/19000451,TRUE,source recorded,""
+hand_check_round_rules.csv,3+6,2021_OG_M_800_H,Wikipedia,https://www.olympedia.org/results/19000408,TRUE,source recorded,""
+hand_check_round_rules.csv,3+6,2022_WC_F_100H_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,2+2,2022_WC_F_100m_SF,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,2+2,2022_WC_F_400_SF,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,6+6,2022_WC_M_1500_H,Wikipedia,"",TRUE,source recorded,""
+hand_check_round_rules.csv,2+2,2022_WC_M_400H_SF,Wikipedia,"",FALSE,source recorded,""

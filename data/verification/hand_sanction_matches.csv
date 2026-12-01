@@ -1,0 +1,316 @@
+aa_id,s_name,source,name,country,s_country,s_event,s_violation,decision,notes
+014164968,Sergio Sanchez,Wikipedia,Sergio SÁNCHEZ,ESP,ESP,Long distance,2013,accept,name + country match; birth date not contradicted
+014177031,Anis Ananenka,Wikipedia,Anis ANANENKA,BLR,BLR,Middle distance,2015,accept,name + country match; birth date not contradicted
+014196176,Gábor Dobos,Wikipedia,Gábor DOBOS,HUN,HUN,Sprinting,2000  2006,accept,name + country match; birth date not contradicted
+014218417,Helder Ornelas,Wikipedia,Hélder ORNELAS,POR,POR,Marathon,2010,accept,name + country match; birth date not contradicted
+014231009,Ibrahim Mohamed Aden,Wikipedia,Ibrahim Mohamed ADEN,SOM,SOM,Middle distance,1999,accept,name + country match; birth date not contradicted
+014249702,Gil ROBERTS,AIU,Gil ROBERTS,USA,USA,Sprints(400m or less),20/09/2023,accept,name + country match; birth date not contradicted
+014268718,Inna Eftimova,Wikipedia,Inna EFTIMOVA,BUL,BUL,Sprinting,2011 {Retested 2012),accept,name + country match; birth date not contradicted
+014269474,Amantle Montsho,Wikipedia,Amantle MONTSHO,BOT,BOT,Sprinting,2014,accept,name + country match; birth date not contradicted
+014277405,Heike Drechsler,Wikipedia,Heike DRECHSLER,GDR,GDR,Long jump/sprinting,1980's,accept,name + country match; birth date not contradicted
+014298300,Lyubov Kremlyova,Wikipedia,Lyubov KREMLYOVA,RUS,RUS,Middle distance,1995,accept,name + country match; birth date not contradicted
+014299856,Yuliya Zaripova,Wikipedia,Yuliya ZARIPOVA,RUS,RUS,Steeplechase,2011,accept,name + country match; birth date not contradicted
+014300101,Jolanda Čeplak,Wikipedia,Jolanda ČEPLAK,SLO,SLO,Middle distance,2007,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+014300350,Olivera Jevtić,Wikipedia,Olivera JEVTIĆ,YUG,YUG,Long distance,2002,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+014321414,Mary Decker,Wikipedia,Mary DECKER,USA,USA,Middle distance,1996,accept,name + country match; birth date not contradicted
+014329603,Mohammed AMAN,AIU,Mohammed AMAN,ETH,ETH,Middle Distance (800m-1500m),30/01/2021,accept,name + country match; birth date not contradicted
+014343775,Wallace Spearmon,Wikipedia,Wallace SPEARMON,USA,USA,Sprinting,2014,accept,name + country match; birth date not contradicted
+014344095,Diane Williams,Wikipedia,Diane WILLIAMS,USA,USA,Sprinting,,accept,name + country match; birth date not contradicted
+014344573,Martti Vainio,Wikipedia,Martti VAINIO,FIN,FIN,Long distance,1984  1983–1984,accept,name + country match; birth date not contradicted
+014345100,Irina Slyusar,Wikipedia,Irina SLYUSAR,URS,URS,Sprinting,1991,accept,name + country match; birth date not contradicted
+014345105,Larry Myricks,Wikipedia,Larry MYRICKS,USA,USA,Long jump,1990,accept,name + country match; birth date not contradicted
+014346354,Juan Núñez,Wikipedia,Juan NÚŃEZ,DOM,DOM,Sprinting,1983,accept,name + country match; birth date not contradicted
+014348248,Ben Johnson,Wikipedia,Ben JOHNSON,CAN,CAN,Sprinting,1988  1989  1993  1999,accept,name + country match; birth date not contradicted
+014348284,Rosa Colorado,Wikipedia,Rosa COLORADO,ESP,ESP,Hurdling,1980,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+014350001,Delisa Walton-Floyd,Wikipedia,Delisa WALTON-FLOYD,USA,USA,Middle distance,1991,accept,name + country match; birth date not contradicted
+014352334,Alberto Salazar,Wikipedia,Alberto SALAZAR,USA,USA,Coach,2019,accept,name + country match; birth date not contradicted
+014353320,Tony Sharpe,Wikipedia,Tony SHARPE,CAN,CAN,Sprinting,1980s,accept,name + country match; birth date not contradicted
+014354398,John Ngugi,Wikipedia,John NGUGI,KEN,KEN,Long distance,1993,accept,name + country match; birth date not contradicted
+014355288,Antoine Richard,Wikipedia,Antoine RICHARD,FRA,FRA,Sprinting,1987,accept,name + country match; birth date not contradicted
+014355302,Desai Williams,Wikipedia,Desai WILLIAMS,CAN,CAN,Sprinting,1980s,accept,name + country match; birth date not contradicted
+014355358,Molly Killingbeck,Wikipedia,Molly KILLINGBECK,CAN,CAN,Sprinting,1980's,accept,name + country match; birth date not contradicted
+014359030,Ronald Desruelles,Wikipedia,Ronald DESRUELLES,BEL,BEL,Long jump,1980,accept,name + country match; birth date not contradicted
+014359080,Tatyana Kazankina,Wikipedia,Tatyana KAZANKINA,URS,URS,Middle distance,1984,accept,name + country match; birth date not contradicted
+014359115,Totka Petrova,Wikipedia,Totka PETROVA,BUL,BUL,Middle distance,1979,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+014367164,Bralon TAPLIN,AIU,Bralon TAPLIN,GRN,GRN,Sprints(400m or less),13/04/2019,accept,name + country match; birth date not contradicted
+014657164,Kipyegon Bett,Wikipedia,Kipyegon BETT,KEN,KEN,800 m,2017,accept,name + country match; birth date not contradicted
+014941400,Amaka Ogoegbunam,Wikipedia,Amaka OGOEGBUNAM,NGR,NGR,Sprinting,2009,accept,name + country match; birth date not contradicted
+14165271,Julio Rey,Wikipedia,Julio REY,ESP,ESP,Long distance,1999,accept,name + country match; birth date not contradicted
+14165596,Ángel Mullera,Wikipedia,Ángel MULLERA,ESP,ESP,Steeplechase,2015,accept,name + country match; birth date not contradicted
+14166106,Antonio David Jiménez,Wikipedia,Antonio David JIMÉNEZ,ESP,ESP,Steeplechase,2014,accept,name + country match; birth date not contradicted
+14166477,Alberto García,Wikipedia,Alberto GARCÍA,ESP,ESP,"Long distance, cross country",2003,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14167058,José Luis Blanco,Wikipedia,José Luis BLANCO,ESP,ESP,Middle distance,2010,accept,name + country match; birth date not contradicted
+14175190,Bruno de Barros,Wikipedia,Bruno DE BARROS,BRA,BRA,Sprinting,2009,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14176309,Onalenna Baloyi,Wikipedia,Onalenna BALOYI,BOT,BOT,Middle distance,2010,accept,name + country match; birth date not contradicted
+14177409,Mohammed Mourhit,Wikipedia,Mohammed MOURHIT,BEL,BEL,Middle/Long distance,2002,accept,name + country match; birth date not contradicted
+14177412,Hassan Mourhit,Wikipedia,Hassan MOURHIT,BEL,BEL,Long distance,2008,accept,name + country match; birth date not contradicted
+14177697,Damien Broothaerts,Wikipedia,Damien BROOTHAERTS,BEL,BEL,Hurdling,2011,accept,name + country match; birth date not contradicted
+14178302,Mark McKoy,Wikipedia,Mark MCKOY,CAN,CAN,Hurdling,1980's,accept,name + country match; birth date not contradicted
+14178328,Elmar Lichtenegger,Wikipedia,Elmar LICHTENEGGER,AUT,AUT,Hurdling,20032007,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14178860,Joshua Ross,Wikipedia,Joshua ROSS,AUS,AUS,Sprinting,2013,accept,name + country match; birth date not contradicted
+14179989,Dean Capobianco,Wikipedia,Dean CAPOBIANCO,AUS,AUS,Sprinting,1996,accept,name + country match; birth date not contradicted
+14180633,Ali Saïdi-Sief,Wikipedia,Ali SAIDI-SIEF,ALG,ALG,Long distance,2001,accept,name + country match; birth date not contradicted
+14180973,Geronimo Goeloe,Wikipedia,Geronimo GOELOE,AHO,AHO,Sprinting,2008,accept,name + country match; birth date not contradicted
+14181307,Alemayehu Bezabeh,Wikipedia,Alemayehu BEZABEH,ESP,ESP,Middle/Long distance,2010,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14183852,Christophe Cheval,Wikipedia,Christophe CHEVAL,FRA,FRA,Sprinting,2001,accept,name + country match; birth date not contradicted
+14183878,Fouad Chouki,Wikipedia,Fouad CHOUKI,FRA,FRA,Middle distance,2003,accept,name + country match; birth date not contradicted
+14184295,Frédéric Denis,Wikipedia,Frédéric DENIS,FRA,FRA,Steeplechase,2007,accept,name + country match; birth date not contradicted
+14185360,Hassan Hirt,Wikipedia,Hassan HIRT,FRA,FRA,Long distance,2012,accept,name + country match; birth date not contradicted
+14185606,Héni Kechi,Wikipedia,Héni KECHI,FRA,FRA,Sprinting,2007,accept,name + country match; birth date not contradicted
+14185608,Naman Keïta,Wikipedia,Naman KEITA,FRA,FRA,"Hurdling, sprinting",2007,accept,name + country match; birth date not contradicted
+14185697,Florent Lacasse,Wikipedia,Florent LACASSE,FRA,FRA,Middle distance,2007,accept,name + country match; birth date not contradicted
+14186281,Pascal Maran,Wikipedia,Pascal MARAN,FRA,FRA,Hurdling,1997,accept,name + country match; birth date not contradicted
+14188745,Gary Cadogan,Wikipedia,Gary CADOGAN,GBR,,"Sprinting, hurdling",1998,accept,name + country match; birth date not contradicted
+14188803,Dwain Chambers,Wikipedia,Dwain CHAMBERS,GBR,,Sprinting,2003,accept,name + country match; birth date not contradicted
+14188828,Linford Christie,Wikipedia,Linford CHRISTIE,GBR,,Sprinting,1999,accept,name + country match; birth date not contradicted
+14189912,Mark Lewis-Francis,Wikipedia,Mark LEWIS-FRANCIS,GBR,,Sprinting,2005,accept,name + country match; birth date not contradicted
+14189929,Jason Livingston,Wikipedia,Jason LIVINGSTON,GBR,,Sprinting,1992,accept,name + country match; birth date not contradicted
+14190587,Mark Richardson,Wikipedia,Mark RICHARDSON,GBR,,Sprinting,1999,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14191138,Gareth Warburton,Wikipedia,Gareth WARBURTON,GBR,GBR,Middle distance,2014,accept,name + country match; birth date not contradicted
+14191260,Rhys Williams,Wikipedia,Rhys WILLIAMS,GBR,GBR,Hurdling,2014,accept,name + country match; birth date not contradicted
+14191456,Falk Balzer,Wikipedia,Falk BALZER,GER,GER,Hurdling,2001,accept,name + country match; birth date not contradicted
+14192236,Thomas Goller,Wikipedia,Thomas GOLLER,GER,GER,Hurdling,2010,accept,name + country match; birth date not contradicted
+14194940,Aziz Zakari,Wikipedia,Aziz ZAKARI,GHA,GHA,Sprinting,2006,accept,name + country match; birth date not contradicted
+14195130,Anastasios Gousis,Wikipedia,Anastasios GOUSIS,GRE,GRE,Sprinting,2008,accept,name + country match; birth date not contradicted
+14195459,Dimitrios Regas,Wikipedia,Dimitrios REGAS,GRE,GRE,Sprinting,2008,accept,name + country match; birth date not contradicted
+14197128,Géza Pauer,Wikipedia,Géza PAUER,HUN,HUN,Sprinting,2006,accept,name + country match; birth date not contradicted
+14198853,Martin Fagan,Wikipedia,Martin FAGAN,IRL,IRL,"Marathon, half-marathon",2011,accept,name + country match; birth date not contradicted
+14198953,Cathal Lombard,Wikipedia,Cathal LOMBARD,IRL,IRL,Middle distance,2004,accept,name + country match; birth date not contradicted
+14200678,Andrea Longo,Wikipedia,Andrea LONGO,ITA,ITA,Middle distance,2001,accept,name + country match; birth date not contradicted
+14201797,Marvin Anderson,Wikipedia,Marvin ANDERSON,JAM,JAM,Sprinting,2009,accept,name + country match; birth date not contradicted
+14201842,Yohan Blake,Wikipedia,Yohan BLAKE,JAM,JAM,Sprinting,2009,accept,name + country match; birth date not contradicted
+14202069,Patrick Jarrett,Wikipedia,Patrick JARRETT,JAM,JAM,Sprinting,2001,accept,name + country match; birth date not contradicted
+14202146,Steve Mullings,Wikipedia,Steve MULLINGS,JAM,JAM,Sprinting,20042011,accept,name + country match; birth date not contradicted
+14202176,Asafa Powell,Wikipedia,Asafa POWELL,JAM,JAM,Sprinting,2013,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14202178,Donovan Powell,Wikipedia,Donovan POWELL,JAM,JAM,Sprinting,1995,accept,name + country match; birth date not contradicted
+14202249,Lansford Spence,Wikipedia,Lansford SPENCE,JAM,JAM,Sprinting,2009,accept,name + country match; birth date not contradicted
+14207928,Simon Kemboi,Wikipedia,Simon KEMBOI,KEN,KEN,Sprinting,2000,accept,name + country match; birth date not contradicted
+14209873,William Tanui,Wikipedia,William TANUI,KEN,KEN,Middle distance,1993,accept,name + country match; birth date not contradicted
+14210781,Mohammed Shaween,Wikipedia,Mohammed SHAWEEN,KSA,KSA,Middle distance,2011,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14211847,Ahmed Baday,Wikipedia,Ahmed BADAY,MAR,MAR,Long distance,2010,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14211901,Yassine Bensghir,Wikipedia,Yassine BENSGHIR,MAR,MAR,Middle distance,2014,accept,name + country match; birth date not contradicted
+14211934,Brahim Boulami,Wikipedia,Brahim BOULAMI,MAR,MAR,Steeplechace,2002,accept,name + country match; birth date not contradicted
+14211964,Jamel Chatbi,Wikipedia,Jamel CHATBI,MAR,MAR,Steeplechase,2009,accept,name + country match; birth date not contradicted
+14212103,Mohamed El Hachimi,Wikipedia,Mohamed EL HACHIMI,MAR,MAR,Long distance,20122014,accept,name + country match; birth date not contradicted
+14212103,Mohamed El Hachimi,Wikipedia,Mohamed EL HACHIMI,MAR,MAR,Long distance,2014,accept,name + country match; birth date not contradicted
+14212132,Hamid Ezzine,Wikipedia,Hamid EZZINE,MAR,MAR,Steeplechase,2009,accept,name + country match; birth date not contradicted
+14212164,Abderrahim Goumri,Wikipedia,Abderrahim GOUMRI,MAR,MAR,Marathon,2009,accept,name + country match; birth date not contradicted
+14212177,Abdelkader Hachlaf,Wikipedia,Abdelkader HACHLAF,MAR,MAR,Middle distance,2004,accept,name + country match; birth date not contradicted
+14212259,Adil Kaouch,Wikipedia,Adil KAOUCH,MAR,MAR,Middle distance,2007,accept,name + country match; birth date not contradicted
+14212287,Amine Laâlou,Wikipedia,Amine LAALOU,MAR,MAR,Middle distance,20122016,accept,name + country match; birth date not contradicted
+14212293,Aziz Lahbabi,Wikipedia,Aziz LAHBABI,MAR,MAR,Long distance,2011,accept,name + country match; birth date not contradicted
+14212465,Mustapha Sdad,Wikipedia,Mustapha SDAD,MAR,MAR,Hurdling,2002,accept,name + country match; birth date not contradicted
+14212499,Khalid Tighazouine,Wikipedia,Khalid TIGHAZOUINE,MAR,MAR,Middle distance,2004,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14214363,Gregory Sedoc,Wikipedia,Gregory SEDOC,NED,NED,Hurdling,2011,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14214857,Chakir Boujattaoui,Wikipedia,Chakir BOUJATTAOUI,MAR,MAR,Long-distance,2010,accept,name + country match; birth date not contradicted
+14214931,Daniel Effiong,Wikipedia,Daniel EFFIONG,NGR,NGR,Sprinting,1995,accept,name + country match; birth date not contradicted
+14215423,Aham Okeke,Wikipedia,Aham OKEKE,NOR,NOR,Sprinting,19942006,accept,name + country match; birth date not contradicted
+14215984,Barakat Al-Harthi,Wikipedia,Barakat AL HARTHI,OMA,OMA,Sprinting,2011,accept,name + country match; birth date not contradicted
+14218764,Hector Carrasquillo,Wikipedia,Hector CARRASQUILLO,PUR,PUR,Sprinting,2011,accept,name + country match; birth date not contradicted
+14218820,Enrique Llanos,Wikipedia,Enrique LLANOS,PUR,PUR,Hurdling,2008,accept,name + country match; birth date not contradicted
+14219053,Abubaker Ali Kamal,Wikipedia,Abubaker Ali KAMAL,QAT,QAT,Middle distance,2011,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14219084,Musa Amer Obaid,Wikipedia,Musa Amer OBAID,QAT,QAT,Steeplechase,2006,accept,name + country match; birth date not contradicted
+14220435,Simon Magakwe,Wikipedia,Simon MAGAKWE,RSA,RSA,Sprinting,2014,accept,name + country match; birth date not contradicted
+14220645,Ofentse Mogawane,Wikipedia,Ofentse MOGAWANE,RSA,RSA,Sprinting,2006,accept,name + country match; birth date not contradicted
+14221624,Denis Alekseyev,Wikipedia,Denis ALEKSEYEV,RUS,RUS,Sprinting,2013,accept,name + country match; birth date not contradicted
+14221966,Nikolay CHAVKIN,AIU,Nikolay CHAVKIN,RUS,RUS,LongDistance (3000m+),04/07/2012,accept,name + country match; birth date not contradicted
+14222216,Anton Galkin,Wikipedia,Anton GALKIN,RUS,RUS,Sprinting,2004,accept,name + country match; birth date not contradicted
+14223230,Ildar Minshin,Wikipedia,Ildar MINSHIN,RUS,RUS,Steeplechase,2009,accept,name + country match; birth date not contradicted
+14224371,Roman Usov,Wikipedia,Roman USOV,RUS,RUS,Steeplechase,2008,accept,name + country match; birth date not contradicted
+14224967,Horace Dove-Edwin,Wikipedia,Horace DOVE-EDWIN,SLE,SLE,Sprinting,1994,accept,name + country match; birth date not contradicted
+14226337,Cédric Nabe,Wikipedia,Cédric NABE,SUI,SUI,Sprinting,2011,accept,name + country match; birth date not contradicted
+14228970,Ato Boldon,Wikipedia,Ato BOLDON,TTO,TTO,Sprinting,2001,accept,name + country match; birth date not contradicted
+14234181,John Capel,Wikipedia,John CAPEL,USA,USA,Sprinting,2004  2006,accept,name + country match; birth date not contradicted
+14234880,Ramon Clay,Wikipedia,Ramon CLAY,USA,USA,Sprinting,2000–2004,accept,name + country match; birth date not contradicted
+14235549,Shawn Crawford,Wikipedia,Shawn CRAWFORD,USA,USA,Sprinting,2012,accept,name + country match; birth date not contradicted
+14236812,Jon Drummond,Wikipedia,Jon DRUMMOND,USA,USA,Coach,2012/2013,accept,name + country match; birth date not contradicted
+14237998,Greg Foster,Wikipedia,Greg FOSTER,USA,USA,Hurdling,1990,accept,name + country match; birth date not contradicted
+14238562,Justin Gatlin,Wikipedia,Justin GATLIN,USA,USA,Sprinting,2001  2006,accept,name + country match; birth date not contradicted
+14238588,Tyson Gay,Wikipedia,Tyson GAY,USA,USA,Sprinting,2013 2012–2013,accept,name + country match; birth date not contradicted
+14240095,Alvin Harrison,Wikipedia,Alvin HARRISON,USA,USA,Sprinting,2004,accept,name + country match; birth date not contradicted
+14240100,Calvin Harrison,Wikipedia,Calvin HARRISON,USA,USA,Sprinting,19932003,accept,name + country match; birth date not contradicted
+14240332,Floyd Heard,Wikipedia,Floyd HEARD,USA,USA,Sprinting,2000,accept,name + country match; birth date not contradicted
+14241886,Mark Jelks,Wikipedia,Mark JELKS,USA,USA,Sprinting,2010,accept,name + country match; birth date not contradicted
+14244008,Carl Lewis,Wikipedia,Carl LEWIS,USA,USA,"Sprinting, long jump",,accept,name + country match; birth date not contradicted
+14244520,Chris Lukezic,Wikipedia,Chris LUKEZIC,USA,USA,Middle distance,2010,accept,name + country match; birth date not contradicted
+14245966,LaShawn Merritt,Wikipedia,LaShawn MERRITT,USA,USA,Sprinting,2009/2010,accept,name + country match; birth date not contradicted
+14246267,Dennis Mitchell,Wikipedia,Dennis MITCHELL,USA,USA,Sprinting,1998BALCO scandal,accept,name + country match; birth date not contradicted
+14246404,Tim Montgomery,Wikipedia,Tim MONTGOMERY,USA,USA,Sprinting,2001 2000,accept,name + country match; birth date not contradicted
+14248378,Antonio Pettigrew,Wikipedia,Antonio PETTIGREW,USA,USA,400 m,1997–2001,accept,name + country match; birth date not contradicted
+14248424,Chris Phillips,Wikipedia,Chris PHILLIPS,USA,USA,110 m hurdles,2003,accept,name + country match; birth date not contradicted
+14249424,Butch Reynolds,Wikipedia,Butch REYNOLDS,USA,USA,Sprinting,1990,accept,name + country match; birth date not contradicted
+14250060,Duane Ross,Wikipedia,Duane ROSS,USA,USA,Hurdling,2001,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14251926,Wallace Spearmon,Wikipedia,Wallace SPEARMON,USA,USA,Sprinting,2014,accept,name + country match; birth date not contradicted
+14253034,Eric Thomas,Wikipedia,Eric THOMAS,USA,USA,Hurdling,2003,accept,name + country match; birth date not contradicted
+14253980,Larry Wade,Wikipedia,Larry WADE,USA,USA,Hurdling,2004,accept,name + country match; birth date not contradicted
+14254947,Bernard Williams,Wikipedia,Bernard WILLIAMS,USA,USA,Sprinting,2004,accept,name + country match; birth date not contradicted
+14255735,Jerome YOUNG,AIU,Jerome YOUNG,USA,USA,Sprints(400m or less),23/07/2004,accept,name + country match; birth date not contradicted
+14255735,Jerome Young,Wikipedia,Jerome YOUNG,USA,USA,Sprinting,19992004,accept,name + country match; birth date not contradicted
+14257318,Patricia Girard,Wikipedia,Patricia GIRARD,FRA,FRA,Sprinting,1990,accept,name + country match; birth date not contradicted
+14257602,Latifa Essarokh,Wikipedia,Latifa ESSAROKH,FRA,FRA,Middle distance,2006,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14257976,Julie Coulaud,Wikipedia,Julie COULAUD,FRA,FRA,Middle/Long distance,2008,accept,name + country match; birth date not contradicted
+14260738,Amaia Piedra,Wikipedia,Amaia PIEDRA,ESP,ESP,Long distance,2005,accept,name + country match; birth date not contradicted
+14260871,Josephine ONYIA,AIU,Josephine ONYIA,ESP,ESP,100m Hurdles; Sprints(400m or less),21/08/2015,accept,name + country match; birth date not contradicted
+14260871,Josephine Onyia,Wikipedia,Josephine ONYIA,ESP,ESP,Hurdling,2008  2011  2015,accept,name + country match; birth date not contradicted
+14261710,Marta Dominguez,Wikipedia,Marta DOMÍNGUEZ,ESP,ESP,Middle distance,2009,accept,name + country match; birth date not contradicted
+14263312,Alissa Kallinikou,Wikipedia,Alissa KALLINIKOU,CYP,CYP,Sprinting,2008,accept,name + country match; birth date not contradicted
+14263752,Vanja Perišić,Wikipedia,Vanja PERIŠIĆ,CRO,CRO,Middle distance,2008 (Sample re-analysed 2009),accept,name + country match; birth date not contradicted
+14265114,Wang Jing,Wikipedia,Jing WANG,CHN,CHN,Sprinting,2009,accept,name + country match; birth date not contradicted
+14265236,Sun Yingjie,Wikipedia,Yingjie SUN,CHN,CHN,Long distance,2005,accept,name + country match; birth date not contradicted
+14266039,Li Ji,Wikipedia,Ji LI,CHN,CHN,Long distance,2001,accept,name + country match; birth date not contradicted
+14266890,Kaltouma Nadjina,Wikipedia,Kaltouma NADJINA,CHA,CHA,Sprinting,2009,accept,name + country match; birth date not contradicted
+14268200,Venolyn Clarke,Wikipedia,Venolyn CLARKE,CAN,CAN,Sprinting,2001,accept,name + country match; birth date not contradicted
+14268465,Esther Akinsulie,Wikipedia,Esther AKINSULIE,CAN,CAN,Sprinting,2013,accept,name + country match; birth date not contradicted
+14268523,Daniela Yordanova,Wikipedia,Daniela YORDANOVA,BUL,BUL,Middle distance,2008,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14268617,Tezdzhan NAIMOVA,AIU,Tezdzhan NAIMOVA,BUL,BUL,100m Hurdles; Sprints(400m or less),03/03/2013,accept,name + country match; birth date not contradicted
+14268663,Teodora Kolarova,Wikipedia,Teodora KOLAROVA,BUL,BUL,Middle distance,2007,accept,name + country match; birth date not contradicted
+14268808,Lucimar Teodoro,Wikipedia,Lucimar TEODORO,BRA,BRA,Hurdling,2009,accept,name + country match; birth date not contradicted
+14269823,Natallia Kareiva,Wikipedia,Natallia KAREIVA,BLR,BLR,Middle distance,2010,accept,name + country match; birth date not contradicted
+14270803,Susanne Pumper,Wikipedia,Susanne PUMPER,AUT,AUT,Long distance,2008 2013,accept,name + country match; birth date not contradicted
+14270936,Stephanie Graf,Wikipedia,Stephanie GRAF,AUT,AUT,Middle distance,2003,accept,name + country match; birth date not contradicted
+14272848,Zahra Bouras,Wikipedia,Zahra BOURAS,ALG,ALG,Middle-distance,2012,accept,name + country match; birth date not contradicted
+14272858,Amina BETTICHE,AIU,Amina BETTICHE,ALG,ALG,LongDistance (3000m+),28/01/2024,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14274338,Ruddy Zang Milama,Wikipedia,Ruddy ZANG MILAMA,GAB,GAB,Sprinting,2014,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14275963,Christine Ohuruogu,Wikipedia,Christine OHURUOGU,GBR,,Sprinting,2006,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14277198,Grit Breuer,Wikipedia,Grit BREUER,GER,GER,Sprinting,1992,accept,name + country match; birth date not contradicted
+14277479,Florence Ekpo-Umoh,Wikipedia,Florence EKPO-UMOH,GER,GER,Sprinting,2003,accept,name + country match; birth date not contradicted
+14282902,Mandeep Kaur,Wikipedia,Mandeep KAUR,IND,IND,Sprinting,2011,accept,name + country match; birth date not contradicted
+14283604,LaVerne Jones-Ferrette,Wikipedia,LaVerne JONES-FERRETTE,ISV,ISV,Sprinting,2010,accept,name + country match; birth date not contradicted
+14285518,Tahesia Harrigan-Scott,Wikipedia,Tahesia HARRIGAN-SCOTT,IVB,IVB,Sprinting,2011,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14285680,Shelly-Ann Fraser-Pryce,Wikipedia,Shelly-Ann FRASER-PRYCE,JAM,JAM,Sprinting,2010,accept,name + country match; birth date not contradicted
+14285909,Sherone Simpson,Wikipedia,Sherone SIMPSON,JAM,JAM,Sprinting,2013,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14288707,Olga Shishigina,Wikipedia,Olga SHISHIGINA,KAZ,KAZ,Hurdling,1996,accept,name + country match; birth date not contradicted
+14288715,Anastasiya Soprunova,Wikipedia,Anastasiya SOPRUNOVA,KAZ,KAZ,Hurdling,2016,accept,name + country match; birth date not contradicted
+14288728,Olga Tereshkova,Wikipedia,Olga TERESHKOVA,KAZ,KAZ,400 metres,20112014,accept,name + country match; birth date not contradicted
+14288802,Emily Chebet,Wikipedia,Emily CHEBET,KEN,KEN,"Long distance, cross country",2015,accept,name + country match; birth date not contradicted
+14288949,Lydia Cheromei,Wikipedia,Lydia CHEROMEI,KEN,KEN,Long distance,2005,accept,name + country match; birth date not contradicted
+14290119,Hannah Cooper,Wikipedia,Hannah COOPER,LBR,LBR,Sprinting,1999,accept,name + country match; birth date not contradicted
+14290565,Seltana Aït Hammou,Wikipedia,Seltana AIT HAMMOU,MAR,MAR,Middle distance,2008,accept,name + country match; birth date not contradicted
+14290568,Mariem Alaoui Selsouli,Wikipedia,Mariem ALAOUI SELSOULI,MAR,MAR,Middle distance,2009 2012,accept,name + country match; birth date not contradicted
+14290676,Halima HACHLAF,AIU,Halima HACHLAF,MAR,MAR,Middle Distance (800m-1500m),17/01/2021,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14290676,Halima Hachlaf,Wikipedia,Halima HACHLAF,MAR,MAR,Long-distance,2013,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14290714,Asmae Leghzaoui,Wikipedia,Asmae LEGHZAOUI,MAR,MAR,Middle distance,2003,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14290744,Nadia Noujani,Wikipedia,Nadia NOUJANI,MAR,MAR,Long distance,2014,accept,name + country match; birth date not contradicted
+14290753,Hanane Ouhaddou,Wikipedia,Hanane OUHADDOU,MAR,MAR,Steeplechase,2009,accept,name + country match; birth date not contradicted
+14290816,Norjannah Hafiszah Jamaludin,Wikipedia,Norjannah HAFISZAH JAMALUDIN,MAS,MAS,Sprinting,2011,accept,name + country match; birth date not contradicted
+14290892,Olga Cristea,Wikipedia,Olga CRISTEA,MDA,MDA,Middle-distance,2010,accept,name + country match; birth date not contradicted
+14292316,Folashade Abugan,Wikipedia,Folashade ABUGAN,NGR,NGR,Sprinting,2010,accept,name + country match; birth date not contradicted
+14292330,Blessing OKAGBARE,AIU,Blessing OKAGBARE,NGR,NGR,Sprints(400m or less),20/06/2021,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14292387,Christy Ekpukhon,Wikipedia,Christy EKPUKHON,NGR,NGR,Sprinting,2008,accept,name + country match; birth date not contradicted
+14292428,Gloria Kemasuode,Wikipedia,Gloria KEMASUODE,NGR,NGR,Sprinting,2009,accept,name + country match; birth date not contradicted
+14292505,Oludamola Osayomi,Wikipedia,Oludamola OSAYOMI,NGR,NGR,Sprinting,2010,accept,name + country match; birth date not contradicted
+14294989,Sara Moreira,Wikipedia,Sara MOREIRA,POR,POR,Long-distance,2011,accept,name + country match; birth date not contradicted
+14295434,Roxana Bârcă,Wikipedia,Roxana BÂRCĂ,ROU,ROU,Long distance running,2013,accept,name + country match; birth date not contradicted
+14295587,Corina DUMBRAVEAN,AIU,Corina DUMBRĂVEAN,ROU,ROU,,18/05/2010,accept,name + country match; birth date not contradicted
+14297186,Inga Abitova,Wikipedia,Inga ABITOVA,RUS,RUS,Long distance,2009,accept,name + country match; birth date not contradicted
+14297233,Anna Alminova,Wikipedia,Anna ALMINOVA,RUS,RUS,Middle distance,2010  2009,accept,name + country match; birth date not contradicted
+14297513,Svetlana Cherkasova,Wikipedia,Svetlana CHERKASOVA,RUS,RUS,Middle distance,2007,accept,name + country match; birth date not contradicted
+14297559,Yelena Churakova,Wikipedia,Yelena CHURAKOVA,RUS,RUS,Hurdling,2013,accept,name + country match; birth date not contradicted
+14297847,Yelizaveta Grechishnikova,Wikipedia,Yelizaveta GRECHISHNIKOVA,RUS,RUS,Long distance,2009,accept,name + country match; birth date not contradicted
+14297855,Lidiya Grigoryeva,Wikipedia,Lidiya GRIGORYEVA,RUS,RUS,Long distance,2009,accept,name + country match; birth date not contradicted
+14298016,Anastasiya Kapachinskaya,Wikipedia,Anastasiya KAPACHINSKAYA,RUS,RUS,Sprinting,2004,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14298143,Svetlana Klyuka,Wikipedia,Svetlana KLYUKA,RUS,RUS,Middle distance,2009,accept,name + country match; birth date not contradicted
+14298217,Yelena KOROBKINA,AIU,Yelena KOROBKINA,RUS,RUS,LongDistance (3000m+),02/07/2013,accept,name + country match; birth date not contradicted
+14298246,Yekaterina Kostetskaya,Wikipedia,Yekaterina KOSTETSKAYA,RUS,RUS,Middle distance,2011,accept,name + country match; birth date not contradicted
+14298416,Svetlana Laukhova,Wikipedia,Svetlana LAUKHOVA,RUS,RUS,Hurdling,2001,accept,name + country match; birth date not contradicted
+14298946,Svetlana KARAMASHEVA,AIU,Svetlana KARAMASHEVA,RUS,RUS,LongDistance (3000m+),10/02/2021,accept,name + country match; birth date not contradicted
+14298965,Yevgeniya POLYAKOVA,AIU,Yevgeniya POLYAKOVA,RUS,RUS,Sprints(400m or less),20/06/2012,accept,name + country match; birth date not contradicted
+14298992,Svetlana Pospelova,Wikipedia,Svetlana POSPELOVA,RUS,RUS,400 m,2000,accept,name + country match; birth date not contradicted
+14299271,Natalya SHEKHODANOVA,AIU,Natalya SHEKHODANOVA,RUS,RUS,100m Hurdles; Sprints(400m or less),22/02/2004,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14299271,Natalya Shekhodanova,Wikipedia,Natalya SHEKHODANOVA,RUS,RUS,Hurdling,19962004,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14299314,Liliya Shobukhova,Wikipedia,Liliya SHOBUKHOVA,RUS,RUS,Marathon,2009,accept,name + country match; birth date not contradicted
+14299411,Yelena Soboleva,Wikipedia,Yelena SOBOLEVA,RUS,RUS,Middle distance,2007,accept,name + country match; birth date not contradicted
+14299506,Olesya Syreva,Wikipedia,Olesya SYREVA,RUS,RUS,Middle distance,20112015,accept,name + country match; birth date not contradicted
+14299581,Tatyana TOMASHOVA,AIU,Tatyana TOMASHOVA,RUS,RUS,Middle Distance (800m-1500m),21/06/2012,accept,name + country match; birth date not contradicted
+14299581,Tatyana Tomashova,Wikipedia,Tatyana TOMASHOVA,RUS,RUS,Middle distance,2007,accept,name + country match; birth date not contradicted
+14299689,Kseniya Ryzhova,Wikipedia,Kseniya RYZHOVA,RUS,RUS,Sprinting,2014,accept,name + country match; birth date not contradicted
+14299801,Olga Yegorova,Wikipedia,Olga YEGOROVA,RUS,RUS,Distance,2007,accept,name + country match; birth date not contradicted
+14300061,Tameka Williams,Wikipedia,Tameka WILLIAMS,SKN,SKN,Sprinting,2012,accept,name + country match; birth date not contradicted
+14300614,Julie Baumann,Wikipedia,Julie BAUMANN,CAN,CAN,Hurdling,1989,accept,name + country match; birth date not contradicted
+14301360,Letitia Vriesde,Wikipedia,Letitia VRIESDE,SUR,SUR,Middle distance,2003,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14302580,Mounira Al-Saleh,Wikipedia,Mounira AL SALEH,SYR,SYR,Sprinting,2005  2010,accept,name + country match; birth date not contradicted
+14302586,Ghofrane Mohammad,Wikipedia,Ghofrane MOHAMMAD,SYR,SYR,Hurdling,2012,accept,name + country match; birth date not contradicted
+14302765,Yelena Ryabova,Wikipedia,Yelena RYABOVA,TKM,TKM,Sprinting,2013,accept,name + country match; birth date not contradicted
+14303004,Semoy Hackett,Wikipedia,Semoy HACKETT,TTO,TTO,Sprinting,20112012,accept,name + country match; birth date not contradicted
+14303217,Alemitu Bekele,Wikipedia,Alemitu BEKELE,TUR,TUR,Long distance,2009,accept,name + country match; birth date not contradicted
+14303222,Aslı Çakır Alptekin,Wikipedia,Asli CAKIR ALPTEKIN,TUR,TUR,Middle distance/steeplechase,2004  2010,accept,name + country match; birth date not contradicted
+14303299,Yeliz Kurt,Wikipedia,Yeliz KURT,TUR,TUR,Middle distance,2013,accept,name + country match; birth date not contradicted
+14303324,Pınar Saka,Wikipedia,Pınar SAKA,TUR,TUR,Sprinting,2010,accept,name + country match; birth date not contradicted
+14303344,Binnaz Uslu,Wikipedia,Binnaz USLU,TUR,TUR,Running,20072011 (sample re-analysed 2013),accept,name + country match; birth date not contradicted
+14303348,Nevin Yanit,Wikipedia,Nevin YANIT,TUR,TUR,Hurdling,2013,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14303437,Yuliya Balykina,Wikipedia,Yuliya BALYKINA,BLR,BLR,Sprinting,2013,accept,name + country match; birth date not contradicted
+14303916,Anna Mishchenko,Wikipedia,Anna MISHCHENKO,UKR,UKR,Middle distance,2012,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14304022,Nataliya Pyhyda,Wikipedia,Nataliya PYHYDA,UKR,UKR,Sprinting,2009,accept,name + country match; birth date not contradicted
+14304082,Mariya Ryemyen,Wikipedia,Mariya RYEMYEN,UKR,UKR,Sprinting,2014,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14304163,Anzhelika Shevchenko,Wikipedia,Anzhelika SHEVCHENKO,UKR,UKR,Middle distance,2011,accept,name + country match; birth date not contradicted
+14304178,Svitlana Shmidt,Wikipedia,Svitlana SHMIDT,UKR,UKR,Middle distance,2012,accept,name + country match; birth date not contradicted
+14304251,Nataliya Tobias,Wikipedia,Nataliya TOBIAS,UKR,UKR,Middle distance,2011,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14304342,Antonina Yefremova,Wikipedia,Antonina YEFREMOVA,UKR,UKR,Sprinting,2012,accept,name + country match; birth date not contradicted
+14304366,Olha Zemlyak,Wikipedia,Olha ZEMLYAK,UKR,UKR,Sprinting,2009,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14307687,Hazel Clark,Wikipedia,Hazel CLARK,USA,USA,Middle distance,2001,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14307934,Michelle Collins,Wikipedia,Michelle COLLINS,USA,USA,Sprinting,2002–2004,accept,name + country match; birth date not contradicted
+14309386,Debbie Dunn,Wikipedia,Debbie DUNN,USA,USA,Sprinting,2012,accept,name + country match; birth date not contradicted
+14309556,Torri Edwards,Wikipedia,Torri EDWARDS,USA,USA,Sprinting,2004,accept,name + country match; birth date not contradicted
+14310623,Chryste Gaines,Wikipedia,Chryste GAINES,USA,USA,Sprinting,20032005,accept,name + country match; birth date not contradicted
+14313432,Regina Jacobs,Wikipedia,Regina JACOBS,USA,USA,Middle distance,2003,accept,name + country match; birth date not contradicted
+14313964,Marion Jones,Wikipedia,Marion JONES,USA,USA,Sprinting/Long jump,2000–2006,accept,name + country match; birth date not contradicted
+14316139,LaVonna Martin-Floreal,Wikipedia,LaVonna MARTIN-FLOREAL,USA,USA,Hurdling,1991,accept,name + country match; birth date not contradicted
+14317013,Inger Miller,Wikipedia,Inger MILLER,USA,USA,Sprinting,1999,accept,name + country match; birth date not contradicted
+14324056,Kelli White,Wikipedia,Kelli WHITE,USA,USA,Sprinting,20032000–2003,accept,name + country match; birth date not contradicted
+14325015,Sitora KHAMIDOVA,AIU,Sitora KHAMIDOVA,UZB,UZB,LongDistance (3000m+),11/11/2023,accept,name + country match; birth date not contradicted
+14325050,Lyubov Perepelova,Wikipedia,Lyubov PEREPELOVA,UZB,UZB,Sprinting,2005,accept,name + country match; birth date not contradicted
+14330015,Mosito LEHATA,AIU,Mosito LEHATA,LES,LES,Sprints(400m or less),27/03/2021,accept,name + country match; birth date not contradicted
+14330343,Femi Ogunode,Wikipedia,Femi OGUNODE,QAT,QAT,Sprinting,2011,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14335590,Omolara Omotosho,Wikipedia,Omolara OMOTOSHO,NGR,NGR,Sprinting,2009,accept,name + country match; birth date not contradicted
+14335656,Zane ROBERTSON,AIU,Zane ROBERTSON,NZL,NZL,LongDistance (3000m+),22/05/2022,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14355881,Chantal Beaugeant,Wikipedia,Chantal BEAUGEANT,FRA,FRA,Heptathlon,1989,accept,name + country match; birth date not contradicted
+14361361,Carina HORN,AIU,Carina HORN,RSA,RSA,Sprints(400m or less),18/06/2022,accept,name + country match; birth date not contradicted
+14368938,Shelby Houlihan,Wikipedia,Shelby HOULIHAN,USA,USA,Middle/Long distance,2020,accept,name + country match; birth date not contradicted
+14370060,Federico BRUNO,AIU,Federico BRUNO,ARG,ARG,LongDistance (3000m+),25/04/2023,accept,name + country match; birth date not contradicted
+14370060,Federico Bruno,AIU,Federico BRUNO,ARG,ARG,Middle Distance (800m-1500m),12/10/2022,accept,name + country match; birth date not contradicted
+14377028,Hristina Risteska,Wikipedia,Hristina RISTESKA,MKD,,Sprinting,2015,accept,name + country match; birth date not contradicted
+14377675,Alicia Brown,Wikipedia,Alicia BROWN,CAN,CAN,Sprinting,2013,accept,name + country match; birth date not contradicted
+14377844,Bimbo Miel Ayedou,Wikipedia,Bimbo Miel AYEDOU,BEN,BEN,Sprinting,2012,accept,name + country match; birth date not contradicted
+14381878,Dutee CHAND,AIU,Dutee CHAND,IND,IND,Sprints(400m or less),05/12/2022,accept,name + country match; birth date not contradicted
+14408590,Hamza Driouch,Wikipedia,Hamza DRIOUCH,QAT,QAT,Middle distance,2012,accept,name + country match; birth date not contradicted
+14408592,Hosein KEYHANI,AIU,Hosein KEYHANI,IRI,IRI,LongDistance (3000m+),25/04/2025,accept,name + country match; birth date not contradicted
+14413307,Alice Aprot NAWOWUNA,AIU,Alice Aprot NAWOWUNA,KEN,KEN,LongDistance (3000m+),28/05/2022,accept,name + country match; birth date not contradicted
+14417600,Diego Palomeque,Wikipedia,Diego PALOMEQUE,COL,COL,400 m,2012,accept,name + country match; birth date not contradicted
+14424169,Said EL OTMANI,AIU,Said EL OTMANI,ITA,ITA,LongDistance (3000m+),12/11/2023,accept,name + country match; birth date not contradicted
+14425680,Marvin Bracy,Wikipedia,Marvin BRACY,USA,USA,Sprinting,2025,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14467967,Robert Kajuga,Wikipedia,Robert KAJUGA,RWA,RWA,Long distance,2015,accept,name + country match; birth date not contradicted
+14480114,Ak Hafiy Tajuddin Rositi,Wikipedia,Ak. Hafiy Tajuddin ROSITI,BRU,BRU,Sprinting,2013,accept,name + country match; birth date not contradicted
+14480120,Rabia ASHIQ,AIU,Rabia ASHIQ,PAK,PAK,LongDistance (3000m+),26/05/2023,accept,name + country match; birth date not contradicted
+14480171,Fahhad Mohammed ALSUBAIE,AIU,Fahhad Mohammed ALSUBAIE,KSA,KSA,Sprints(400m or less),03/10/2024,accept,name + country match; birth date not contradicted
+14497988,Sheoran NIRMLA,AIU,Sheoran NIRMLA,IND,IND,Sprints(400m or less),28/12/2022,accept,name + country match; birth date not contradicted
+14504382,Fred KERLEY,AIU,Fred KERLEY,USA,USA,Sprints(400m or less),06/12/2024,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14545375,Ahmed ABDELWAHED,AIU,Ahmed ABDELWAHED,ITA,ITA,LongDistance (3000m+),16/08/2022,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14568489,Pavel IVASHKO,AIU,Pavel IVASHKO,RUS,RUS,Sprints(400m or less),19/05/2014,accept,name + country match; birth date not contradicted
+14579422,Divine ODUDURU,AIU,Divine ODUDURU,NGR,NGR,Sprints(400m or less),12/07/2021,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14579513,Jarinter Mawia MWASYA,AIU,Jarinter Mawia MWASYA,KEN,KEN,Sprints(400m or less),26/11/2022,accept,"reviewed: within 1% of a cutoff; name, country, event group and dates consistent (Claude; author to confirm)"
+14616976,Lyubov Tsyoma,Wikipedia,Lyubov TSYOMA,RUS,RUS,Middle distance,1997,accept,name + country match; birth date not contradicted
+14636821,Yinka AJAYI,AIU,Yinka AJAYI,NGR,NGR,Sprints(400m or less),23/12/2021,accept,name + country match; birth date not contradicted
+14642046,Mohamed Katir,Wikipedia,Mohamed KATIR,ESP,ESP,Long distance,2023,accept,name + country match; birth date not contradicted
+14643512,Lydia JELE,AIU,Lydia JELE,BOT,BOT,Sprints(400m or less),17/06/2024,accept,name + country match; birth date not contradicted
+14650750,Wilfried HAPPIO,AIU,Wilfried HAPPIO,FRA,FRA,Sprints(400m or less),17/10/2024,accept,name + country match; birth date not contradicted
+14657365,Rodgers KWEMOI,AIU,Rodgers KWEMOI,KEN,KEN,LongDistance (3000m+),18/07/2016,accept,name + country match; birth date not contradicted
+14695577,Sheila CHELANGAT,AIU,Sheila CHELANGAT,KEN,KEN,LongDistance (3000m+),15/09/2024,accept,name + country match; birth date not contradicted
+14697947,Salem Eid YAQOOB,AIU,Salem Eid YAQOOB,BRN,BRN,Sprints(400m or less),23/07/2023,accept,name + country match; birth date not contradicted
+14702316,Mouhamadou FALL,AIU,Mouhamadou FALL,FRA,FRA,Sprints(400m or less),16/06/2022,accept,name + country match; birth date not contradicted
+14709057,Rhonex KIPRUTO,AIU,Rhonex KIPRUTO,KEN,KEN,LongDistance (3000m+),02/09/2018,accept,name + country match; birth date not contradicted
+14748373,Benard Kibet KOECH,AIU,Benard Kibet KOECH,KEN,KEN,LongDistance (3000m+),15/08/2024,accept,name + country match; birth date not contradicted
+14758385,Belinda CHEMUTAI,AIU,Belinda CHEMUTAI,UGA,UGA,LongDistance (3000m+),01/10/2023,accept,name + country match; birth date not contradicted
+14772292,Sara BENFARES,AIU,Sara BENFARES,GER,GER,LongDistance (3000m+),30/09/2023,accept,name + country match; birth date not contradicted
+14776625,Michael SARUNI,AIU,Michael SARUNI,KEN,KEN,Middle Distance,25/06/2022,accept,name + country match; birth date not contradicted
+14790676,Tsehay GEMECHU,AIU,Tsehay GEMECHU,ETH,ETH,LongDistance (3000m+),22/03/2020,accept,name + country match; birth date not contradicted
+14797065,Randolph Ross,Wikipedia,Randolph ROSS,USA,USA,Sprinting,2022,accept,name + country match; birth date not contradicted
+14818089,Anjelina Nadai LOHALITH,AIU,Anjelina Nadai LOHALITH,ART,ART,LongDistance (3000m+),30/03/2024,accept,name + country match; birth date not contradicted
+14818485,Anjali DEVI,AIU,Anjali DEVI,IND,IND,Sprints(400m or less),16/06/2023,accept,name + country match; birth date not contradicted
+14824306,Alia ARMSTRONG,AIU,Alia ARMSTRONG,USA,USA,Sprints(400m or less),09/02/2026,accept,name + country match; birth date not contradicted
+14842269,Ditiro NZAMANI,AIU,Ditiro NZAMANI,BOT,BOT,Sprints(400m or less),17/02/2024,accept,name + country match; birth date not contradicted
+14848719,Diribe WELTEJI,AIU,Diribe WELTEJI,ETH,ETH,Middle Distance (800m-1500m),25/02/2025,accept,name + country match; birth date not contradicted
+14894854,Zerfe Wondemagegn,Wikipedia,Zerfe WONDEMAGEGN,ETH,ETH,Middle distance,2023,accept,name + country match; birth date not contradicted
+14897541,Erriyon KNIGHTON,AIU,Erriyon KNIGHTON,USA,USA,Sprints(400m or less),26/03/2024,accept,name + country match; birth date not contradicted
+14897541,Erriyon Knighton,Wikipedia,Erriyon KNIGHTON,USA,USA,Sprinting,2024,accept,name + country match; birth date not contradicted
+14916114,Peter MARU,AIU,Peter MARU,UGA,UGA,LongDistance (3000m+),19/03/2023,accept,name + country match; birth date not contradicted
+14941087,Sadaf Siddiqui,Wikipedia,Sadaf SIDDIQUI,PAK,PAK,Sprinting,2010,accept,name + country match; birth date not contradicted

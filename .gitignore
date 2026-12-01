@@ -1,0 +1,21 @@
+# Raw source material is not re-hosted: it is listed with URLs in docs/SOURCES.md and re-created by the scraping scripts.
+data/raw/
+
+# Session-specific files (working logs, transcripts, local scheduler)
+notes/
+code/32_hand_sources_dates.js
+code/run_profiles_overnight.ps1
+
+# Third-party paper kept for reference
+Mehic 2024.pdf
+
+# LaTeX build files
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/main_check.*
+paper/build.log

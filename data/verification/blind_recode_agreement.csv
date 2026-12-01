@@ -1,0 +1,22 @@
+case_id,case,rule,athlete_status,confidence,status_agree,rule_agree,note,source
+C01,2,4+0,did not advance,medium,TRUE,TRUE,,rounds/C01.csv (both semis advance exactly places 1-4; Allen Johnson DNS)
+C02,4,3+3,time qualifier,high,TRUE,TRUE,,https://en.wikipedia.org/wiki/Athletics_at_the_2008_Summer_Olympics_–_Women's_1500_metres (heats table: Mishchenko q)
+C03,6,5+2,advanced by appeal or decision,high,TRUE,TRUE,,https://en.wikipedia.org/wiki/2007_World_Championships_in_Athletics_–_Men's_1500_metres (semi-final note)
+C04,7,5+5,advanced by appeal or decision,high,TRUE,TRUE,,https://worldathletics.org/news/report/event-report-mens-5000m-final-1 ; https://worldathletics.org/news/report/event-report-mens-5000m-heats
+C05,14,5+2,did not advance,high,TRUE,TRUE,,https://en.wikipedia.org/wiki/2007_World_Championships_in_Athletics_–_Women's_1500_metres (SF note: Fomenko and Soboleva originally advanced)
+C06,16,2+2,did not advance,high,TRUE,TRUE,,https://en.wikipedia.org/wiki/2011_World_Championships_in_Athletics_–_Women's_800_metres (semi-final table)
+C07,20,2+2,time qualifier,medium,TRUE,TRUE,,rounds/C07.csv; general knowledge that Bailey ran the 2011 final
+C08,22,2+2,time qualifier,high,TRUE,TRUE,,https://en.wikipedia.org/wiki/2015_World_Championships_in_Athletics_–_Men's_100_metres (summary: tied fastest-loser times of 9.986 s; 9 in final)
+C09,24,2+2,time qualifier,high,TRUE,TRUE,,https://en.wikipedia.org/wiki/2023_World_Athletics_Championships_–_Women's_100_metres (semi-final table: both q at rank 8)
+C10,N16,2+8,did not advance,high,TRUE,TRUE,,https://en.wikipedia.org/wiki/Athletics_at_the_2016_Summer_Olympics_–_Women's_400_metres (heat 2: Zemlyak 2nd Q)
+C11,N17,4+4 (plus a repechage qualifier),time qualifier (both); Svoboda reinstated on appeal,medium,TRUE,TRUE,"Agrees. The blind coder adds that Svoboda was first disqualified (rule 168) and reinstated on appeal; the data code him as an appeal advancement (qJ), per the project's rule for in-race disqualifications reinstated on appeal.",https://en.wikipedia.org/wiki/Athletics_at_the_2016_Summer_Olympics_–_Men's_110_metres_hurdles (heat 3 note; repechage section)
+C12,N27,4+4,did not advance,high,TRUE,TRUE,,https://en.wikipedia.org/wiki/Athletics_at_the_2012_Summer_Olympics_–_Women's_400_metres_hurdles (heat 4 table)
+C13,N31,3+4,did not advance,medium,TRUE,TRUE,,https://en.wikipedia.org/wiki/2011_World_Championships_in_Athletics_–_Men's_110_metres_hurdles (heats: 3+4; Villar and Shi both Q)
+C14,N32,3+6,did not advance,high,TRUE,TRUE,,https://en.wikipedia.org/wiki/Athletics_at_the_2008_Summer_Olympics_–_Women's_800_metres (heats: Usovich q 2:00.42; Clark-Riley not q)
+C15,N34,4+4,time qualifier,medium,FALSE,FALSE,"Blind: 4+4, Davis a time qualifier (WA marks q). Logged: 4+3 with Davis advanced on protest, per the WA Statistics Handbook (which the blind coder was not allowed to download). The logged coding had itself been 4+4 until the handbook note was found on 2026-11-28.",https://worldathletics.org/results/world-athletics-championships/1993/4th-iaaf-world-championships-in-athletics-6993598/men/3000-metres-steeplechase/heats/result ; https://en.wikipedia.org/wiki/1993_World_Championships_in_Athletics_–_Men's_3000_metres_steeplechase (16 finalists)
+C16,N36,7+4 (best reading; documented 6+7),did not advance,low,TRUE,FALSE,"Blind (low confidence): 7+4. Logged: 6+6 with Cram advanced on protest, per the WA Statistics Handbook. Both agree that Roba correctly did not advance.",https://worldathletics.org/results/world-athletics-championships/1991/3rd-iaaf-world-championships-in-athletics-6987209/men/1500-metres/heats/result ; https://en.wikipedia.org/wiki/1991_World_Championships_in_Athletics_–_Men's_1500_metres (25 semi-finalists)
+C17,DQ4,3+7,automatic qualifier,medium,TRUE,TRUE,,https://en.wikipedia.org/wiki/2001_World_Championships_in_Athletics_–_Men's_100_metres (heat 10: Montgomery struck-through 9.92 DQ)
+C18,DQ6,3+6,time qualifier,medium,TRUE,TRUE,,https://en.wikipedia.org/wiki/2001_World_Championships_in_Athletics_–_Women's_400_metres (heats: Solohub 51.78 q)
+C19,DQ9,6+6,time qualifier,medium,TRUE,TRUE,,https://en.wikipedia.org/wiki/1999_World_Championships_in_Athletics_–_Men's_1500_metres (heat 3: Aden 8th 3:38.10)
+C20,DQ10,4+8,time qualifier,high,TRUE,TRUE,,LA84 Official Report 1996 v.3 p.98 (pointer 35836): Round 1 Heat 1
+C21,DQ11,2+6,automatic qualifier,high,TRUE,TRUE,,https://en.wikipedia.org/wiki/1993_World_Championships_in_Athletics_–_Women's_800_metres (heat 3; doping note citing Chicago Tribune 22 Aug 1993)

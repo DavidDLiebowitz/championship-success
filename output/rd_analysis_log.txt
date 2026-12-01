@@ -1,0 +1,154 @@
+Warning messages:
+1: package 'data.table' was built under R version 4.6.2 
+2: package 'rdrobust' was built under R version 4.6.2 
+3: package 'rddensity' was built under R version 4.6.2 
+4: package 'rdlocrand' was built under R version 4.6.2 
+5: package 'ggplot2' was built under R version 4.6.2 
+6: package 'sandwich' was built under R version 4.6.2 
+7: package 'lmtest' was built under R version 4.6.2 
+8: package 'zoo' was built under R version 4.6.2 
+Primary sample: 2469 ; 4-yr follow-up: 2202 ; athletes: 1725 ; with profiles: 0 
+         label outcome running   est se_conv est_bc       se_rob ci_lo ci_hi
+        <char>  <char>  <char> <num>   <num>  <num>        <num> <num> <num>
+1: First stage       D   x_pct     1       0      1 1.767745e-16     1     1
+   p_rob         h         b n_left n_right     N mean_below     p     kernel
+   <num>     <num>     <num>  <int>   <int> <int>      <num> <num>     <char>
+1:     0 0.1398693 0.4166405     67      74  2469          0     1 triangular
+     covs
+   <char>
+1:       
+Warning message:
+In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+There were 15 warnings (use warnings() to see them)
+Warning messages:
+1: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+2: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+3: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+4: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+There were 50 or more warnings (use warnings() to see the first 50)
+Warning message:
+In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+There were 12 warnings (use warnings() to see them)
+Warning messages:
+1: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+2: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+3: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+                    label outcome running       est    se_conv    est_bc
+                   <char>  <char>  <char>     <num>      <num>     <num>
+1: Secondary: first stage       D   x_pct 0.8337694 0.04825474 0.8136446
+       se_rob     ci_lo     ci_hi       p_rob         h        b n_left n_right
+        <num>     <num>     <num>       <num>     <num>    <num>  <int>   <int>
+1: 0.05404024 0.7077277 0.9195615 3.13993e-51 0.7658317 1.535536    297     258
+       N mean_below     p     kernel   covs
+   <int>      <num> <num>     <char> <char>
+1:  1829          0     1 triangular       
+Warning message:
+In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+Warning messages:
+1: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+2: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+3: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+4: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+5: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+6: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+7: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+8: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+9: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+10: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+Warning messages:
+1: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+2: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+3: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+4: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+Warning messages:
+1: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+2: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+3: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+4: In (function (y, x, c = NULL, fuzzy = NULL, deriv = NULL, p = NULL,  :
+  vce='hc1' is not a cluster option. Switching to vce='cr1'.
+                               label                 outcome    est    se     p
+                              <char>                  <char>  <num> <num> <num>
+ 1:                      First stage                       D  1.000 0.000 0.000
+ 2:                          Primary                  glob_h -0.152 0.255 0.602
+ 3:             Primary + covariates                  glob_h -0.272 0.232 0.262
+ 4:                          Primary               glob_next -0.031 0.115 0.937
+ 5:             Primary + covariates               glob_next -0.066 0.110 0.667
+ 6:                          Primary             glob_disc_h -0.226 0.218 0.212
+ 7:             Primary + covariates             glob_disc_h -0.330 0.208 0.068
+ 8:                          Primary           final_later_h  0.023 0.116 0.789
+ 9:             Primary + covariates           final_later_h  0.006 0.109 0.883
+10:                          Primary                glob_all -0.243 0.444 0.638
+11:             Primary + covariates                glob_all -0.395 0.395 0.330
+12:                          Balance                     age -0.154 0.762 0.988
+13:                          Balance years_since_first_champ  1.145 0.603 0.023
+14:                          Balance           n_prev_champs  0.681 0.338 0.022
+15:                          Balance                  female -0.061 0.106 0.540
+16: Secondary: advance to next round                  glob_h -0.080 0.161 0.488
+17: Secondary: advance to next round               glob_next -0.027 0.084 0.726
+18: Secondary: advance to next round             glob_disc_h -0.041 0.169 0.631
+19: Secondary: advance to next round           final_later_h  0.006 0.049 0.896
+20: Secondary: advance to next round                glob_all -0.003 0.300 0.833
+                               label                 outcome    est    se     p
+                              <char>                  <char>  <num> <num> <num>
+        h n_left n_right mean_below
+    <num>  <int>   <int>      <num>
+ 1:  0.14     67      74      0.000
+ 2:  0.67    313     215      1.374
+ 3:  0.65    304     213      1.375
+ 4:  0.56    300     214      0.593
+ 5:  0.56    297     213      0.599
+ 6:  0.79    387     247      1.163
+ 7:  0.78    383     243      1.167
+ 8:  0.65    300     212      0.343
+ 9:  0.62    293     207      0.341
+10:  0.67    348     236      1.977
+11:  0.67    351     236      1.974
+12:  0.74    405     257     26.335
+13:  0.67    354     236      2.887
+14:  0.87    495     284      1.663
+15:  0.66    348     236      0.420
+16:  1.64    565     335      0.942
+17:  1.23    497     334      0.427
+18:  1.32    459     319      0.802
+19:  1.11    394     294      0.084
+20:  1.04    420     313      1.362
+        h n_left n_right mean_below
+    <num>  <int>   <int>      <num>
+                             sample       T_jk      p_jk n_left n_right
+                             <char>      <num>     <num>  <int>   <int>
+1:   First heat, round before final  0.2561121 0.7978643    389     288
+2:           First heat, all rounds -0.7115112 0.4767675    656     585
+3: Middle heats, round before final -0.5637894 0.5728975    586     171
+4:    Last heat, round before final -0.6666204 0.5050147    719     334
+5:            Last heat, all rounds -0.2856618 0.7751372   1006     629
+Warning message:
+`geom_errorbarh()` was deprecated in ggplot2 4.0.0.
+ℹ Please use the `orientation` argument of `geom_errorbar()` instead. 
+`height` was translated to `width`.

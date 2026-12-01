@@ -1,0 +1,142 @@
+doc,what,stated,expected,status
+DP,"results, championships, results without Paris 2024","46,005; 31; 44,504",46005; 31; 44504,ok
+DP,career histories,"10,393",10393,ok
+DP,championships by type,31; 20; 11,31; 20; 11,ok
+DP,LA84 cross-check,15; 2; 9; 4,15; 2; 9; 4,ok
+DP,masters exhibition athletes,19,19,ok
+DP,athletes and profile requests,"10,464; 4; 10,460",10464; 4; 10460,ok
+DP,Olympians linked,"1,901; 1,897; 3",1901; 1897; 3,ok
+DP,rule cells,"1,076",1076,ok
+DP,exact rules and hand rules,"1,007; 62",1007; 62,ok
+DP,handbook links,526; 507; 19,526; 507; 19,ok
+DP,weak links with a Wikipedia rule,7; 6,7; 6,ok
+DP,Olympedia formats,376,376,ok
+DP,cells with time-qualifying places,827,827,ok
+DP,outcome-ordered ties,seven,7,ok
+DP,hand tiebreaks,49,49,ok
+DP,annulled advancers,247; 241,247; 241,ok
+DP,annulled non-advancers,489,489,ok
+DP,non-advancer doping annulments,121,121,ok
+DP,non-advancer times restored,94,94,ok
+DP,restorations still in conflict,no,0,ok
+DP,qualifiers moved by restoration,6; 3,6; 3,ok
+DP,annulled athletes not observations,21; 6; 15,21; 6; 15,ok
+DP,broadest sample,"18,598",18598,ok
+DP,hand-search list,24,24,ok
+DP,blind coding cases,21,21,ok
+DP,blind coding sample,20,20,ok
+DP,blind coding agreement,20; 21; 19; 21; 12,20; 21; 19; 21; 12,ok
+DP,balance (analytic sample),21.301; 0.026; eight; 0.401,21.301; 0.026; 8; 0.401,ok
+AR,preliminary rounds left out,15,15,ok
+AR,rule cells,"1,076",1076,ok
+AR,rule sources,512; 349; 348; 1; 153; 152; 1; 62,512; 349; 348; 1; 153; 152; 1; 62,ok
+AR,exact rules,"1,007",1007,ok
+AR,time-qualifier cells,827,827,ok
+AR,place-only cells,249; 177,249; 177,ok
+AR,old inference wrong,62,62,ok
+AR,hand-check rule list,142,142,ok
+AR,hand-check rule list: categories,62; 78; 2,62; 78; 2,ok
+AR,annulled advancers,247,247,ok
+AR,recovered marks,241; 247; 13,241; 247; 13,ok
+AR,annulment reasons,183; 62; 2,183; 62; 2,ok
+AR,unrecovered advancers,5,5,ok
+AR,annulled non-advancers,489,489,ok
+AR,non-advancer doping annulments,121,121,ok
+AR,non-advancer times restored,94,94,ok
+AR,restorations still in conflict,No,0,ok
+AR,non-advancer look-ups,13; 4; 2; 3; 4,13; 4; 2; 3; 4,ok
+AR,qualifiers moved by restoration,6; 3,6; 3,ok
+AR,primary sample,"2,013; 2,641; 1,916",2013; 2641; 1916,ok
+AR,annulled athletes excluded,21; 6; 15,21; 6; 15,ok
+AR,primary sample with annulled athletes,"2,034; 1,937",2034; 1937,ok
+AR,secondary sample,"1,794",1794,ok
+AR,mismatch counts,"2,666; 18,598",2666; 18598,ok
+AR,hand-check advancement file,77; 20; 1; 18; 36; 2,77; 20; 1; 18; 36; 2,ok
+AR,hand-verified rules,62; 59; 3,62; 59; 3,ok
+AR,hand-recovered marks,52; 39; 34; 5; 13,52; 39; 34; 5; 13,ok
+AR,hand advancement codes,31; 20; 11,31; 20; 11,ok
+AR,open cases,5; 4,5; 4,ok
+RM,primary persistence estimate,−0.076; −0.684; 0.533,-0.076; -0.684; 0.533,ok
+RM,primary percent-change estimate,−0.757; −2.130; 0.308,-0.757; -2.13; 0.308,ok
+paper/README,DP: 'Appendix Table B1' is the data-construction checks table,Appendix Table B1,tab:datacheck = B1,ok
+paper/README,AR: 'Appendix Table B1' is the data-construction checks table,Appendix Table B1,tab:datacheck = B1,ok
+paper/README,DATA_PROVENANCE gives the paper's title,"",Making the Final: Persistence and Performance after a Narrow Success in Elite Athletics,ok
+paper/README,README lists every build variant of 08,"ht_none, ht_drop, indoor_wa, appeal_timeq, nonadv_none","ht_none, ht_drop, indoor_wa, appeal_timeq, nonadv_none",ok
+paper/README,DP: file named in the documentation exists: docs/audit/package/data_provenance_manifest.json,docs/audit/package/data_provenance_manifest.json,docs/audit/package/data_provenance_manifest.json,ok
+paper/README,DP: file named in the documentation exists: code/30_build_audit_package.R,code/30_build_audit_package.R,code/30_build_audit_package.R,ok
+paper/README,DP: file named in the documentation exists: code/38_check_doc_numbers.R,code/38_check_doc_numbers.R,code/38_check_doc_numbers.R,ok
+paper/README,DP: file named in the documentation exists: data/verification/ADVANCEMENT_RULES.md,data/verification/ADVANCEMENT_RULES.md,data/verification/ADVANCEMENT_RULES.md,ok
+paper/README,DP: file named in the documentation exists: output/tables/appeal_exclusions_split.csv,output/tables/appeal_exclusions_split.csv,output/tables/appeal_exclusions_split.csv,ok
+paper/README,DP: file named in the documentation exists: data/verification/nonadv_restore_conflicts.csv,data/verification/nonadv_restore_conflicts.csv,data/verification/nonadv_restore_conflicts.csv,ok
+paper/README,DP: file named in the documentation exists: 37_nonadv_dq_lookups.R,37_nonadv_dq_lookups.R,37_nonadv_dq_lookups.R,ok
+paper/README,DP: file named in the documentation exists: hand_resolutions.csv,hand_resolutions.csv,hand_resolutions.csv,ok
+paper/README,DP: file named in the documentation exists: hand_source_screen.csv,hand_source_screen.csv,hand_source_screen.csv,ok
+paper/README,DP: file named in the documentation exists: hand_search_list.csv,hand_search_list.csv,hand_search_list.csv,ok
+paper/README,DP: file named in the documentation exists: data/verification/hand_check_round_rules.csv,data/verification/hand_check_round_rules.csv,data/verification/hand_check_round_rules.csv,ok
+paper/README,DP: file named in the documentation exists: data/verification/hand_check_advancement.csv,data/verification/hand_check_advancement.csv,data/verification/hand_check_advancement.csv,ok
+paper/README,DP: file named in the documentation exists: data/verification/hand_tiebreaks.csv,data/verification/hand_tiebreaks.csv,data/verification/hand_tiebreaks.csv,ok
+paper/README,DP: file named in the documentation exists: tie_resolutions.csv,tie_resolutions.csv,tie_resolutions.csv,ok
+paper/README,DP: file named in the documentation exists: data/verification/hand_advancement_codes.csv,data/verification/hand_advancement_codes.csv,data/verification/hand_advancement_codes.csv,ok
+paper/README,DP: file named in the documentation exists: hand_special_heats.csv,hand_special_heats.csv,hand_special_heats.csv,ok
+paper/README,DP: file named in the documentation exists: data/verification/retroactive_dq_advancers.csv,data/verification/retroactive_dq_advancers.csv,data/verification/retroactive_dq_advancers.csv,ok
+paper/README,DP: file named in the documentation exists: hand_recovered_marks.csv,hand_recovered_marks.csv,hand_recovered_marks.csv,ok
+paper/README,DP: file named in the documentation exists: auto_recovered_marks.csv,auto_recovered_marks.csv,auto_recovered_marks.csv,ok
+paper/README,DP: file named in the documentation exists: data/clean/sanctions_list.csv,data/clean/sanctions_list.csv,data/clean/sanctions_list.csv,ok
+paper/README,DP: file named in the documentation exists: data/verification/hand_sanction_matches.csv,data/verification/hand_sanction_matches.csv,data/verification/hand_sanction_matches.csv,ok
+paper/README,DP: file named in the documentation exists: data/clean/olympedia_wa_links.csv,data/clean/olympedia_wa_links.csv,data/clean/olympedia_wa_links.csv,ok
+paper/README,DP: file named in the documentation exists: data/verification/hand_olympedia_links.csv,data/verification/hand_olympedia_links.csv,data/verification/hand_olympedia_links.csv,ok
+paper/README,DP: file named in the documentation exists: olympedia_link_review.csv,olympedia_link_review.csv,olympedia_link_review.csv,ok
+paper/README,DP: file named in the documentation exists: data/verification/la84_crosscheck_1984_92.csv,data/verification/la84_crosscheck_1984_92.csv,data/verification/la84_crosscheck_1984_92.csv,ok
+paper/README,DP: file named in the documentation exists: la84_crosscheck_summary.csv,la84_crosscheck_summary.csv,la84_crosscheck_summary.csv,ok
+paper/README,DP: file named in the documentation exists: data/verification/hand_source_screen.csv,data/verification/hand_source_screen.csv,data/verification/hand_source_screen.csv,ok
+paper/README,DP: file named in the documentation exists: data/verification/blind_recode_agreement.csv,data/verification/blind_recode_agreement.csv,data/verification/blind_recode_agreement.csv,ok
+paper/README,DP: file named in the documentation exists: docs/audit/AUDIT_REPORT_2026-11-27.md,docs/audit/AUDIT_REPORT_2026-11-27.md,docs/audit/AUDIT_REPORT_2026-11-27.md,ok
+paper/README,DP: file named in the documentation exists: audit_findings_2026-11-27.json,audit_findings_2026-11-27.json,audit_findings_2026-11-27.json,ok
+paper/README,DP: file named in the documentation exists: docs/audit/provenance_steps.json,docs/audit/provenance_steps.json,docs/audit/provenance_steps.json,ok
+paper/README,AR: file named in the documentation exists: code/38_check_doc_numbers.R,code/38_check_doc_numbers.R,code/38_check_doc_numbers.R,ok
+paper/README,AR: file named in the documentation exists: data/clean/round_rules_documented.csv,data/clean/round_rules_documented.csv,data/clean/round_rules_documented.csv,ok
+paper/README,AR: file named in the documentation exists: 11_parse_handbook_rules.js,11_parse_handbook_rules.js,11_parse_handbook_rules.js,ok
+paper/README,AR: file named in the documentation exists: 14_build_round_rules.R,14_build_round_rules.R,14_build_round_rules.R,ok
+paper/README,AR: file named in the documentation exists: 13_olympedia_rules.js,13_olympedia_rules.js,13_olympedia_rules.js,ok
+paper/README,AR: file named in the documentation exists: paper/numbers_rules.tex,paper/numbers_rules.tex,paper/numbers_rules.tex,ok
+paper/README,AR: file named in the documentation exists: data/verification/hand_check_round_rules.csv,data/verification/hand_check_round_rules.csv,data/verification/hand_check_round_rules.csv,ok
+paper/README,AR: file named in the documentation exists: round_rules_documented.csv,round_rules_documented.csv,round_rules_documented.csv,ok
+paper/README,AR: file named in the documentation exists: data/verification/hand_recovered_marks.csv,data/verification/hand_recovered_marks.csv,data/verification/hand_recovered_marks.csv,ok
+paper/README,AR: file named in the documentation exists: 15_recover_dq_marks.R,15_recover_dq_marks.R,15_recover_dq_marks.R,ok
+paper/README,AR: file named in the documentation exists: 08_build_analysis.R,08_build_analysis.R,08_build_analysis.R,ok
+paper/README,AR: file named in the documentation exists: hand_recovered_marks.csv,hand_recovered_marks.csv,hand_recovered_marks.csv,ok
+paper/README,AR: file named in the documentation exists: rd_analysis.csv,rd_analysis.csv,rd_analysis.csv,ok
+paper/README,AR: file named in the documentation exists: 25_build_sanctions.R,25_build_sanctions.R,25_build_sanctions.R,ok
+paper/README,AR: file named in the documentation exists: data/verification/retroactive_dq_advancers.csv,data/verification/retroactive_dq_advancers.csv,data/verification/retroactive_dq_advancers.csv,ok
+paper/README,AR: file named in the documentation exists: data/verification/nonadv_restore_conflicts.csv,data/verification/nonadv_restore_conflicts.csv,data/verification/nonadv_restore_conflicts.csv,ok
+paper/README,AR: file named in the documentation exists: 37_nonadv_dq_lookups.R,37_nonadv_dq_lookups.R,37_nonadv_dq_lookups.R,ok
+paper/README,AR: file named in the documentation exists: data/verification/retroactive_dq_nonadvancers.csv,data/verification/retroactive_dq_nonadvancers.csv,data/verification/retroactive_dq_nonadvancers.csv,ok
+paper/README,AR: file named in the documentation exists: code/16_hand_check_advancement.R,code/16_hand_check_advancement.R,code/16_hand_check_advancement.R,ok
+paper/README,AR: file named in the documentation exists: data/verification/hand_check_advancement.csv,data/verification/hand_check_advancement.csv,data/verification/hand_check_advancement.csv,ok
+paper/README,AR: file named in the documentation exists: 17_parse_wikipedia_rows.js,17_parse_wikipedia_rows.js,17_parse_wikipedia_rows.js,ok
+paper/README,AR: file named in the documentation exists: 18_auto_resolve_wikipedia.R,18_auto_resolve_wikipedia.R,18_auto_resolve_wikipedia.R,ok
+paper/README,AR: file named in the documentation exists: hand_resolutions.csv,hand_resolutions.csv,hand_resolutions.csv,ok
+paper/README,AR: file named in the documentation exists: hand_check_round_rules.csv,hand_check_round_rules.csv,hand_check_round_rules.csv,ok
+paper/README,AR: file named in the documentation exists: hand_advancement_codes.csv,hand_advancement_codes.csv,hand_advancement_codes.csv,ok
+paper/README,AR: file named in the documentation exists: hand_tiebreaks.csv,hand_tiebreaks.csv,hand_tiebreaks.csv,ok
+paper/README,AR: file named in the documentation exists: hand_special_heats.csv,hand_special_heats.csv,hand_special_heats.csv,ok
+paper/README,AR: file named in the documentation exists: code/20_resolve_ties.R,code/20_resolve_ties.R,code/20_resolve_ties.R,ok
+paper/README,AR: file named in the documentation exists: code/19_parse_olympedia_rows.js,code/19_parse_olympedia_rows.js,code/19_parse_olympedia_rows.js,ok
+paper/README,AR: file named in the documentation exists: data/clean/olympedia_rows.csv,data/clean/olympedia_rows.csv,data/clean/olympedia_rows.csv,ok
+paper/README,AR: file named in the documentation exists: tie_resolutions.csv,tie_resolutions.csv,tie_resolutions.csv,ok
+paper/README,AR: file named in the documentation exists: output/tables/auto_place_ties.csv,output/tables/auto_place_ties.csv,output/tables/auto_place_ties.csv,ok
+paper/README,AR: file named in the documentation exists: code/21_fetch_wa_result_pdfs.js,code/21_fetch_wa_result_pdfs.js,code/21_fetch_wa_result_pdfs.js,ok
+paper/README,AR: file named in the documentation exists: 21_fetch_wa_result_pdfs.js,21_fetch_wa_result_pdfs.js,21_fetch_wa_result_pdfs.js,ok
+paper/README,AR: file named in the documentation exists: output/tables/exhibition_finalists_excluded.csv,output/tables/exhibition_finalists_excluded.csv,output/tables/exhibition_finalists_excluded.csv,ok
+paper/README,AR: file named in the documentation exists: hand_olympedia_links.csv,hand_olympedia_links.csv,hand_olympedia_links.csv,ok
+paper/README,RM: file named in the documentation exists: ADVANCEMENT_RULES.md,ADVANCEMENT_RULES.md,ADVANCEMENT_RULES.md,ok
+paper/README,RM: file named in the documentation exists: sessionInfo.txt,sessionInfo.txt,sessionInfo.txt,ok
+paper/README,RM: file named in the documentation exists: paper/numbers.tex,paper/numbers.tex,paper/numbers.tex,ok
+paper/README,RM: file named in the documentation exists: paper/numbers_rules.tex,paper/numbers_rules.tex,paper/numbers_rules.tex,ok
+paper/README,RM: file named in the documentation exists: DATA_PROVENANCE.md,DATA_PROVENANCE.md,DATA_PROVENANCE.md,ok
+paper/README,RM: file named in the documentation exists: SOURCES.md,SOURCES.md,SOURCES.md,ok
+paper/README,RM: file named in the documentation exists: docs/SOURCES.md,docs/SOURCES.md,docs/SOURCES.md,ok
+paper/README,RM: file named in the documentation exists: output/sessionInfo.txt,output/sessionInfo.txt,output/sessionInfo.txt,ok
+paper/README,RM: file named in the documentation exists: 08_build_analysis.R,08_build_analysis.R,08_build_analysis.R,ok
+paper/README,README lists every script in code/,"",all listed,ok
+paper/README,Every script the README lists exists in code/,"",all exist,ok

@@ -1,0 +1,485 @@
+year,sex,disc,round,ok,oq,o_nQ,o_nq,o_nheats,format,url
+1996,M,100m,H,3,4,35,5,12,Top 3 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/64629
+1996,M,100m,QF,3,1,15,1,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/64629
+1996,M,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/64629
+1996,M,200,H,3,7,34,6,11,Top 3 in each heat and next 7 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/64653
+1996,M,200,QF,3,1,15,1,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/64653
+1996,M,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/64653
+1996,M,400,H,3,8,24,8,8,Top 3 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/64676
+1996,M,400,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/64676
+1996,M,400,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/64676
+1996,M,800,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/64695
+1996,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/64695
+1996,M,1500,H,4,4,20,4,5,Top 4 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/64710
+1996,M,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/64710
+1996,M,5000,H,8,6,24,6,3,Top 8 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/64721
+1996,M,5000,SF,6,3,12,3,2,Top 6 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/64721
+1996,M,10000,H,8,4,16,4,2,Top 8 in each heat and next 4 fastest advanced to the final round.,https://www.olympedia.org/results/64730
+1996,M,110H,H,3,8,24,8,8,Top 3 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/64736
+1996,M,110H,QF,4,0,16,1,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/64736
+1996,M,110H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/64736
+1996,M,400H,H,2,2,14,2,7,Top 2 in each heat and next 2 fastest advanced to the semi-finals.,https://www.olympedia.org/results/64755
+1996,M,400H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/64755
+1996,M,3000SC,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/64768
+1996,M,3000SC,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/64768
+1996,F,100m,H,4,4,28,4,7,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65030
+1996,F,100m,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65030
+1996,F,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65030
+1996,F,200,H,4,8,24,8,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65048
+1996,F,200,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65048
+1996,F,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65048
+1996,F,400,H,4,4,28,4,7,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65065
+1996,F,400,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65065
+1996,F,400,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65065
+1996,F,800,H,2,6,10,6,5,Top 2 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65083
+1996,F,800,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65083
+1996,F,1500,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65094
+1996,F,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65094
+1996,F,5000,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/65103
+1996,F,10000,H,8,4,16,4,2,Top 8 in each heat and next 4 fastest advanced to the final round.,https://www.olympedia.org/results/65109
+1996,F,400H,H,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65132
+1996,F,400H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65132
+1996,M,100m,H,3,4,35,5,12,Top 3 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/64629
+1996,M,100m,QF,3,1,15,1,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/64629
+1996,M,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/64629
+1996,M,200,H,3,7,34,6,11,Top 3 in each heat and next 7 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/64653
+1996,M,200,QF,3,1,15,1,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/64653
+1996,M,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/64653
+1996,M,400,H,3,8,24,8,8,Top 3 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/64676
+1996,M,400,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/64676
+1996,M,400,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/64676
+1996,M,800,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/64695
+1996,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/64695
+1996,M,1500,H,4,4,20,4,5,Top 4 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/64710
+1996,M,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/64710
+1996,M,5000,H,8,6,24,6,3,Top 8 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/64721
+1996,M,5000,SF,6,3,12,3,2,Top 6 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/64721
+1996,M,10000,H,8,4,16,4,2,Top 8 in each heat and next 4 fastest advanced to the final round.,https://www.olympedia.org/results/64730
+1996,M,110H,H,3,8,24,8,8,Top 3 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/64736
+1996,M,110H,QF,4,0,16,1,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/64736
+1996,M,110H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/64736
+1996,M,400H,H,2,2,14,2,7,Top 2 in each heat and next 2 fastest advanced to the semi-finals.,https://www.olympedia.org/results/64755
+1996,M,400H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/64755
+1996,M,3000SC,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/64768
+1996,M,3000SC,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/64768
+1996,F,100m,H,4,4,28,4,7,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65030
+1996,F,100m,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65030
+1996,F,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65030
+1996,F,200,H,4,8,24,8,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65048
+1996,F,200,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65048
+1996,F,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65048
+1996,F,400,H,4,4,28,4,7,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65065
+1996,F,400,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65065
+1996,F,400,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65065
+1996,F,800,H,2,6,10,6,5,Top 2 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65083
+1996,F,800,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65083
+1996,F,1500,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65094
+1996,F,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65094
+1996,F,5000,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/65103
+1996,F,10000,H,8,4,16,4,2,Top 8 in each heat and next 4 fastest advanced to the final round.,https://www.olympedia.org/results/65109
+1996,F,400H,H,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65132
+1996,F,400H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65132
+2000,M,100m,H,3,7,33,8,11,Top 3 in each heat and next 7 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65310
+2000,M,100m,QF,3,1,15,1,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/65310
+2000,M,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65310
+2000,M,200,H,3,5,27,5,9,Top 3 in each heat and next 5 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65333
+2000,M,200,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65333
+2000,M,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65333
+2000,M,400,H,3,5,27,5,9,Top 3 in each heat and next 5 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65353
+2000,M,400,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65353
+2000,M,400,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65353
+2000,M,800,H,2,8,16,9,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65373
+2000,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65373
+2000,M,1500,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65388
+2000,M,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65388
+2000,M,5000,H,6,3,12,3,2,Top 6 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/65397
+2000,M,10000,H,8,4,16,4,2,Top 8 in each heat and next 4 fastest advanced to the final round.,https://www.olympedia.org/results/65402
+2000,M,110H,H,4,8,24,9,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65408
+2000,M,110H,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65408
+2000,M,110H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65408
+2000,M,400H,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65425
+2000,M,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65425
+2000,M,3000SC,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65440
+2000,F,100m,H,3,2,30,2,10,Top 3 in each heat and next 2 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65683
+2000,F,100m,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65683
+2000,F,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65683
+2000,F,200,H,4,4,28,4,7,Top 4 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65704
+2000,F,200,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65704
+2000,F,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65704
+2000,F,400,H,3,8,24,8,8,Top 3 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65722
+2000,F,400,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65722
+2000,F,400,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65722
+2000,F,800,H,2,6,10,6,5,Top 2 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65741
+2000,F,800,SF,3,2,6,2,2,Top 3 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65741
+2000,F,1500,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65752
+2000,F,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65752
+2000,F,5000,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/65761
+2000,F,10000,H,8,4,16,4,2,Top 8 in each heat and next 4 fastest advanced to the final round.,https://www.olympedia.org/results/65767
+2000,F,400H,H,2,6,10,6,5,Top 2 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65788
+2000,F,400H,SF,3,2,6,2,2,Top 3 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65788
+2000,M,100m,H,3,7,33,8,11,Top 3 in each heat and next 7 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65310
+2000,M,100m,QF,3,1,15,1,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/65310
+2000,M,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65310
+2000,M,200,H,3,5,27,5,9,Top 3 in each heat and next 5 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65333
+2000,M,200,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65333
+2000,M,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65333
+2000,M,400,H,3,5,27,5,9,Top 3 in each heat and next 5 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65353
+2000,M,400,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65353
+2000,M,400,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65353
+2000,M,800,H,2,8,16,9,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65373
+2000,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65373
+2000,M,1500,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65388
+2000,M,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65388
+2000,M,5000,H,6,3,12,3,2,Top 6 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/65397
+2000,M,10000,H,8,4,16,4,2,Top 8 in each heat and next 4 fastest advanced to the final round.,https://www.olympedia.org/results/65402
+2000,M,110H,H,4,8,24,9,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65408
+2000,M,110H,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65408
+2000,M,110H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65408
+2000,M,400H,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65425
+2000,M,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65425
+2000,M,3000SC,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65440
+2000,F,100m,H,3,2,30,2,10,Top 3 in each heat and next 2 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65683
+2000,F,100m,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65683
+2000,F,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65683
+2000,F,200,H,4,4,28,4,7,Top 4 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65704
+2000,F,200,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65704
+2000,F,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65704
+2000,F,400,H,3,8,24,8,8,Top 3 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/65722
+2000,F,400,QF,4,0,16,0,4,Top 4 in each heat advanced to the semi-finals.,https://www.olympedia.org/results/65722
+2000,F,400,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/65722
+2000,F,800,H,2,6,10,6,5,Top 2 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65741
+2000,F,800,SF,3,2,6,2,2,Top 3 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65741
+2000,F,1500,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65752
+2000,F,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65752
+2000,F,5000,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/65761
+2000,F,10000,H,8,4,16,4,2,Top 8 in each heat and next 4 fastest advanced to the final round.,https://www.olympedia.org/results/65767
+2000,F,400H,H,2,6,10,6,5,Top 2 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/65788
+2000,F,400H,SF,3,2,6,2,2,Top 3 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/65788
+2004,M,100m,H,3,10,30,10,10,Top 3 in each heat and next 10 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/66009
+2004,M,100m,QF,3,1,15,1,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/66009
+2004,M,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66009
+2004,M,200,H,4,4,28,4,7,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/66031
+2004,M,200,QF,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66031
+2004,M,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66031
+2004,M,400,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66049
+2004,M,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66049
+2004,M,800,H,2,6,18,6,9,Top 2 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66064
+2004,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66064
+2004,M,1500,H,5,9,15,10,3,Top 5 in each heat and next 9 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66080
+2004,M,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66080
+2004,M,5000,H,5,5,10,5,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/66089
+2004,M,110H,H,4,8,24,8,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/66096
+2004,M,110H,QF,3,4,13,3,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66096
+2004,M,110H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66096
+2004,M,400H,H,4,4,20,4,5,Top 4 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66113
+2004,M,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66113
+2004,M,3000SC,H,3,6,9,6,3,Top 3 in each heat and next 6 fastest advanced to the final round.,https://www.olympedia.org/results/66125
+2004,F,100m,H,3,8,24,8,8,Top 3 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/66411
+2004,F,100m,QF,3,4,12,3,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66411
+2004,F,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66411
+2004,F,200,H,4,4,28,4,7,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/66430
+2004,F,200,QF,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66430
+2004,F,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66430
+2004,F,400,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66448
+2004,F,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66448
+2004,F,800,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66461
+2004,F,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66461
+2004,F,1500,H,5,9,15,9,3,Top 5 in each heat and next 9 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66474
+2004,F,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66474
+2004,F,5000,H,5,5,10,5,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/66483
+2004,F,400H,H,2,6,10,6,5,Top 2 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66501
+2004,F,400H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66501
+2004,M,100m,H,3,10,30,10,10,Top 3 in each heat and next 10 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/66009
+2004,M,100m,QF,3,1,15,1,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/66009
+2004,M,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66009
+2004,M,200,H,4,4,28,4,7,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/66031
+2004,M,200,QF,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66031
+2004,M,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66031
+2004,M,400,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66049
+2004,M,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66049
+2004,M,800,H,2,6,18,6,9,Top 2 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66064
+2004,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66064
+2004,M,1500,H,5,9,15,10,3,Top 5 in each heat and next 9 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66080
+2004,M,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66080
+2004,M,5000,H,5,5,10,5,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/66089
+2004,M,110H,H,4,8,24,8,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/66096
+2004,M,110H,QF,3,4,13,3,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66096
+2004,M,110H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66096
+2004,M,400H,H,4,4,20,4,5,Top 4 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66113
+2004,M,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66113
+2004,M,3000SC,H,3,6,9,6,3,Top 3 in each heat and next 6 fastest advanced to the final round.,https://www.olympedia.org/results/66125
+2004,F,100m,H,3,8,24,8,8,Top 3 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/66411
+2004,F,100m,QF,3,4,12,3,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66411
+2004,F,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66411
+2004,F,200,H,4,4,28,4,7,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/66430
+2004,F,200,QF,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66430
+2004,F,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66430
+2004,F,400,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66448
+2004,F,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66448
+2004,F,800,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66461
+2004,F,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66461
+2004,F,1500,H,5,9,15,9,3,Top 5 in each heat and next 9 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66474
+2004,F,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/66474
+2004,F,5000,H,5,5,10,5,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/66483
+2004,F,400H,H,2,6,10,6,5,Top 2 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/66501
+2004,F,400H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/66501
+2008,M,100m,H,3,10,30,10,10,Top 3 in each heat and next 10 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/257142
+2008,M,100m,QF,3,1,16,0,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/257142
+2008,M,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257142
+2008,M,200,H,3,8,24,8,8,Top 3 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/257164
+2008,M,200,QF,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257164
+2008,M,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257164
+2008,M,400,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257183
+2008,M,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257183
+2008,M,800,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257197
+2008,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257197
+2008,M,1500,H,5,4,20,4,4,Top 5 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257212
+2008,M,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257212
+2008,M,5000,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/257222
+2008,M,110H,H,4,8,24,8,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/257230
+2008,M,110H,QF,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257230
+2008,M,110H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257230
+2008,M,400H,H,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257247
+2008,M,400H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257247
+2008,M,3000SC,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/257257
+2008,F,100m,H,3,10,30,10,10,Top 3 in each heat and next 10 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/257553
+2008,F,100m,QF,3,1,15,1,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/257553
+2008,F,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257553
+2008,F,200,H,4,8,24,8,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/257575
+2008,F,200,QF,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257575
+2008,F,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257575
+2008,F,400,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257592
+2008,F,400,SF,2,2,7,1,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257592
+2008,F,800,H,3,6,19,5,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257606
+2008,F,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257606
+2008,F,1500,H,3,2,9,3,3,Top 3 in each heat and the next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257619
+2008,F,5000,H,5,5,12,3,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/257625
+2008,F,400H,H,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257643
+2008,F,400H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257643
+2008,F,3000SC,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/257653
+2008,M,100m,H,3,10,30,10,10,Top 3 in each heat and next 10 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/257142
+2008,M,100m,QF,3,1,16,0,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/257142
+2008,M,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257142
+2008,M,200,H,3,8,24,8,8,Top 3 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/257164
+2008,M,200,QF,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257164
+2008,M,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257164
+2008,M,400,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257183
+2008,M,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257183
+2008,M,800,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257197
+2008,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257197
+2008,M,1500,H,5,4,20,4,4,Top 5 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257212
+2008,M,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257212
+2008,M,5000,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/257222
+2008,M,110H,H,4,8,24,8,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/257230
+2008,M,110H,QF,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257230
+2008,M,110H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257230
+2008,M,400H,H,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257247
+2008,M,400H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257247
+2008,M,3000SC,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/257257
+2008,F,100m,H,3,10,30,10,10,Top 3 in each heat and next 10 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/257553
+2008,F,100m,QF,3,1,15,1,5,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/257553
+2008,F,100m,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257553
+2008,F,200,H,4,8,24,8,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/257575
+2008,F,200,QF,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257575
+2008,F,200,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257575
+2008,F,400,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257592
+2008,F,400,SF,2,2,7,1,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257592
+2008,F,800,H,3,6,19,5,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257606
+2008,F,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257606
+2008,F,1500,H,3,2,9,3,3,Top 3 in each heat and the next 2 fastest advanced to the final round.,https://www.olympedia.org/results/257619
+2008,F,5000,H,5,5,12,3,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/257625
+2008,F,400H,H,3,4,12,4,4,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/257643
+2008,F,400H,SF,4,0,8,0,2,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/257643
+2008,F,3000SC,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/257653
+2012,M,100m,P,2,2,8,2,4,Top 2 in each heat and next 2 fastest advanced to round one.,https://www.olympedia.org/results/302122
+2012,M,100m,H,3,3,20,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302122
+2012,M,100m,SF,2,2,5,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302122
+2012,M,200,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302343
+2012,M,200,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302343
+2012,M,400,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302148
+2012,M,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302148
+2012,M,800,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302357
+2012,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302357
+2012,M,1500,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302226
+2012,M,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302226
+2012,M,5000,H,5,5,10,5,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/302371
+2012,M,110H,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/302288
+2012,M,110H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302288
+2012,M,400H,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/302162
+2012,M,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302162
+2012,M,3000SC,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/302141
+2012,F,100m,P,3,10,8,2,4,Top 3 in each heat and next 10 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/302089
+2012,F,100m,H,3,1,20,3,7,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/302089
+2012,F,100m,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/302089
+2012,F,200,H,4,8,17,6,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/302301
+2012,F,200,SF,4,0,6,1,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/302301
+2012,F,400,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302108
+2012,F,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302108
+2012,F,800,H,3,6,17,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302378
+2012,F,800,SF,2,2,5,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302378
+2012,F,1500,H,3,2,13,6,3,Top 3 in each heat and the next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302391
+2012,F,1500,SF,3,2,6,2,2,Top 3 in each heat and the next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302391
+2012,F,5000,H,5,5,10,5,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/302400
+2012,F,400H,H,3,4,20,4,5,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302314
+2012,F,400H,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/302314
+2012,F,3000SC,H,4,3,11,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/302175
+2012,M,100m,P,2,2,8,2,4,Top 2 in each heat and next 2 fastest advanced to round one.,https://www.olympedia.org/results/302122
+2012,M,100m,H,3,3,20,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302122
+2012,M,100m,SF,2,2,5,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302122
+2012,M,200,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302343
+2012,M,200,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302343
+2012,M,400,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302148
+2012,M,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302148
+2012,M,800,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302357
+2012,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302357
+2012,M,1500,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302226
+2012,M,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302226
+2012,M,5000,H,5,5,10,5,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/302371
+2012,M,110H,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/302288
+2012,M,110H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302288
+2012,M,400H,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/302162
+2012,M,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302162
+2012,M,3000SC,H,4,3,12,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/302141
+2012,F,100m,P,3,10,8,2,4,Top 3 in each heat and next 10 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/302089
+2012,F,100m,H,3,1,20,3,7,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/302089
+2012,F,100m,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/302089
+2012,F,200,H,4,8,17,6,6,Top 4 in each heat and next 8 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/302301
+2012,F,200,SF,4,0,6,1,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/302301
+2012,F,400,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302108
+2012,F,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302108
+2012,F,800,H,3,6,17,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302378
+2012,F,800,SF,2,2,5,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302378
+2012,F,1500,H,3,2,13,6,3,Top 3 in each heat and the next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302391
+2012,F,1500,SF,3,2,6,2,2,Top 3 in each heat and the next 2 fastest advanced to the final round.,https://www.olympedia.org/results/302391
+2012,F,5000,H,5,5,10,5,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/302400
+2012,F,400H,H,3,4,20,4,5,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/302314
+2012,F,400H,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/302314
+2012,F,3000SC,H,4,3,11,3,3,Top 4 in each heat and next 3 fastest advanced to the final round.,https://www.olympedia.org/results/302175
+2016,M,100m,P,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to round one.,https://www.olympedia.org/results/358560
+2016,M,100m,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/358560
+2016,M,100m,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358560
+2016,M,200,H,2,4,20,4,10,Top 2 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/358579
+2016,M,200,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358579
+2016,M,400,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/358596
+2016,M,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358596
+2016,M,800,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/358610
+2016,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358610
+2016,M,1500,H,6,6,18,8,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/358624
+2016,M,1500,SF,5,2,10,3,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358624
+2016,M,5000,H,5,5,10,6,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/358633
+2016,M,110H,H,4,4,20,5,6,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/358640
+2016,M,110H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358640
+2016,M,400H,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/358653
+2016,M,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358653
+2016,M,3000SC,H,3,6,9,6,3,Top 3 in each heat and next 6 fastest advanced to the final round.,https://www.olympedia.org/results/358666
+2016,F,100m,P,3,10,6,2,3,Top 3 in each heat and next 10 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/358986
+2016,F,100m,H,3,1,17,7,8,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/358986
+2016,F,100m,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/358986
+2016,F,200,H,2,6,18,6,9,Top 2 in each heat and next 6 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/359005
+2016,F,200,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/359005
+2016,F,400,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/359021
+2016,F,400,SF,2,2,7,1,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/359021
+2016,F,800,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/359036
+2016,F,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/359036
+2016,F,1500,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/359051
+2016,F,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/359051
+2016,F,5000,H,5,5,10,8,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/359060
+2016,F,400H,H,3,4,18,6,6,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/359080
+2016,F,400H,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/359080
+2016,F,3000SC,H,3,6,9,9,3,Top 3 in each heat and next 6 fastest advanced to the final round.,https://www.olympedia.org/results/359093
+2016,M,100m,P,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to round one.,https://www.olympedia.org/results/358560
+2016,M,100m,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/358560
+2016,M,100m,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358560
+2016,M,200,H,2,4,20,4,10,Top 2 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/358579
+2016,M,200,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358579
+2016,M,400,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/358596
+2016,M,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358596
+2016,M,800,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/358610
+2016,M,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358610
+2016,M,1500,H,6,6,18,8,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/358624
+2016,M,1500,SF,5,2,10,3,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358624
+2016,M,5000,H,5,5,10,6,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/358633
+2016,M,110H,H,4,4,20,5,6,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/358640
+2016,M,110H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358640
+2016,M,400H,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/358653
+2016,M,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/358653
+2016,M,3000SC,H,3,6,9,6,3,Top 3 in each heat and next 6 fastest advanced to the final round.,https://www.olympedia.org/results/358666
+2016,F,100m,P,3,10,6,2,3,Top 3 in each heat and next 10 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/358986
+2016,F,100m,H,3,1,17,7,8,Top 3 in each heat and next fastest advanced to the semi-finals.,https://www.olympedia.org/results/358986
+2016,F,100m,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/358986
+2016,F,200,H,2,6,18,6,9,Top 2 in each heat and next 6 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/359005
+2016,F,200,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/359005
+2016,F,400,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/359021
+2016,F,400,SF,2,2,7,1,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/359021
+2016,F,800,H,2,8,16,8,8,Top 2 in each heat and next 8 fastest advanced to the semi-finals.,https://www.olympedia.org/results/359036
+2016,F,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/359036
+2016,F,1500,H,6,6,18,6,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/359051
+2016,F,1500,SF,5,2,10,2,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/359051
+2016,F,5000,H,5,5,10,8,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/359060
+2016,F,400H,H,3,4,18,6,6,Top 3 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/359080
+2016,F,400H,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/359080
+2016,F,3000SC,H,3,6,9,9,3,Top 3 in each heat and next 6 fastest advanced to the final round.,https://www.olympedia.org/results/359093
+2021,M,100m,P,3,1,10,0,3,Top 3 in each heat and next fastest advanced to round one.,https://www.olympedia.org/results/19000360
+2021,M,100m,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000360
+2021,M,100m,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000360
+2021,M,200,H,3,3,20,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000379
+2021,M,200,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000379
+2021,M,400,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000394
+2021,M,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000394
+2021,M,800,H,3,3,18,6,6,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000408
+2021,M,800,SF,2,2,6,3,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000408
+2021,M,1500,H,6,6,18,8,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000422
+2021,M,1500,SF,5,2,10,3,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000422
+2021,M,5000,H,5,5,10,6,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/19000431
+2021,M,110H,H,4,4,20,4,5,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/19000438
+2021,M,110H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000438
+2021,M,400H,H,3,6,20,4,5,Top 3 in each heat and next 6 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/19000451
+2021,M,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000451
+2021,M,3000SC,H,3,6,9,6,3,Top 3 in each heat and next 6 fastest advanced to the final round.,https://www.olympedia.org/results/19000464
+2021,F,100m,P,3,1,9,1,3,Top 3 in each heat and next fastest advanced to round one.,https://www.olympedia.org/results/19000663
+2021,F,100m,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000663
+2021,F,100m,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/19000663
+2021,F,200,H,3,3,21,4,7,Top 3 in each heat and next 3 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/19000682
+2021,F,200,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000682
+2021,F,400,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000697
+2021,F,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000697
+2021,F,800,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000711
+2021,F,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000711
+2021,F,1500,H,6,6,18,8,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000725
+2021,F,1500,SF,5,2,10,3,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000725
+2021,F,5000,H,5,5,10,5,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/19000734
+2021,F,400H,H,4,4,20,4,5,Top 4 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000754
+2021,F,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000754
+2021,F,3000SC,H,3,6,9,7,3,Top 3 in each heat and next 6 fastest advanced to the final round.,https://www.olympedia.org/results/19000767
+2021,M,100m,P,3,1,10,0,3,Top 3 in each heat and next fastest advanced to round one.,https://www.olympedia.org/results/19000360
+2021,M,100m,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000360
+2021,M,100m,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000360
+2021,M,200,H,3,3,20,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000379
+2021,M,200,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000379
+2021,M,400,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000394
+2021,M,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000394
+2021,M,800,H,3,3,18,6,6,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000408
+2021,M,800,SF,2,2,6,3,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000408
+2021,M,1500,H,6,6,18,8,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000422
+2021,M,1500,SF,5,2,10,3,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000422
+2021,M,5000,H,5,5,10,6,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/19000431
+2021,M,110H,H,4,4,20,4,5,Top 4 in each heat and next 4 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/19000438
+2021,M,110H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000438
+2021,M,400H,H,3,6,20,4,5,Top 3 in each heat and next 6 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/19000451
+2021,M,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000451
+2021,M,3000SC,H,3,6,9,6,3,Top 3 in each heat and next 6 fastest advanced to the final round.,https://www.olympedia.org/results/19000464
+2021,F,100m,P,3,1,9,1,3,Top 3 in each heat and next fastest advanced to round one.,https://www.olympedia.org/results/19000663
+2021,F,100m,H,3,3,21,3,7,Top 3 in each heat and next 3 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000663
+2021,F,100m,SF,4,0,6,2,3,Top 4 in each heat advanced to the final round.,https://www.olympedia.org/results/19000663
+2021,F,200,H,3,3,21,4,7,Top 3 in each heat and next 3 fastest advanced to the quarter-finals.,https://www.olympedia.org/results/19000682
+2021,F,200,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000682
+2021,F,400,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000697
+2021,F,400,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000697
+2021,F,800,H,3,6,18,6,6,Top 3 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000711
+2021,F,800,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000711
+2021,F,1500,H,6,6,18,8,3,Top 6 in each heat and next 6 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000725
+2021,F,1500,SF,5,2,10,3,2,Top 5 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000725
+2021,F,5000,H,5,5,10,5,2,Top 5 in each heat and next 5 fastest advanced to the final round.,https://www.olympedia.org/results/19000734
+2021,F,400H,H,4,4,20,4,5,Top 4 in each heat and next 4 fastest advanced to the semi-finals.,https://www.olympedia.org/results/19000754
+2021,F,400H,SF,2,2,6,2,3,Top 2 in each heat and next 2 fastest advanced to the final round.,https://www.olympedia.org/results/19000754
+2021,F,3000SC,H,3,6,9,7,3,Top 3 in each heat and next 6 fastest advanced to the final round.,https://www.olympedia.org/results/19000767

@@ -1,0 +1,613 @@
+{
+ "schema_version": "1.0",
+ "notes": "Hand-written description of every data-gathering, harmonization, linking, validation and hand-check step. code/30_build_audit_package.R merges this with live counts (key 'counts' in each step, filled at build time from count_keys) and with the hand-check records, and writes the self-contained audit manifest. Edit this file when a procedure changes. Updated in response to the independent audit of (docs/audit/AUDIT_REPORT_2026-11-27.md); each step's audit_response lists the changes.",
+ "steps": [
+  {
+   "id": "A1",
+   "stage": "Acquisition",
+   "title": "Identify championships and World Athletics competition identifiers",
+   "what": "List every World Athletics Championships (1983-2025) and Olympic Games (1984-2024) and find each one's World Athletics (WA) competition identifier: 31 championships = 20 World Championships + 11 Olympic Games, of which the 1984, 1988 and 1992 Games come from Olympedia (A5) and Paris 2024 is used for outcomes only.",
+   "why": "WA results pages are addressed by competition identifier.",
+   "method": "Query WA's public competition calendar pages by date window and match competition names. Paris 2024 is collected for outcomes only. WA does not hold round-by-round results for the 1984, 1988 and 1992 Olympic Games (see A5).",
+   "sources": [
+    {
+     "name": "World Athletics calendar results pages",
+     "url_pattern": "https://worldathletics.org/competition/calendar-results?startDate=<YYYY-MM-DD>&endDate=<YYYY-MM-DD>&offset=<n>",
+     "access": "public HTML; Next.js page data embedded in the page"
+    }
+   ],
+   "scripts": [
+    "code/01_find_competitions.js"
+   ],
+   "outputs": [
+    "data/raw/competitions.json"
+   ],
+   "decision_rules": [
+    "Only senior World Championships and Olympic Games; no indoor, relay or road events."
+   ],
+   "count_keys": [
+    "n_championships"
+   ],
+   "auditor_checks": [
+    "Fetch one calendar window (e.g., August 2013) and confirm the Moscow 2013 World Championships appears with an identifier."
+   ],
+   "audit_response": [
+    "Wording corrected (the step said Olympics 1996-2024)."
+   ]
+  },
+  {
+   "id": "A2",
+   "stage": "Acquisition",
+   "title": "Scrape round-by-round championship results from World Athletics",
+   "what": "For each championship and each individual running event from 100 m to 10,000 m (including hurdles and steeplechase, and the women's 3000 m 1983-1993), collect every round, heat, athlete, place, mark and WA athlete identifier.",
+   "why": "These results define the running variable, treatment (advancement) and later-championship outcomes.",
+   "method": "Request each competition's public results pages, one request at a time with pauses and a descriptive user agent. Keep the page data verbatim in data/raw/championships/.",
+   "sources": [
+    {
+     "name": "World Athletics competition results pages",
+     "url_pattern": "https://worldathletics.org/competition/calendar-results/results/<competition id>",
+     "access": "public HTML"
+    }
+   ],
+   "scripts": [
+    "code/02_scrape_championships.js"
+   ],
+   "outputs": [
+    "data/raw/championships/*.json"
+   ],
+   "decision_rules": [
+    "The preliminary round of the 100 m (athletes without the entry standard) is excluded.",
+    "Marks are kept as published, to 0.01 s."
+   ],
+   "count_keys": [
+    "n_results",
+    "n_athletes"
+   ],
+   "auditor_checks": [
+    "Fetch one event page (e.g., Beijing 2015 men's 400 m hurdles round 1) and compare 3-5 athletes' heat, place and time with the manifest's tiebreak records (case A3)."
+   ],
+   "audit_response": [
+    "WA's results page data carry no usable Q/q qualification flags (the `qualified` field is empty), so every Q/q marker comes from Olympedia, Wikipedia, hand codes or the Statistics Handbook's notes (E1 depends on this).",
+    "Request pattern: one results page per competition x event x round, addressed by competition identifier, event and day; each response is cached in data/raw/championships/ and never re-requested (code/02_scrape_championships.js)."
+   ]
+  },
+  {
+   "id": "A3",
+   "stage": "Acquisition",
+   "title": "Wikipedia event pages",
+   "what": "Rendered English Wikipedia pages for every championship event.",
+   "why": "Used for stated advancement rules, Q/q/qR/qJ qualification markers, struck-through results of athletes disqualified later, and overall rankings of rounds, all as validation and secondary sources.",
+   "method": "MediaWiki parse API, two-second pauses, cached in data/raw/wikipedia/.",
+   "sources": [
+    {
+     "name": "Wikipedia parse API",
+     "url_pattern": "https://en.wikipedia.org/w/api.php?action=parse&page=<title>&prop=text&redirects=1&format=json&formatversion=2",
+     "access": "public API"
+    }
+   ],
+   "scripts": [
+    "code/05_fetch_wikipedia.js",
+    "code/06_parse_wikipedia.R",
+    "code/12_parse_wikipedia_rules.js",
+    "code/17_parse_wikipedia_rows.js"
+   ],
+   "outputs": [
+    "data/clean/wikipedia_results.csv",
+    "data/clean/rules_wikipedia_text.csv",
+    "data/clean/wikipedia_rows_full.csv"
+   ],
+   "decision_rules": [
+    "Wikipedia ranks third in authority for advancement rules, after the WA Statistics Handbook and Olympedia.",
+    "Wikipedia never overrides a hand-verified entry."
+   ],
+   "auditor_checks": [
+    "Fetch one page (e.g., 'Athletics at the 2015 World Championships - Men's 400 metres hurdles') and confirm the rule sentence and q markers for round 1."
+   ],
+   "audit_response": [
+    "Principle stated: Wikipedia's Q/q colouring can be added by editors from the outcome, so it never verifies a rule on its own where it conflicts with the times (example: Cram, 1991 WC men's 1500 m heats, coloured as a seventh q; the handbook records a protest advancement)."
+   ]
+  },
+  {
+   "id": "A4",
+   "stage": "Acquisition",
+   "title": "Olympedia event and athlete pages",
+   "what": "Round formats ('Top 2 in each heat and next 6 fastest advanced'), per-athlete Q/q marks, overall rankings, and annulled times shown in brackets, for the Olympic Games 1984-2021; athlete pages for dates of birth.",
+   "why": "A second documentary source for Olympic advancement rules and ties, and the only round-by-round source for 1984-1992.",
+   "method": "One request every 2.5 s, cached in data/raw/olympedia/.",
+   "sources": [
+    {
+     "name": "Olympedia",
+     "url_pattern": "https://www.olympedia.org/editions/<edition>/sports/ATH ; https://www.olympedia.org/results/<id> ; https://www.olympedia.org/athletes/<id>",
+     "access": "public HTML"
+    }
+   ],
+   "scripts": [
+    "code/13_olympedia_rules.js",
+    "code/19_parse_olympedia_rows.js",
+    "code/23a_fetch_olympedia_athletes.js"
+   ],
+   "outputs": [
+    "data/clean/rules_olympedia.csv",
+    "data/clean/olympedia_rows.csv",
+    "data/clean/olympedia_athlete_bio.csv",
+    "data/clean/olympedia_dq_marks.csv"
+   ],
+   "known_limitations": [
+    "Olympedia's format text is wrong in some rounds (e.g., 'Top 4 in each heat' for three-heat sprint semi-finals from 2012); its Q/q marks are inconsistent for 1988-1992."
+   ],
+   "auditor_checks": [
+    "Fetch one results page and confirm the Format statement and Q/q marks match the documented rule for that round."
+   ],
+   "audit_response": [
+    "Contradiction rate of accepted Olympedia-format cells reported in DATA_PROVENANCE.md."
+   ]
+  },
+  {
+   "id": "A5",
+   "stage": "Acquisition",
+   "title": "Results for the 1984, 1988 and 1992 Olympic Games from Olympedia",
+   "what": "Heat-by-heat places, times and qualification marks for the three Games that WA's results database does not hold.",
+   "why": "Without them the sample would start in 1996 for the Olympics.",
+   "method": "Cached Olympedia event pages are converted into the same JSON structure as the WA results, so all later steps treat them identically. Athletes whose results were later annulled are listed as DQ with their original marks restored in G1.",
+   "scripts": [
+    "code/22_build_olympedia_results.js"
+   ],
+   "outputs": [
+    "data/raw/championships_olympedia/",
+    "data/clean/championship_results_pre1984og.csv"
+   ],
+   "count_keys": [
+    "n_olympedia_athletes"
+   ],
+   "audit_response": [
+    "Robustness check excluding the 1984-92 Olympic Games added (Appendix Table B1).",
+    "LA84 cross-check of the 15 rounds with primary-sample athletes within the bandwidth: 2 rounds confirmed, 9 inconclusive (page text separates names from times, or the page returned holds another round), 4 not found; none contradicted (data/verification/la84_crosscheck_summary.csv)."
+   ]
+  },
+  {
+   "id": "A6",
+   "stage": "Acquisition",
+   "title": "World Athletics Championships Statistics Handbook (Doha 2019 edition)",
+   "what": "An 850-page official PDF reprinting every round of every World Championships 1983-2017, with round headings such as 'First round (First 3 & 5 fastest to second round)' and original marks of athletes later disqualified (e.g., 'Johnson DQ (r10.8) (10.24)').",
+   "why": "The most authoritative source for World Championships advancement rules and for annulled marks.",
+   "method": "Downloaded once from worldathletics.org; each page cropped into left and right columns with pdftotext and parsed.",
+   "sources": [
+    {
+     "name": "WA Statistics Handbook, Doha 2019",
+     "url_pattern": "https://worldathletics.org/download/downloadresultinfo?filename=80ee3ff0-ece7-439d-a0e1-f63a059a0da6.pdf&urlSlug=statistics-handbook",
+     "access": "public PDF (large; the auditor should not download it)"
+    }
+   ],
+   "scripts": [
+    "code/11_parse_handbook_rules.js"
+   ],
+   "outputs": [
+    "data/clean/rules_handbook_wc2019.csv",
+    "data/clean/handbook_dq_marks_wc2019.csv"
+   ],
+   "decision_rules": [
+    "Running heads on handbook pages are unreliable for event and sex, so each handbook round is linked to a WA results cell by matching its heat winners' times (strong link: at least two winners match; weak link: one winner matches and the rule reproduces the number of advancers).",
+    "A handbook link is rejected if its stated destination ('to second round', 'to semi-finals', 'to final') differs from the round that actually followed."
+   ],
+   "audit_response": [
+    "The handbook's notes on protests and appeals ('Cram advanced to semi-finals on protest') are now used to code appeal advancements. Scanning them corrected two hand rules that had been fitted to the outcome (1993 WC men's 1500 m heats: 5+4 with Bile on protest, not 5+5; 1993 WC men's steeplechase heats: 4+3 with Davis on protest, not 4+4), documented Cram (1991), Jepkosgei (2009), Baala (2011) and Rowbury (2009), and resolved Svoboda (2015, 'reinstated on appeal').",
+    "Strong/weak link split among handbook-linked cells reported in DATA_PROVENANCE.md."
+   ]
+  },
+  {
+   "id": "A7",
+   "stage": "Acquisition",
+   "title": "World Athletics athlete profiles",
+   "what": "For every athlete in the championship results: season's best performances by discipline and season (mark, scoring-table points, world-list position, date), personal bests, active years, date of birth.",
+   "why": "Outcomes (persistence, improvement, change in best time) and covariates (career length, prior seasons, pre-championship best).",
+   "method": "One profile page per athlete, requested one at a time with a 12-16 s pause and a descriptive user agent. Athletes in the primary sample are fetched first. The scraper backs off for an hour if WA throttles and never bypasses throttling (no header spoofing, no internal API keys). Only research-relevant fields are kept; contact and agent fields are dropped. Profiles are cached, and only profiles not already saved are requested on reruns.",
+   "sources": [
+    {
+     "name": "World Athletics athlete profile pages",
+     "url_pattern": "https://worldathletics.org/athletes/<country>/<name>-<id>",
+     "access": "public HTML; Next.js page data"
+    }
+   ],
+   "scripts": [
+    "code/04_scrape_profiles.js",
+    "code/run_profiles_overnight.ps1",
+    "code/07_build_profiles.R"
+   ],
+   "outputs": [
+    "data/raw/profiles/<id>.json",
+    "data/raw/profile_errors.csv",
+    "data/clean/season_bests.csv",
+    "data/clean/active_years.csv",
+    "data/clean/athletes.csv"
+   ],
+   "decision_rules": [
+    "A page that returns 'not found' or cannot be parsed is saved as {missing: true}; a server error is logged and retried on the next run.",
+    "On, all 80 profiles saved as missing (all from the first day of scraping) were deleted and re-requested after one was found to load normally in a browser; any still blank after the retry are hand-checked.",
+    "Athletes with two WA profiles (identified through Wikidata) have the second profile's season's bests merged in.",
+    "World Athletics profiles do not flag indoor performances: every progression entry has indoor=false, and indoor marks are identifiable only by the venue suffix \"(i)\". Season-best progressions mix indoor and outdoor marks (about 8 percent of season bests in the study events are indoor), and separately named \"Short Track\" disciplines hold further indoor marks. By decision of the author, indoor marks are kept for both persistence and performance outcomes, and short-track disciplines are pooled with the corresponding outdoor event.",
+    "Indoor marks are identified by '(i)' in the venue and by 'Short Track' discipline names (WA's own indoor field is never set). Checked on the primary sample: every short-track row and 99.6% of rows from indoor-named meetings carry the flag; unflagged 60 m and December-February marks are outdoor races, mostly in the southern hemisphere.",
+    "Duplicate season rows (the same athlete x season x discipline listed twice, always with the same mark) are collapsed to one row; 5,347 rows removed. This cannot change any season's best."
+   ],
+   "count_keys": [
+    "n_profiles_saved",
+    "n_profiles_missing",
+    "n_profile_errors",
+    "n_athletes_to_profile"
+   ],
+   "auditor_checks": [
+    "Fetch 3-5 profiles from the manifest's records (including any still marked missing) and confirm that a season's best listed in the record appears on the page."
+   ],
+   "audit_response": [
+    "Of the 69 unretrievable profiles, 62 have WA placeholder identifiers (01486/01487) that WA's own results pages assign; only 3 came through the Olympedia link, and for those the working profile Wikidata records is merged in (C2). Re-linking would not recover the other 66.",
+    "None of the 69 is within 2.3% of any cutoff (12.4% in rounds before a final); none is in the primary sample.",
+    "The log shows 29 of the 69 were tried once; the text now says so instead of 'every attempt'.",
+    "Blank-but-parsable profiles: every primary-sample athlete has a profile with study-event marks, and only one primary-sample athlete-season (a non-finalist outside the bandwidth) has a global-championship appearance in the outcome window with no profile marks that season.",
+    "Count gap explained: 10,464 athletes in the results vs 10,460 profile requests; the 4 are the unlinked 1984-92 Olympians, who have no WA page."
+   ]
+  },
+  {
+   "id": "A8",
+   "stage": "Acquisition",
+   "title": "World Athletics official result PDFs and photo-finish images",
+   "what": "Official round results and summary sheets printing times to the thousandth or a photo-finish note ('Photo Finish reading to 1/1000th of a second: BIB 693 - 0.371'), and photo-finish images.",
+   "why": "To break ties at the 0.01 s resolution of published results at the qualifying cutoff.",
+   "method": "PDFs from WA's media server, requested individually. Media folder numbers differ from competition identifiers for 2007-2017 (3653, 3658, 4147, 4873, 4875, 5151) and were found from links on WA's results pages. Where no thousandths are printed (2009), the cursor lines on the photo-finish image were measured against its time scale (about 0.0007 s per pixel), validated against every other finisher in the same heats.",
+   "sources": [
+    {
+     "name": "WA media server",
+     "url_pattern": "https://media.aws.iaaf.org/competitiondocuments/pdf/<folder>/AT-<event>-<M|W>-<round>----.RS<n>.pdf ; https://media.aws.iaaf.org/competitiondocuments/photofinish/<folder>/<W|M>_<event>_H_<heat>.jpg",
+     "access": "public files"
+    }
+   ],
+   "scripts": [
+    "code/21_fetch_wa_result_pdfs.js"
+   ],
+   "outputs": [
+    "data/raw/wa_pdfs/",
+    "data/verification/hand_tiebreaks.csv"
+   ],
+   "auditor_checks": [
+    "Re-read 2-3 tiebreaks from the PDFs cited in the manifest's hand_tiebreaks records (e.g., 2015 WC men's 400 m hurdles heats: folder 4875, AT-400H-M-h----.RS4.pdf, page 3).",
+    "For case B2 (2009 women's 100 m heats), open the two photo-finish images and judge whether the measurement method is reasonable."
+   ]
+  },
+  {
+   "id": "A9",
+   "stage": "Acquisition",
+   "title": "LA84 Foundation digital library: official Olympic reports",
+   "what": "Page-level text of the official results books of the Olympic Games (2000-2012 rankings and photo-finish notes; 1984 format statements).",
+   "why": "Official tiebreaks and overall rankings for Olympic ties at the cutoff.",
+   "method": "The library's CONTENTdm search and page-text endpoints were queried for specific athletes; the full PDFs were not downloaded.",
+   "sources": [
+    {
+     "name": "LA84 digital library (collection p17103coll8)",
+     "url_pattern": "https://digital.la84.org/digital/bl/dmwebservices/index.php?q=dmQuery/p17103coll8/CISOSEARCHALL^<names>^all^and/title/title/40/1/0/0/0/0/json ; ...?q=dmGetItemInfo/p17103coll8/<pointer>/json",
+     "access": "public API"
+    }
+   ],
+   "auditor_checks": [
+    "Query one cited page (e.g., 'Official Results Athens 2004 p.169' for Tesarik/El-Idrissi) and confirm the ranking."
+   ],
+   "audit_response": [
+    "LA84 pointers are recorded in data/verification/la84_crosscheck_1984_92.csv and in the source fields of the hand tiebreaks."
+   ]
+  },
+  {
+   "id": "B1",
+   "stage": "Harmonization",
+   "title": "Parse results into a long athlete-by-round file",
+   "what": "One row per athlete x championship x event x round with heat, place, mark in seconds, and whether the athlete appears in the next round of the same event.",
+   "method": "Marks are converted to seconds; 'advanced' means appearing (including as a non-starter) in the next round. Within each heat, athletes are ordered as they finished on the day: by time, with WA's place (or the recovered original place) breaking ties within the same hundredth, because WA's place field is the overall round rank for some championships (e.g., Athens 2004) and omits annulled results.",
+   "scripts": [
+    "code/03_parse_championships.js",
+    "code/08_build_analysis.R"
+   ],
+   "outputs": [
+    "data/clean/championship_results.csv"
+   ],
+   "decision_rules": [
+    "Exhibition races: World Athletics publishes masters exhibition races at the 2015 World Championships (women's 400 m, men's 800 m) as a second 'Final' of the event, which the parser merged into the real final (19 athletes). Any finalist who did not run the event's preceding round is dropped and logged (output/tables/exhibition_finalists_excluded.csv). A full scan found no other cases.",
+    "Exhibition races: a finalist who did not run the event's preceding round is dropped. A scan of every final found only the 2015 WC masters exhibition races (19 athletes), which WA labels as a second 'Final' of the event; no real finalist was dropped."
+   ],
+   "audit_response": [
+    "Kept the participation rule as the definition (WA's results carry no race-type label that distinguishes exhibition races); its output was checked against every final."
+   ]
+  },
+  {
+   "id": "C1",
+   "stage": "Linking",
+   "title": "Link 1984-1992 Olympians (Olympedia) to World Athletics identifiers",
+   "what": "Give each athlete from the Olympedia results the same identifier as in the WA data, so that later championships and profiles are attributed to the right person.",
+   "method": "In order: (0) hand decisions; (1) Wikidata records both identifiers (Olympedia P8286, WA P1146) and the WA athlete is in our data; (2) fuzzy matching on name (Jaro-Winkler), date of birth, sex and country, allowing for successor states of the USSR, Czechoslovakia, Yugoslavia and the two Germanys; (3) Wikidata records a WA profile for an athlete not otherwise in our data. Disagreements between (1) and (2) are listed for review.",
+   "sources": [
+    {
+     "name": "Wikidata Query Service",
+     "url_pattern": "https://query.wikidata.org/sparql?query=<SPARQL: items with P8286 and P1146>",
+     "access": "public API; one query"
+    }
+   ],
+   "scripts": [
+    "code/23b_wikidata_olympedia_wa.js",
+    "code/23_link_olympedia_wa.js"
+   ],
+   "outputs": [
+    "data/clean/wikidata_olympedia_wa.csv",
+    "data/clean/olympedia_wa_links.csv",
+    "data/verification/olympedia_link_review.csv",
+    "data/verification/hand_olympedia_links.csv"
+   ],
+   "decision_rules": [
+    "An Olympian who never appears elsewhere in our data keeps an Olympedia-based identifier; their later championship counts are correctly zero.",
+    "World Athletics occasionally conflates or duplicates athletes with the same name. Fuzzy matching linked the 1988 Olympian Paul Osland to WA 014867611, which belongs to a different Paul George Osland (2015 masters exhibition 800 m); Wikidata's link (14173688) is correct and was entered by hand. The same duplicate-profile flag in olympedia_link_review.csv identifies any similar cases."
+   ],
+   "count_keys": [
+    "n_olympedia_athletes",
+    "n_hand_olympedia_links"
+   ],
+   "auditor_checks": [
+    "Pick 3 linked athletes and confirm on Wikidata that the Olympedia and WA identifiers belong to the same item."
+   ],
+   "audit_response": [
+    "The four flagged duplicates (Enang Mesode, Chen Wen-Xing, Sakak, Vargas) keep their link to the WA identifier that appears in our championship results, which is the same athlete, so later championships are attributed correctly; the working profile that Wikidata records for each is scraped and merged in (C2). Switching the link to Wikidata's identifier would have broken the championship attribution, so the linking rule is unchanged."
+   ]
+  },
+  {
+   "id": "C2",
+   "stage": "Linking",
+   "title": "Duplicate World Athletics profiles and name changes",
+   "what": "Athletes with two WA profiles, and athletes listed under a later name.",
+   "method": "Second profiles found through Wikidata (data/clean/extra_profile_slugs.csv: Enang Mesode 14550131, Osland 14173688, Chen Wen-Xing 14549654, Sakak 14555198, Vargas 14555258) are scraped and merged into the profile that appears in the championship data: the second profile's season's bests and active years are added, and its biographical row is dropped. Where both profiles list the same season and discipline, the best mark is kept. Name changes (e.g., Stepanova/Rusanova, Kolesnichenko/Davydova, Sharmina/Martynova) were confirmed by date of birth.",
+   "scripts": [
+    "code/07_build_profiles.R"
+   ],
+   "outputs": [
+    "data/clean/extra_profile_slugs.csv"
+   ]
+  },
+  {
+   "id": "D1",
+   "stage": "Advancement rules",
+   "title": "Document the advancement rule of every round",
+   "what": "For each competition x event x round that leads to another round: k automatic places per heat and q time-qualifying places.",
+   "why": "The design exists only where time-qualifying places exist; the rule also defines who is an automatic qualifier and the cutoff.",
+   "method": "Candidate rules from (1) the Statistics Handbook, (2) Olympedia's format, (3) Wikipedia's rule sentence, plus Q/q marks from Olympedia and Wikipedia. The documented rule is the most authoritative candidate whose implied number of advancers (k x heats + q) matches the observed number, with a tolerance of up to 4 extra advancers (appeal reinstatements) and up to 2 fewer (withdrawals). Cells where no source passes, or that are implicated in a later disagreement, are verified by hand; hand-verified rules rank first and are final.",
+   "scripts": [
+    "code/14_build_round_rules.R"
+   ],
+   "outputs": [
+    "data/clean/round_rules_documented.csv",
+    "data/verification/hand_check_round_rules.csv"
+   ],
+   "decision_rules": [
+    "Rounds whose documented rule has no time-qualifying places are excluded from all analyses.",
+    "Ties for the last automatic place: both athletes qualify automatically and one time place is lost; applied by hand for documented cases and automatically elsewhere only when the observed time qualifiers confirm a lost place.",
+    "Inferring rules from advancement alone (an earlier version of the data) misclassified whether a round had time qualifiers in dozens of cells, so it is used only in one sensitivity check."
+   ],
+   "count_keys": [
+    "n_rule_cells",
+    "rule_cells_by_source",
+    "n_rule_exact",
+    "n_rule_timeq",
+    "n_rule_placeonly",
+    "n_rule_hand_verified"
+   ],
+   "auditor_checks": [
+    "Sample 5 cells from the manifest's hand-verified rules and confirm the rule from Wikipedia or Olympedia.",
+    "Judge whether the tolerance (+4/-2) is appropriate."
+   ],
+   "audit_response": [
+    "Robustness check on rounds whose documented rule matches the advancers exactly added (Appendix Table B1)."
+   ]
+  },
+  {
+   "id": "E1",
+   "stage": "Treatment coding",
+   "title": "Automatic vs time qualifiers; appeal and replacement advancements",
+   "what": "Classify each advancer as an automatic qualifier (within the first k of the heat) or a time qualifier, and exclude advancements not earned on time.",
+   "method": "Athletes advanced by the referee or jury of appeal (qR/qJ), replacements for withdrawn qualifiers, and solo reruns are excluded from both the cutoff computation and the estimation samples. Where markers are missing, a non-automatic advancer slower than at least one non-advancing non-automatic finisher is presumed to be such an advancement.",
+   "scripts": [
+    "code/08_build_analysis.R",
+    "code/18_auto_resolve_wikipedia.R"
+   ],
+   "outputs": [
+    "data/verification/hand_advancement_codes.csv",
+    "data/verification/auto_advancement_codes.csv",
+    "data/verification/hand_special_heats.csv"
+   ],
+   "count_keys": [
+    "n_appeal_excluded"
+   ],
+   "audit_response": [
+    "Appeal exclusions split into documented (Wikipedia marker, hand code, handbook note, in-race DQ reinstated, solo rerun) and presumed (output/tables/appeal_exclusions_split.csv).",
+    "Sensitivity check treating presumed appeals as time qualifiers, in the cutoffs and as observations (Appendix Table B1).",
+    "Bug found and fixed: for two later-disqualified automatic qualifiers whose original time had been recovered (Cakir Alptekin, 2012 OG; Mikhou, 2017 WC; 1500 m semi-finals), the place shift meant for lost times was also applied, pushing Rowbury (2012) and Mechaal (2017) to 6th and coding them as presumed appeals. Both are automatic qualifiers; no cutoff changed."
+   ]
+  },
+  {
+   "id": "E2",
+   "stage": "Treatment coding",
+   "title": "Leave-one-out cutoff and running variable",
+   "what": "For each non-automatic finisher, the cutoff is the n-th fastest time among the other non-automatic finishers in the round (n = number of time places); the running variable is 100 x (cutoff - time) / cutoff.",
+   "decision_rules": [
+    "Athletes who did not finish, did not start or were disqualified in the race have no time and are excluded.",
+    "Athletes whose results were annulled later enter with their original times (G1).",
+    "Treatment: x >= 0 (as in rdrobust).",
+    "Multi-way ties with partial orderings: athletes ranked behind get 0.001 s per level (tie_resolutions.csv); athletes with the same level stay tied and get the same running variable."
+   ],
+   "scripts": [
+    "code/08_build_analysis.R"
+   ],
+   "outputs": [
+    "data/clean/rd_analysis.csv"
+   ]
+  },
+  {
+   "id": "F1",
+   "stage": "Ties",
+   "title": "Ties at the qualifying cutoff",
+   "what": "Athletes with the same time to 0.01 s at the cutoff in different heats, where only some advanced.",
+   "method": "Ordering, in priority: (1) hand tiebreaks with official thousandths (WA PDFs, LA84 photo-finish notes, or measurement of photo-finish images); (2) official overall ranking; (3) places reported by WA, Olympedia or Wikipedia (same heat: place in heat; different heats: the round's overall ranking); (4) where no source distinguishes the athletes, the order implied by who advanced (decided by the verifier, case by case). Tied athletes who all advanced share the places under the tie rule and are kept as true ties at the cutoff. An athlete ordered behind is placed 0.001 s outside the cutoff.",
+   "scripts": [
+    "code/20_resolve_ties.R",
+    "code/08_build_analysis.R"
+   ],
+   "outputs": [
+    "data/verification/tie_resolutions.csv",
+    "data/verification/hand_tiebreaks.csv"
+   ],
+   "count_keys": [
+    "n_hand_tiebreaks",
+    "tiebreaks_by_basis"
+   ],
+   "auditor_checks": [
+    "Judge whether ordering by outcome when no source distinguishes athletes (cases B3, B6, B7, D2-D5) is defensible, and whether it could bias the estimates."
+   ],
+   "audit_response": [
+    "B7 relabelled as documentary (the official report marks only Tuffour q); B2 labelled measured, unofficial; DQ10's source cited.",
+    "Check dropping rounds with the outcome-ordered ties and B2 run in the secondary sample, where they are (Appendix Table B1)."
+   ]
+  },
+  {
+   "id": "G1",
+   "stage": "Disqualifications",
+   "title": "Athletes who advanced but whose results were later annulled",
+   "what": "WA now lists results annulled for doping as 'DQ' with no time. These athletes ran, were placed and advanced, and their times helped set the cutoff others faced.",
+   "method": "Treatment is defined by what happened on the day. Original marks are recovered from, in order: hand entries; the Statistics Handbook; Olympedia's bracketed times; Wikipedia's struck-through rows. The reason is classified as anti-doping (rule codes r10.x/r11.x) or in-race (r16x/r17x); where no source states it, an athlete whose later rounds at the same championship are also annulled is classified as retroactive.",
+   "scripts": [
+    "code/15_recover_dq_marks.R",
+    "code/18_auto_resolve_wikipedia.R"
+   ],
+   "outputs": [
+    "data/verification/retroactive_dq_advancers.csv",
+    "data/verification/hand_recovered_marks.csv",
+    "data/verification/auto_recovered_marks.csv"
+   ],
+   "decision_rules": [
+    "Their original marks set cutoffs and places for every other athlete (treatment is defined by what happened on the day).",
+    "Athletes whose own result at the championship was annulled are NOT estimation observations: WA deletes annulled marks from profiles, and for every such athlete the annulment reaches over the outcome window, so their outcomes are missing rather than zero (6 in the primary sample). Including them is a sensitivity check.",
+    "Rounds with a mark that could not be recovered are flagged and dropped in a sensitivity check.",
+    "Athletes disqualified in the race who did not advance have no valid time and are excluded, as in the official results."
+   ],
+   "count_keys": [
+    "n_dq_advancers",
+    "n_dq_recovered",
+    "n_dq_unrecovered"
+   ],
+   "auditor_checks": [
+    "Sample 3 recovered marks and confirm them in Olympedia or Wikipedia."
+   ],
+   "audit_response": [
+    "Changed in response to the audit: the narrower, measurement-based rule above replaces keeping these athletes as observations. A later sanction by itself is not grounds for exclusion.",
+    "Robustness check excluding athletes ever sanctioned for doping, from outcomes only (G2).",
+    "Svoboda (2015 WC 110 m H heat 2) resolved: reinstated on appeal (handbook), coded qJ."
+   ]
+  },
+  {
+   "id": "G2",
+   "stage": "Disqualifications",
+   "title": "Doping sanctions (sensitivity check only)",
+   "what": "Athletes ever sanctioned for doping, to check that the results do not depend on them.",
+   "method": "Sanctioned = a doping annulment in our own records at any championship, or a name + country match (birth date not contradicted) in Wikipedia's 'List of doping cases in athletics' or the Athletics Integrity Unit's Global List of Ineligible Persons (uploaded 01/07/2026). Every match for an athlete within 1% of a cutoff in the primary or secondary sample was reviewed one by one.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of doping cases in athletics",
+     "url": "https://en.wikipedia.org/wiki/List_of_doping_cases_in_athletics"
+    },
+    {
+     "name": "Athletics Integrity Unit, Global List of Ineligible Persons",
+     "url": "https://www.athleticsintegrity.org/disciplinary-process/global-list-of-ineligible-persons"
+    }
+   ],
+   "scripts": [
+    "code/25_build_sanctions.R"
+   ],
+   "outputs": [
+    "data/clean/sanctions_list.csv",
+    "data/verification/hand_sanction_matches.csv"
+   ],
+   "decision_rules": [
+    "Sanctioned athletes are dropped from the outcome observations only; they keep setting cutoffs and places.",
+    "Interpretation: the exclusion conditions on a post-treatment event (finalists are retested more), so it checks whether the results depend on these athletes rather than giving a cleaner causal estimate."
+   ]
+  },
+  {
+   "id": "H1",
+   "stage": "Outcomes",
+   "title": "Outcome and covariate construction",
+   "what": "Persistence (seasons at an international level, t+1 to t+4; later global championships); performance (improves pre-championship best; percent change in best time; later global final).",
+   "method": "A season counts as international-level if the athlete's best outdoor mark scored at least 1,100 WA points or ranked in the world top 200 (alternatives: 1,050/top 500; 1,150/top 100; points only; within 3 percent of the pre-championship best; any result). Seasons are observed through 2026, so all outcome estimates use championships held in 2022 or earlier. Covariates: age, age squared, career length, years since first global championship, prior global championships, sex, prior seasons in the event, pre-championship best relative to the cutoff, pre-championship best points; missing covariates set to zero with indicators. Points: every mark in the 12 study events, indoors or outdoors, is scored on the official World Athletics outdoor scoring tables (2025 edition; parsed by code/24_parse_scoring_tables.R from the PDF in data/raw/scoring_tables/), as the highest points value whose listed time the mark equals or beats. Marks in other disciplines keep the score WA reports. Validation: for outdoor marks, table points equal WA profile scores in 100 percent of cases in every non-sprint event (including the women 3000 m since 1983) and 99.9 percent of sprint and hurdle marks with legal or no wind; WA adds points for headwind. WA scores indoor marks on short-track tables or gives 0 points on oversized tracks, which the outdoor conversion avoids. The 1,100-point threshold is a floor, so the outdoor conversion is used for indoor marks too. Covariates based on the pre-championship best (its points and its distance from the cutoff) use only marks before the championship race, because the race itself determines the running variable; the outcomes compare later bests with the pre-championship best including the race.",
+   "scripts": [
+    "code/24_parse_scoring_tables.R",
+    "code/08_build_analysis.R"
+   ],
+   "outputs": [
+    "data/clean/rd_analysis.csv"
+   ],
+   "known_limitations": [
+    "WA records may undercount competition in some countries and earlier decades.",
+    "Profiles that remain blank after retry have missing performance outcomes.",
+    "Hand-timed marks (mark ends in 'h') occur in the profiles only in events from 1500 m up, where the WA scoring tables prescribe no conversion (+0.24 s up to 200 m and the sprint hurdles, +0.14 s at 300/400 m and 400 m hurdles; the build applies the rule, which changes nothing). A sensitivity check drops them.",
+    "Indoor marks are kept for persistence and performance and scored on the outdoor tables; a sensitivity check uses WA's own (short-track) points."
+   ],
+   "sources": [
+    {
+     "name": "World Athletics Scoring Tables of Athletics, 2025 edition",
+     "url_pattern": "https://worldathletics.org/download/download?filename=4f77dcb3-2945-4c58-ad8b-955a999b13e8.pdf&urlSlug=World%20Athletics%20Scoring%20Tables%20of%20Athletics",
+     "access": "public PDF (846 pages, 7 MB)"
+    }
+   ],
+   "auditor_checks": [
+    "Look up 2-3 marks in the scoring tables (e.g., women 800 m 2:03.55 = 1,100 points) and compare with the manifest; judge whether scoring indoor marks on the outdoor tables is reasonable for a floor threshold."
+   ],
+   "audit_response": [
+    "'Best outdoor mark' wording in README.md corrected: the floor is the best mark in any discipline, indoors or outdoors.",
+    "Scoring checkpoints completed: for each sex x event x target, the slowest listed time scoring at least the target (the sprint tables step by several points per 0.01 s, so 1,100 is not always listed exactly; the men's 100 m table was always present)."
+   ]
+  },
+  {
+   "id": "I1",
+   "stage": "Samples",
+   "title": "Estimation samples",
+   "what": "Primary: first-heat, non-automatic finishers in the round before a final, in rounds with documented time places, one observation per athlete (first appearance). Secondary: the same for earlier rounds; pooled all heats as a benchmark.",
+   "decision_rules": [
+    "Paris 2024 is excluded from estimation (repechage and place-only rounds) and used only for outcomes.",
+    "Design checks (first stage, density, balance) use all championships 1983-2025."
+   ],
+   "count_keys": [
+    "n_primary",
+    "n_primary_followup"
+   ],
+   "audit_response": [
+    "No change: design checks stay on all championships (author's decision); the analytic-sample balance result (pre-race points, +21.3 points, p = 0.026; on all championships, excluding the annulled-window athletes, +20.6, p = 0.063) is reported in DATA_PROVENANCE.md."
+   ]
+  },
+  {
+   "id": "J1",
+   "stage": "Validation",
+   "title": "Advancement-mismatch check and hand verification",
+   "what": "Every athlete in every analysis round whose observed advancement disagrees with the documented rule and the leave-one-out cutoff.",
+   "method": "Categories: A faster than the cutoff but did not advance; B1 slower but advanced; B2 tied at the cutoff; C automatic place but did not advance; D excluded appeal/rerun advancements. Each case was resolved one at a time by the author, most recent first, using WA official results and start lists, Wikipedia, Olympedia, LA84 official reports and contemporary reports. Every decision is logged (hand_resolutions.csv). Hand inputs outrank every other source and are never overwritten by a rebuild.",
+   "scripts": [
+    "code/16_hand_check_advancement.R"
+   ],
+   "outputs": [
+    "data/verification/hand_check_advancement.csv",
+    "data/verification/hand_resolutions.csv"
+   ],
+   "count_keys": [
+    "mismatches_by_sample",
+    "n_hand_resolutions"
+   ],
+   "auditor_checks": [
+    "Sample 5 hand_resolutions records and judge whether each resolution follows from the cited source.",
+    "Check whether the order of authority among sources is applied consistently."
+   ],
+   "audit_response": [
+    "Every hand file now carries source_url; data/verification/hand_source_screen.csv records which entries can affect the estimates, and every entry in a primary-sample round with an athlete inside the bandwidth has a public source. Per-entry decision dates are not published (they are not needed to check any decision).",
+    "Blind second coding by a separate Claude session without access to the project: a seeded random 20 of the hand resolutions plus the remaining ASSUMPTION case (N31); agreement in data/verification/blind_recode_agreement.csv.",
+    "Robustness check excluding rounds with any hand resolution (Appendix Table B1).",
+    "Transparency: the analyses were not pre-registered, and some data-construction decisions were made after preliminary estimates had been seen (stated in Appendix A of the paper)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,565 @@
+year,type,sex,disc,round,wk,wq,wtext,file
+1983,WC,M,10000,H,5,8,The first 5 athletes in each heat (Q) and the next 8 fastest (q) qualified for the final.,1983_WC_M_10000.json
+1983,WC,M,100m,H,3,5,The first 3 athletes in each heat (Q) and the next 5 fastest (q) qualified for the quarter-finals.,1983_WC_M_100m.json
+1983,WC,M,100m,QF,4,0,The first 4 athletes in each heat (Q) qualified for the semifinals.,1983_WC_M_100m.json
+1983,WC,M,100m,SF,4,0,The first 4 athletes in each heat (Q) qualified for the final.,1983_WC_M_100m.json
+1983,WC,M,110H,H,3,4,The first 3 athletes in each heat (Q) and the next 4 fastest (q) qualified for the semifinals.,1983_WC_M_110H.json
+1983,WC,M,110H,SF,4,0,The first 4 athletes in each heat (Q) qualified for the final.,1983_WC_M_110H.json
+1983,WC,M,1500,H,4,8,The first 4 athletes in each heat (Q) and the next 8 fastest (q) qualified for the semifinals.,1983_WC_M_1500.json
+1983,WC,M,1500,SF,4,4,The first 4 athletes in each heat (Q) and the next 4 fastest (q) qualified for the final.,1983_WC_M_1500.json
+1983,WC,M,200,H,3,8,The first 3 athletes in each heat (Q) and the next 8 fastest (q) qualified for the quarter-finals.,1983_WC_M_200.json
+1983,WC,M,200,QF,4,0,The first 4 athletes in each heat (Q) qualified for the semifinals.,1983_WC_M_200.json
+1983,WC,M,200,SF,4,0,The first 4 athletes in each heat (Q) qualified for the final.,1983_WC_M_200.json
+1983,WC,M,400,H,3,11,The first 3 athletes in each heat (Q) and the next 11 fastest (q) qualified for the quarter-finals.,1983_WC_M_400.json
+1983,WC,M,400,QF,4,0,The first 4 athletes in each heat (Q) qualified for the semifinals.,1983_WC_M_400.json
+1983,WC,M,400,SF,4,0,The first 4 athletes in each heat (Q) qualified for the final.,1983_WC_M_400.json
+1983,WC,M,5000,H,8,6,The first 8 athletes in each heat (Q) and the next 6 fastest (q) qualified for the semifinals.,1983_WC_M_5000.json
+1983,WC,M,5000,SF,5,5,The first 5 athletes in each heat (Q) and the next 5 fastest (q) qualified for the final.,1983_WC_M_5000.json
+1983,WC,M,800,H,2,8,The first 2 athletes in each heat (Q) and the next 8 fastest (q) qualified for the semifinals.,1983_WC_M_800.json
+1983,WC,M,800,SF,2,2,The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualified for the final.,1983_WC_M_800.json
+1984,OG,F,200,H,5,2,Heats [ edit | edit source ] Qualification rule: First 5 in each heat (Q) and the next 2 fastest (q) advance to the quarterfinals.,1984_OG_F_200.json
+1984,OG,M,100m,H,3,7,"Heats [ edit | edit source ] The top three runners in each of the eleven heats and the next seven fastest, advanced to the quarterfinal round.",1984_OG_M_100m.json
+1984,OG,M,100m,QF,3,1,"Quarterfinals [ edit | edit source ] The top three runners in each of the five heats and the next fastest one, advanced to the semifinal round.",1984_OG_M_100m.json
+1984,OG,M,100m,SF,4,0,Semifinals [ edit | edit source ] The top four runners in each of the two heats advanced to the final round.,1984_OG_M_100m.json
+1984,OG,M,3000SC,H,6,6,Heats [ edit | edit source ] Note: Top six in each heat (Q) and the next six fastest (q) advanced to the semi-finals.,1984_OG_M_3000SC.json
+1984,OG,M,3000SC,SF,5,2,Semi-finals [ edit | edit source ] Note: Top five in each heat (Q) and the next two fastest (q) advanced to the final.,1984_OG_M_3000SC.json
+1987,WC,M,100m,H,4,4,The first 4 athletes in each heat (Q) and the next 4 fastest (q) qualified to the quarter-finals.,1987_WC_M_100m.json
+1987,WC,M,100m,QF,3,4,The first 3 athletes in each heat (Q) and the next 4 fastest (q) qualified to the quarter-finals.,1987_WC_M_100m.json
+1987,WC,M,100m,SF,4,0,The first 4 athletes in each heat (Q) qualified to the final.,1987_WC_M_100m.json
+1988,OG,F,100H,QF,4,4,Quarterfinals [ edit | edit source ] First 4 of each heat (Q) and next 4 fastest (q) qualified for the semifinals.,1988_OG_F_100H.json
+1988,OG,F,100H,H,4,4,Heats [ edit | edit source ] First 4 of each heat (Q) and next 4 fastest (q) qualified for the quarterfinals.,1988_OG_F_100H.json
+1988,OG,F,200,H,3,8,Heats [ edit | edit source ] First 3 from each heat (Q) and the next 8 fastest (q) qualified for the quarterfinals.,1988_OG_F_200.json
+1988,OG,F,200,QF,4,0,Quarterfinals [ edit | edit source ] First 4 from each heat qualified directly (Q) for the semifinals.,1988_OG_F_200.json
+1988,OG,M,1500,H,5,6,Round 1 [ edit | edit source ] First 5 of each heat (Q) and next 6 fastest (q) qualified for the semifinals.,1988_OG_M_1500.json
+1988,OG,M,200,H,3,10,Heats [ edit | edit source ] First 3 from each heat (Q) and the next 10 fastest (q) qualified for the quarterfinals.,1988_OG_M_200.json
+1992,OG,F,100m,H,4,4,Heats [ edit | edit source ] First 4 from each heat (Q) and the next 4 fastest (q) qualified for the semifinals.,1992_OG_F_100m.json
+1992,OG,F,800,H,2,6,"Sixteen athletes, the first two in each of the five heats (Q) and the next six fastest overall (q), qualified for the semi-finals.",1992_OG_F_800.json
+1992,OG,F,800,SF,4,0,"Eight athletes, the first four in each of the two semi-finals (Q), qualified for the final.",1992_OG_F_800.json
+1995,WC,F,100H,H,2,6,Heats [ edit | edit source ] First 2 of each heat (Q) and the next 6 fastest (q) qualified for the semifinals .,1995_WC_F_100H.json
+1995,WC,F,100H,SF,4,0,Semifinals [ edit | edit source ] First 4 of each heat (Q) qualified directly for the final .,1995_WC_F_100H.json
+1995,WC,F,1500,H,6,6,Heats [ edit | edit source ] First 6 of each heat (Q) and the next 6 fastest (q) qualified for the semifinals .,1995_WC_F_1500.json
+1995,WC,F,1500,SF,5,2,Semifinals [ edit | edit source ] First 5 of each heat (Q) and the next 2 fastest (q) qualified for the final .,1995_WC_F_1500.json
+1995,WC,F,400,H,3,3,Heats [ edit | edit source ] First 3 of each heat (Q) and the next 3 fastest (q) qualified for the semifinals .,1995_WC_F_400.json
+1995,WC,F,400,SF,2,2,Semifinals [ edit | edit source ] First 2 of each heat (Q) and the next 2 fastest (q) qualified for the final .,1995_WC_F_400.json
+1995,WC,F,400H,H,3,4,Heats [ edit | edit source ] First 3 of each heat (Q) and the next 4 fastest (q) qualified for the semifinals .,1995_WC_F_400H.json
+1995,WC,F,400H,SF,4,0,Semifinals [ edit | edit source ] First 4 of each heat (Q) qualified directly for the final .,1995_WC_F_400H.json
+1995,WC,F,5000,H,4,3,Heats [ edit | edit source ] Held on Thursday 1995-08-10 First 4 of each Heat (Q) and the next 3 fastest (q) qualified for the final .,1995_WC_F_5000.json
+1995,WC,F,800,H,2,6,Heats [ edit | edit source ] First 2 of each heat (Q) and the next 6 fastest (q) qualified for the semifinals .,1995_WC_F_800.json
+1995,WC,F,800,SF,4,0,Semifinals [ edit | edit source ] First 4 of each heat (Q) qualified directly for the final .,1995_WC_F_800.json
+1996,OG,F,10000,H,8,4,Heats [ edit | edit source ] Qualification: First 8 in each heat (Q) and the next 4 fastest (q) qualified to the final.,1996_OG_F_10000.json
+1996,OG,F,1500,H,6,6,Heats [ edit | edit source ] Qualification: First 6 in each heat (Q) and the next 6 fastest (q) qualified to the semifinals.,1996_OG_F_1500.json
+1996,OG,F,1500,SF,4,2,Semifinals [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 2 fastest (q) qualified to the final.,1996_OG_F_1500.json
+1996,OG,F,200,H,4,8,Heats [ edit | edit source ] Top four in each heat and next eight fastest advanced to the quarterfinals.,1996_OG_F_200.json
+1996,OG,F,200,QF,4,0,Quarterfinals [ edit | edit source ] Top four in each heat advanced to the semifinals.,1996_OG_F_200.json
+1996,OG,F,200,SF,4,0,Semifinals [ edit | edit source ] Top four from each heat advanced to the finals.,1996_OG_F_200.json
+1996,OG,F,400,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) qualified to the quarterfinals.,1996_OG_F_400.json
+1996,OG,F,400,QF,4,0,Quarterfinals [ edit | edit source ] Qualification: First 4 in each heat (Q) qualified directly to the semifinals.,1996_OG_F_400.json
+1996,OG,F,400,SF,4,0,Semifinals [ edit | edit source ] Qualification: First 4 in each heat (Q) qualified directly to the final.,1996_OG_F_400.json
+1996,OG,F,400H,H,3,4,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) qualified to the semifinals.,1996_OG_F_400H.json
+1996,OG,F,400H,SF,4,0,Semifinals [ edit | edit source ] Qualification: First 4 in each heat (Q) qualified directly to the final.,1996_OG_F_400H.json
+1996,OG,F,5000,H,4,3,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 3 fastest (q) qualified to the final.,1996_OG_F_5000.json
+1996,OG,F,800,H,2,6,Heats [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 6 fastest (q) qualified to the semifinals.,1996_OG_F_800.json
+1996,OG,F,800,SF,4,0,Semifinals [ edit | edit source ] Qualification: First 4 in each heat (Q) qualified directly to the final.,1996_OG_F_800.json
+1996,OG,M,400,QF,4,0,The top four in each heat advanced to the semifinals.,1996_OG_M_400.json
+1996,OG,M,400,SF,4,0,The top four in each heat advanced to the final.,1996_OG_M_400.json
+1996,OG,M,5000,H,8,6,Heats [ edit | edit source ] Qualification: First 8 in each heat (Q) and the next 6 fastest (q) qualified to the semifinals.,1996_OG_M_5000.json
+1996,OG,M,5000,SF,6,3,Semifinals [ edit | edit source ] Qualification: First 6 in each heat (Q) and the next 3 fastest (q) qualified to the final.,1996_OG_M_5000.json
+1997,WC,F,10000,H,8,4,Heats [ edit | edit source ] First 8 of each Heat (Q) and the next 4 fastest (q) qualified for the Final .,1997_WC_F_10000.json
+1997,WC,F,100H,H,2,7,Heats [ edit | edit source ] First 2 of each Heat (Q) and the next 7 fastest (q) qualified for the semifinals .,1997_WC_F_100H.json
+1997,WC,F,100H,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualified directly (Q) for the final .,1997_WC_F_100H.json
+1997,WC,F,1500,H,6,6,Heats [ edit | edit source ] First 6 of each Heat (Q) and the next 6 fastest (q) qualified for the semifinals .,1997_WC_F_1500.json
+1997,WC,F,1500,SF,5,2,Semifinals [ edit | edit source ] First 5 of each Heat (Q) and the next 2 fastest (q) qualified for the final .,1997_WC_F_1500.json
+1997,WC,F,400,H,4,4,Heats [ edit | edit source ] First 4 of each Heat (Q) and the next 4 fastest (q) qualified for the quarterfinals .,1997_WC_F_400.json
+1997,WC,F,400,QF,4,4,Quarterfinals [ edit | edit source ] First 4 of each Heat (Q) and the next 4 fastest (q) qualified for the semifinals .,1997_WC_F_400.json
+1997,WC,F,400,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualified directly (Q) for the final .,1997_WC_F_400.json
+1997,WC,F,400H,H,3,4,Heats [ edit | edit source ] First 3 of each Heat (Q) and the next 4 fastest (q) qualified for the semifinals .,1997_WC_F_400H.json
+1997,WC,F,400H,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualified directly (Q) for the final .,1997_WC_F_400H.json
+1997,WC,F,800,H,2,6,Heats [ edit | edit source ] First 2 of each Heat (Q) and the next 6 fastest (q) qualified for the semifinals .,1997_WC_F_800.json
+1997,WC,F,800,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualified directly (Q) for the final .,1997_WC_F_800.json
+1997,WC,M,100m,H,3,9,Heats [ edit | edit source ] First 3 of each Heat (Q) and the next 9 fastest (q) qualified for the quarterfinals .,1997_WC_M_100m.json
+1997,WC,M,100m,QF,2,4,Quarterfinals [ edit | edit source ] First 2 of each Heat (Q) and the next 4 fastest (q) qualified for the semifinals .,1997_WC_M_100m.json
+1997,WC,M,100m,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualified directly (Q) for the final .,1997_WC_M_100m.json
+1997,WC,M,200,H,3,5,Heats [ edit | edit source ] First 3 of each Heat (Q) and the next 5 fastest (q) qualified for the quarterfinals .,1997_WC_M_200.json
+1997,WC,M,200,QF,3,4,Quarterfinals [ edit | edit source ] First 3 of each Heat (Q) and the next 4 fastest (q) qualified for the semifinals .,1997_WC_M_200.json
+1997,WC,M,200,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualified directly (Q) for the final .,1997_WC_M_200.json
+1997,WC,M,3000SC,H,6,6,Heats [ edit | edit source ] First 6 of each heat (Q) and the next 6 fastest (q) qualified for the semifinals .,1997_WC_M_3000SC.json
+1997,WC,M,3000SC,SF,5,4,Semifinals [ edit | edit source ] First 5 of each heat (Q) and the next 4 fastest (q) qualified for the final .,1997_WC_M_3000SC.json
+1997,WC,M,400,H,4,4,Heats [ edit | edit source ] First 4 of each Heat (Q) and the next 4 fastest (q) qualified for the quarterfinals .,1997_WC_M_400.json
+1997,WC,M,400,QF,3,4,Quarterfinals [ edit | edit source ] First 3 of each Heat (Q) and the next 4 fastest (q) qualified for the semifinals .,1997_WC_M_400.json
+1997,WC,M,400,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualified directly (Q) for the final .,1997_WC_M_400.json
+1997,WC,M,800,H,4,4,Heats [ edit | edit source ] First 4 of each Heat (Q) and the next 4 fastest (q) qualified for the quarterfinals .,1997_WC_M_800.json
+1997,WC,M,800,QF,3,4,Quarterfinals [ edit | edit source ] First 3 of each Heat (Q) and the next 4 fastest (q) qualified for the semifinals .,1997_WC_M_800.json
+1997,WC,M,800,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualified directly (Q) for the final .,1997_WC_M_800.json
+2000,OG,M,10000,H,8,0,Qualifying heats [ edit | edit source ] The top eight runners in each of the initial two heats automatically qualified for the final.,2000_OG_M_10000.json
+2000,OG,M,100m,H,3,7,"Round 1 [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the seven (eight, after a tie for the seventh place occurred) fastest times of those who finished fourth or lower in their heat (q) qualified.",2000_OG_M_100m.json
+2000,OG,M,100m,QF,3,1,Quarterfinals [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the next fastest overall sprinter (q) qualified.,2000_OG_M_100m.json
+2000,OG,M,100m,SF,4,0,Semifinals [ edit | edit source ] Qualification rule: The first four runners in each semifinal heat (Q) moves on to the final.,2000_OG_M_100m.json
+2001,WC,F,100H,H,3,4,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) advanced to the semifinals .,2001_WC_F_100H.json
+2001,WC,F,100H,SF,4,0,Semifinals [ edit | edit source ] Qualification: First 4 in each semifinal qualified directly (Q) for the final .,2001_WC_F_100H.json
+2001,WC,F,100m,H,3,8,Heats [ edit | edit source ] First 3 of each Heat (Q) and the next 8 fastest (q) qualified for the quarterfinals .,2001_WC_F_100m.json
+2001,WC,F,100m,QF,3,4,Quarterfinals [ edit | edit source ] First 3 of each Heat (Q) and the next 4 fastest (q) qualified for the semifinals .,2001_WC_F_100m.json
+2001,WC,F,100m,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualified directly (Q) for the final .,2001_WC_F_100m.json
+2001,WC,F,1500,H,6,6,Heats [ edit | edit source ] Qualification: First 6 in each heat (Q) and the next 6 fastest (q) advanced to the semifinals .,2001_WC_F_1500.json
+2001,WC,F,1500,SF,6,0,Semifinals [ edit | edit source ] Qualification: First 6 in each semifinal qualified directly (Q) for the final .,2001_WC_F_1500.json
+2001,WC,F,200,H,4,4,Heats [ edit | edit source ] First 4 of each Heat (Q) and the next 4 fastest (q) qualified for the semifinals .,2001_WC_F_200.json
+2001,WC,F,200,SF,2,2,Semifinals [ edit | edit source ] First 2 of each Heat (Q) and the next 2 fastest (q) qualified for the final .,2001_WC_F_200.json
+2001,WC,F,400,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each semifinal (Q) and the next 6 fastest (q) advance to the semifinals .,2001_WC_F_400.json
+2001,WC,F,400,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each semifinal (Q) and the next 2 fastest (q) advance to the final .,2001_WC_F_400.json
+2001,WC,F,400H,H,3,4,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) advanced to the semifinals .,2001_WC_F_400H.json
+2001,WC,F,400H,SF,4,0,Semifinals [ edit | edit source ] Qualification: First 4 in each semifinal qualified directly (Q) for the final .,2001_WC_F_400H.json
+2001,WC,F,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 5 fastest (q) advanced to the final .,2001_WC_F_5000.json
+2001,WC,F,800,H,3,4,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) advanced to the semifinals .,2001_WC_F_800.json
+2001,WC,F,800,SF,4,0,Semifinals [ edit | edit source ] Qualification: First 4 in each semifinal qualified directly (Q) for the final .,2001_WC_F_800.json
+2004,OG,F,100H,H,2,6,Round 1 [ edit | edit source ] Qualification rule: The first two finishers in each heat (Q) plus the next six fastest overall runners (q) advanced to the semifinals.,2004_OG_F_100H.json
+2004,OG,F,100H,SF,4,0,Semifinals [ edit | edit source ] Qualification rule: The first four finishers in each heat (Q) moved on to the final.,2004_OG_F_100H.json
+2004,OG,F,100m,H,3,8,Round 1 [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the next eight fastest overall runners (q) qualified for the next round.,2004_OG_F_100m.json
+2004,OG,F,100m,QF,3,4,Quarterfinals [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the next four fastest overall runners (q) advance to the semifinals.,2004_OG_F_100m.json
+2004,OG,F,100m,SF,4,0,Semifinals [ edit | edit source ] Qualification rule: The first four runners in each semifinal heat (Q) moves on to the final.,2004_OG_F_100m.json
+2004,OG,F,1500,H,5,9,Round 1 [ edit | edit source ] Qualification rule: The first five finishers in each heat (Q) plus the next nine fastest overall runners (q) advanced to the semifinals.,2004_OG_F_1500.json
+2004,OG,F,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification rule: The top five finishers in each heat (Q) plus the next two fastest overall runners (q) advanced to the final.,2004_OG_F_1500.json
+2004,OG,F,200,H,4,4,Round 1 [ edit | edit source ] Qualification rule: The first four finishers in each heat (Q) plus the next four fastest overall runners (q) qualified.,2004_OG_F_200.json
+2004,OG,F,200,QF,3,4,Round 2 [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the next four fastest overall runners (q) advanced to the semifinals.,2004_OG_F_200.json
+2004,OG,F,200,SF,4,0,Semifinals [ edit | edit source ] Qualification rule: The first four finishers in each heat (Q) moved on to the final.,2004_OG_F_200.json
+2004,OG,F,400,H,3,6,Round 1 [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the next six fastest overall runners (q) advanced to the semifinals.,2004_OG_F_400.json
+2004,OG,F,400,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: The first two finishers in each heat (Q) plus the next two fastest overall runners (q) moved on to the final.,2004_OG_F_400.json
+2004,OG,F,400H,H,2,6,Round 1 [ edit | edit source ] Qualification rule: The first two finishers in each heat (Q) plus the next six fastest overall runners (q) advanced to the semifinals.,2004_OG_F_400H.json
+2004,OG,F,400H,SF,4,0,Semifinals [ edit | edit source ] Qualification rule: The first four finishers in each heat (Q) moved on to the final.,2004_OG_F_400H.json
+2004,OG,F,5000,H,5,5,Round 1 [ edit | edit source ] Qualification rule: The first five finishers in each heat (Q) plus the next five fastest overall runners (q) advanced to the final.,2004_OG_F_5000.json
+2004,OG,F,800,H,3,6,Round 1 [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the next six fastest overall runners (q) advanced to the semifinals.,2004_OG_F_800.json
+2004,OG,F,800,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: The top two finishers in each heat (Q) plus the next two fastest overall runners (q) advanced to the final.,2004_OG_F_800.json
+2004,OG,M,100m,H,3,10,Round 1 [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the ten fastest times of those who finished fourth or lower in their heat (q) qualified.,2004_OG_M_100m.json
+2004,OG,M,100m,QF,3,1,Quarterfinals [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the next fastest overall sprinter (q) qualified.,2004_OG_M_100m.json
+2004,OG,M,100m,SF,4,0,Semifinals [ edit | edit source ] Qualification rule: The first four runners in each semifinal heat (Q) moves on to the final.,2004_OG_M_100m.json
+2004,OG,M,110H,H,4,8,Round 1 [ edit | edit source ] Qualification rule: The first four finishers in each heat (Q) plus the next eight fastest overall runners (q) qualified.,2004_OG_M_110H.json
+2004,OG,M,110H,QF,3,4,Quarterfinals [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the next four fastest overall runners (q) qualified.,2004_OG_M_110H.json
+2004,OG,M,110H,SF,4,0,Semifinals [ edit | edit source ] Qualification rule: The first four finishers in each heat (Q) moved on to the final.,2004_OG_M_110H.json
+2004,OG,M,1500,H,5,9,Round 1 [ edit | edit source ] Qualification rule: The first five finishers in each heat (Q) plus the next nine fastest overall runners (q) advanced to the semifinals.,2004_OG_M_1500.json
+2004,OG,M,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification rule: The top five finishers in each heat (Q) plus the next two fastest overall runners (q) advanced to the final.,2004_OG_M_1500.json
+2004,OG,M,200,H,4,4,Heats [ edit | edit source ] Qualification rule: The first four finishers in each heat (Q) plus the next four fastest overall runners (q) qualified.,2004_OG_M_200.json
+2004,OG,M,200,QF,3,4,Quarterfinals [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the next four fastest overall runners (q) advance to the semifinals.,2004_OG_M_200.json
+2004,OG,M,200,SF,4,0,Semifinals [ edit | edit source ] Qualification rule: The first four runners in each semifinal heat (Q) moves on to the final.,2004_OG_M_200.json
+2004,OG,M,3000SC,H,3,6,Round 1 [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the next six fastest overall runners (q) advanced to the final.,2004_OG_M_3000SC.json
+2004,OG,M,400,H,2,8,Round 1 [ edit | edit source ] Qualification rule: The top two finishers in each heat (Q) plus the next eight fastest overall runners (q) advanced to the semifinals.,2004_OG_M_400.json
+2004,OG,M,400,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: The top two finishers in each heat (Q) plus the next two fastest overall runners (q) advanced to the final.,2004_OG_M_400.json
+2004,OG,M,400H,QF,4,4,Quarterfinals [ edit | edit source ] Qualification rule: The first four finishers in each heat (Q) plus the next four fastest overall runners (q) advanced to the semifinals.,2004_OG_M_400H.json
+2004,OG,M,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: The first two finishers in each heat (Q) plus the next two fastest overall runners (q) moved on to the final.,2004_OG_M_400H.json
+2004,OG,M,5000,H,5,5,Round 1 [ edit | edit source ] Qualification rule: The first five finishers in each heat (Q) plus the next five fastest overall runners (q) advanced to the final.,2004_OG_M_5000.json
+2004,OG,M,800,H,2,6,Round 1 [ edit | edit source ] Qualification rule: The first two finishers in each heat (Q) plus the next six fastest overall runners (q) advanced to the semifinals.,2004_OG_M_800.json
+2004,OG,M,800,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: The top two finishers in each heat (Q) plus the next two fastest overall runners (q) advanced to the final.,2004_OG_M_800.json
+2005,WC,M,100m,H,3,8,The first 3 athletes in each heat (Q) and the next 8 fastest (q) qualified for the quarter-final.,2005_WC_M_100m.json
+2005,WC,M,100m,QF,3,4,The first 3 athletes in each heat (Q) and the next 4 fastest (q) qualified for the semi-final.,2005_WC_M_100m.json
+2005,WC,M,100m,SF,4,0,The first 4 athletes in each heat (Q) qualified for the final.,2005_WC_M_100m.json
+2007,WC,F,100H,H,3,4,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) advance to the semi-finals .,2007_WC_F_100H.json
+2007,WC,F,100H,SF,4,0,Semi-finals [ edit | edit source ] Qualification: First 4 in each semi-final (Q) advance to the final .,2007_WC_F_100H.json
+2007,WC,F,100m,H,3,8,Heats [ edit | edit source ] First 3 of each Heat qualifies (Q) plus the 8 fastest non-direct qualifiers (q) reached the Quarterfinals.,2007_WC_F_100m.json
+2007,WC,F,100m,QF,4,0,Quarterfinals [ edit | edit source ] First 4 of each Quarterfinal qualified (Q) for the Semifinals.,2007_WC_F_100m.json
+2007,WC,F,100m,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualified (Q) for the final .,2007_WC_F_100m.json
+2007,WC,F,1500,H,6,6,Heats [ edit | edit source ] Qualification: First 6 in each heat (Q) and the next 6 fastest (q) advance to the semifinals .,2007_WC_F_1500.json
+2007,WC,F,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification: First 5 in each semifinal (Q) and the next 2 fastest (q) advance to the final .,2007_WC_F_1500.json
+2007,WC,F,200,H,4,8,Heats [ edit | edit source ] Qualification: First 4 in each heat(Q) and the next 8 fastest (q) advance to the quarterfinals .,2007_WC_F_200.json
+2007,WC,F,200,QF,4,0,Quarterfinals [ edit | edit source ] First 4 of each Quarterfinal qualifies (Q).,2007_WC_F_200.json
+2007,WC,F,200,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualifies (Q).,2007_WC_F_200.json
+2007,WC,F,400,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2007_WC_F_400.json
+2007,WC,F,400,SF,2,2,Semifinals [ edit | edit source ] First 2 in each semifinal(Q) and the next 2 fastest(q) advance to the final .,2007_WC_F_400.json
+2007,WC,F,400H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2007_WC_F_400H.json
+2007,WC,F,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each semifinal (Q) and the next 2 fastest (q) advance to the final .,2007_WC_F_400H.json
+2007,WC,F,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 5 fastest (q) advance to the final .,2007_WC_F_5000.json
+2007,WC,F,800,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 6 fastest(q) advance to the semifinals .,2007_WC_F_800.json
+2007,WC,F,800,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each semifinal (Q) and the next 2 fastest (q) advance to the final .,2007_WC_F_800.json
+2007,WC,M,100m,H,3,8,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 8 fastest (q) advance to the quarterfinals .,2007_WC_M_100m.json
+2007,WC,M,100m,QF,4,0,Quarterfinals [ edit | edit source ] First 4 of each Heat directly qualified (Q) for the Semifinals.,2007_WC_M_100m.json
+2007,WC,M,100m,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Heat directly qualified (Q) for the Final.,2007_WC_M_100m.json
+2007,WC,M,110H,H,3,9,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 9 fastest (q) advance to the semi-finals .,2007_WC_M_110H.json
+2007,WC,M,110H,SF,2,2,Semi-finals [ edit | edit source ] Qualification: First 2 in each semi-final (Q) and the next 2 fastest (q) advance to the final .,2007_WC_M_110H.json
+2007,WC,M,1500,H,6,6,Heats [ edit | edit source ] Qualification: First 6 in each heat (Q) and the next 6 fastest (q) advance to the semifinals .,2007_WC_M_1500.json
+2007,WC,M,1500,SF,6,2,Semifinals [ edit | edit source ] Qualification: First 6 in each semifinal (Q) and the next 2 fastest (q) advance to the final .,2007_WC_M_1500.json
+2007,WC,M,200,H,4,8,Heats [ edit | edit source ] Qualification: First 4 in each heat(Q) and the next 8 fastest(q) advance to the quarterfinals .,2007_WC_M_200.json
+2007,WC,M,200,QF,4,0,Quarterfinals [ edit | edit source ] Qualification: First 4 in each heat(Q) advance to the semifinals .,2007_WC_M_200.json
+2007,WC,M,200,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal will be directly qualified (Q) for the final .,2007_WC_M_200.json
+2007,WC,M,3000SC,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 6 fastest(q) advance to the semifinals .,2007_WC_M_3000SC.json
+2007,WC,M,400,H,3,3,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 3 fastest (q) advance to the semifinals .,2007_WC_M_400.json
+2007,WC,M,400,SF,2,2,Semifinals [ edit | edit source ] First 2 in each semifinal (Q) and the next 2 fastest (q) advance to the final .,2007_WC_M_400.json
+2007,WC,M,400H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2007_WC_M_400H.json
+2007,WC,M,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each semifinal (Q) and the next 2 fastest (q) advance to the final .,2007_WC_M_400H.json
+2007,WC,M,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 5 fastest (q) advance to the final .,2007_WC_M_5000.json
+2007,WC,M,800,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 6 fastest(q) advance to the semifinals .,2007_WC_M_800.json
+2007,WC,M,800,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each semifinal (Q) and the next 2 fastest (q) advance to the final .,2007_WC_M_800.json
+2008,OG,F,100H,H,2,6,Round 1 [ edit | edit source ] Qualifying rule: first two of each heat (Q) plus the six fastest times (q) qualified.,2008_OG_F_100H.json
+2008,OG,F,100H,SF,4,1,Semifinals [ edit | edit source ] Qualification: First 4 in each heat and the next fastest advance to the Final .,2008_OG_F_100H.json
+2008,OG,F,100m,H,3,10,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 10 fastest (q) advance to the quarterfinals.,2008_OG_F_100m.json
+2008,OG,F,100m,QF,3,1,Quarterfinals [ edit | edit source ] Women's 100m Round 2 - Heat 1 Qualification: First 3 in each heat (Q) and the next 1 fastest (q) advance to the Semifinals .,2008_OG_F_100m.json
+2008,OG,F,100m,SF,4,0,Semifinals [ edit | edit source ] Qualification rule: First 4 in each heat (Q) advance to the final.,2008_OG_F_100m.json
+2008,OG,F,1500,H,3,3,Round 1 [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 3 fastest(q) advance to the final .,2008_OG_F_1500.json
+2008,OG,F,200,H,4,8,Round 1 [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 8 fastest (q) advance to the Round 2 .,2008_OG_F_200.json
+2008,OG,F,200,QF,3,4,Round 2 [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) advance to the Semifinals .,2008_OG_F_200.json
+2008,OG,F,200,SF,4,0,Semifinals [ edit | edit source ] Qualification: First 4 in each heat (Q) advance to the Final .,2008_OG_F_200.json
+2008,OG,F,3000SC,H,4,3,Round 1 [ edit | edit source ] Qualification: First 4 in each heat(Q) and the next 3 fastest(q) advance to the Final .,2008_OG_F_3000SC.json
+2008,OG,F,400,H,3,3,Round 1 [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 3 fastest (q) advance to the Semifinals .,2008_OG_F_400.json
+2008,OG,F,400,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest {q} advance to the Final .,2008_OG_F_400.json
+2008,OG,F,400H,H,3,4,Round 1 [ edit | edit source ] The first three runners of each heat (Q) plus the next four overall fastest runners (q) qualified for the Semifinals .,2008_OG_F_400H.json
+2008,OG,F,400H,SF,4,0,Semifinals [ edit | edit source ] Qualification: First 4 in each heat (Q) advance to the Final .,2008_OG_F_400H.json
+2008,OG,F,5000,H,6,3,Round 1 [ edit | edit source ] Qualification: First 6 in each heat(Q) and the next 3 fastest(q) advance to the final .,2008_OG_F_5000.json
+2008,OG,F,800,H,3,6,Round 1 [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 6 fastest(q) advance to the semifinals .,2008_OG_F_800.json
+2008,OG,M,100m,H,3,10,The first three runners of each heat plus the next ten overall fastest runners qualified for the second round.,2008_OG_M_100m.json
+2008,OG,M,100m,QF,3,1,The first three runners of each heat plus the next overall fastest runner qualified for the semifinals.,2008_OG_M_100m.json
+2008,OG,M,100m,SF,4,0,The first four runners from each semifinal qualified for the final.,2008_OG_M_100m.json
+2008,OG,M,110H,H,4,8,Round 1 [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 8 fastest (q) advance to the quarterfinals.,2008_OG_M_110H.json
+2008,OG,M,110H,QF,3,4,Quarterfinals [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) advance to the semifinals.,2008_OG_M_110H.json
+2008,OG,M,110H,SF,4,0,Semifinals [ edit | edit source ] Qualification: First 4 in each heat(Q) advance to the Final .,2008_OG_M_110H.json
+2008,OG,M,1500,SF,5,2,rule: first 5 of each heat (Q) plus the 2 fastest times (q) qualified.,2008_OG_M_1500.json
+2008,OG,M,200,H,3,8,The first three runners of each heat (Q) plus the next eight overall fastest runners (q) qualified for the quarterfinals.,2008_OG_M_200.json
+2008,OG,M,200,QF,3,4,First 3 in each heat (Q) and the next 4 fastest (q) advance to the semifinals.,2008_OG_M_200.json
+2008,OG,M,200,SF,4,0,First 4 in each heat (Q) advance to the Final.,2008_OG_M_200.json
+2008,OG,M,400,H,3,3,The first three runners of each heat (Q) plus the next three overall fastest runners (q) qualified for the semifinals.,2008_OG_M_400.json
+2008,OG,M,800,H,2,8,The first two runners of each heat (Q) plus the next eight overall fastest runners (q) qualified for the second round.,2008_OG_M_800.json
+2008,OG,M,800,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2008_OG_M_800.json
+2009,WC,F,100H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2009_WC_F_100H.json
+2009,WC,F,100H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each semifinals (Q) and the next 2 fastest (q) advance to the final .,2009_WC_F_100H.json
+2009,WC,F,100m,H,3,5,Heats [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 5 fastest(q) advance to the quarterfinals .,2009_WC_F_100m.json
+2009,WC,F,100m,QF,3,4,Quarterfinals [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 4 fastest(q) advance to the semifinals .,2009_WC_F_100m.json
+2009,WC,F,100m,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal qualified directly (Q) for the final .,2009_WC_F_100m.json
+2009,WC,F,1500,H,6,6,Heats [ edit | edit source ] Qualification: First 6 in each heat (Q) and the next 6 fastest (q) advance to the semifinals .,2009_WC_F_1500.json
+2009,WC,F,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification: First 5 in each semifinal (Q) and the next 2 fastest (q) advance to the final .,2009_WC_F_1500.json
+2009,WC,F,200,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 6 fastest (q) advance to the semifinals .,2009_WC_F_200.json
+2009,WC,F,200,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each semifinal (Q) and the next 2 fastest (q) advance to the final .,2009_WC_F_200.json
+2009,WC,F,3000SC,H,4,3,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 3 fastest (q) advance to the final .,2009_WC_F_3000SC.json
+2009,WC,F,400,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 6 fastest(q) advance to the semifinals .,2009_WC_F_400.json
+2009,WC,F,400,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each semifinal(Q) and the next 2 fastest(q) advance to the final .,2009_WC_F_400.json
+2009,WC,F,400H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat(Q) and the next 4 fastest(q) advance to the semifinals .,2009_WC_F_400H.json
+2009,WC,F,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each semifinal (Q) and the next 2 fastest(q) advance to the final .,2009_WC_F_400H.json
+2009,WC,F,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat(Q) and the next 5 fastest(q) advance to the final .,2009_WC_F_5000.json
+2009,WC,F,800,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 6 fastest(q) advance to the semi-finals .,2009_WC_F_800.json
+2009,WC,F,800,SF,2,2,Qualification: First 2 in each semifinals(Q) and the next 2 fastest(q) advance to the final .,2009_WC_F_800.json
+2009,WC,M,100m,H,3,4,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) advance to the quarterfinals .,2009_WC_M_100m.json
+2009,WC,M,100m,QF,3,1,Quarterfinals [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 1 fastest(q) advance to the semifinals .,2009_WC_M_100m.json
+2009,WC,M,100m,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal will be directly qualified(Q) for the Finals.,2009_WC_M_100m.json
+2009,WC,M,110H,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 6 fastest (q) advance to the semi-finals .,2009_WC_M_110H.json
+2009,WC,M,110H,SF,2,2,Semi-finals [ edit | edit source ] Qualification: First 2 in each semi-final (Q) and the next 2 fastest (q) advance to the final .,2009_WC_M_110H.json
+2009,WC,M,1500,H,5,4,Heats [ edit | edit source ] Qualification: First 5 in each heat(Q) and the next 4 fastest(q) advance to the semifinal .,2009_WC_M_1500.json
+2009,WC,M,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification: First 5 in each semifinal(Q) and the next 2 fastest(q) advance to the final .,2009_WC_M_1500.json
+2009,WC,M,200,H,3,5,Heats [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 5 fastest(q) advance to the quarterfinals .,2009_WC_M_200.json
+2009,WC,M,200,QF,3,4,Quarterfinals [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 4 fastest(q) advance to the semifinals .,2009_WC_M_200.json
+2009,WC,M,200,SF,4,0,Semifinals [ edit | edit source ] First 4 of each Semifinal will be directly qualified (Q) for the Finals.,2009_WC_M_200.json
+2009,WC,M,3000SC,H,4,3,Heats [ edit | edit source ] Qualification: First 4 in each heat(Q) and the next 3 fastest(q) advance to the final .,2009_WC_M_3000SC.json
+2009,WC,M,400,H,3,3,Heats [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 3 fastest(q) advance to the semifinals .,2009_WC_M_400.json
+2009,WC,M,400,SF,2,2,Semifinals [ edit | edit source ] First 2 in each semifinal(Q) and the next 2 fastest(q) advance to the final.,2009_WC_M_400.json
+2009,WC,M,400H,H,3,4,Heats [ edit | edit source ] Qualification: First 3 in each heat(Q) and the next 4 fastest(q) advance to the semifinals .,2009_WC_M_400H.json
+2009,WC,M,400H,SF,3,2,Semifinals [ edit | edit source ] Qualification: First 3 in each semifinal(Q) and the next 2 fastest(q) advance to the final .,2009_WC_M_400H.json
+2009,WC,M,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat(Q) and the next 5 fastest(q) advance to the final .,2009_WC_M_5000.json
+2009,WC,M,800,H,3,3,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 3 fastest (q) advance to the semi-finals .,2009_WC_M_800.json
+2009,WC,M,800,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each semifinal (Q) and the next 2 fastest (q) advance to the final .,2009_WC_M_800.json
+2011,WC,F,100H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2011_WC_F_100H.json
+2011,WC,F,100H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_F_100H.json
+2011,WC,F,100m,P,3,4,Preliminary round [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) advance to the heats .,2011_WC_F_100m.json
+2011,WC,F,100m,H,3,3,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 3 fastest (q) advance to the semifinals .,2011_WC_F_100m.json
+2011,WC,F,100m,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_F_100m.json
+2011,WC,F,1500,H,6,6,Heats [ edit | edit source ] Qualification: First 6 in each heat (Q) and the next 6 fastest (q) advance to the semifinals .,2011_WC_F_1500.json
+2011,WC,F,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_F_1500.json
+2011,WC,F,200,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2011_WC_F_200.json
+2011,WC,F,200,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_F_200.json
+2011,WC,F,3000SC,H,4,3,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 3 fastest (q) advance to the final .,2011_WC_F_3000SC.json
+2011,WC,F,400,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2011_WC_F_400.json
+2011,WC,F,400,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_F_400.json
+2011,WC,F,400H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2011_WC_F_400H.json
+2011,WC,F,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_F_400H.json
+2011,WC,F,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 5 fastest (q) advance to the final .,2011_WC_F_5000.json
+2011,WC,F,800,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2011_WC_F_800.json
+2011,WC,F,800,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_F_800.json
+2011,WC,M,100m,P,3,1,Preliminary round [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 1 fastest (q) advance to the heats .,2011_WC_M_100m.json
+2011,WC,M,100m,H,3,3,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 3 fastest (q) advance to the semifinals .,2011_WC_M_100m.json
+2011,WC,M,100m,SF,2,2,Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the Final .,2011_WC_M_100m.json
+2011,WC,M,110H,H,3,4,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2011_WC_M_110H.json
+2011,WC,M,110H,SF,3,2,Semifinals [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_M_110H.json
+2011,WC,M,1500,H,6,6,Heats [ edit | edit source ] Qualification: First 6 in each heat (Q) and the next 6 fastest (q) advance to the semifinals .,2011_WC_M_1500.json
+2011,WC,M,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_M_1500.json
+2011,WC,M,200,H,3,3,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 3 fastest (q) advance to the semifinals .,2011_WC_M_200.json
+2011,WC,M,200,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_M_200.json
+2011,WC,M,3000SC,H,4,3,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 3 fastest (q) advance to the final .,2011_WC_M_3000SC.json
+2011,WC,M,400,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2011_WC_M_400.json
+2011,WC,M,400,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_M_400.json
+2011,WC,M,400H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals .,2011_WC_M_400H.json
+2011,WC,M,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final .,2011_WC_M_400H.json
+2011,WC,M,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 5 fastest (q) advance to the final .,2011_WC_M_5000.json
+2011,WC,M,800,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 6 fastest (q) advance to the semifinals .,2011_WC_M_800.json
+2011,WC,M,800,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the Final .,2011_WC_M_800.json
+2012,OG,F,100H,H,3,6,rule: first 3 of each heat (Q) plus the 6 fastest times (q) qualified.,2012_OG_F_100H.json
+2012,OG,F,100H,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_F_100H.json
+2012,OG,F,100m,P,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_F_100m.json
+2012,OG,F,100m,H,3,3,rule: first 3 of each heat (Q) plus the 3 fastest times (q) qualified.,2012_OG_F_100m.json
+2012,OG,F,100m,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_F_100m.json
+2012,OG,F,1500,H,6,6,Round 1 [ edit | edit source ] The first six of each heat (Q) plus the six fastest times (q) qualified.,2012_OG_F_1500.json
+2012,OG,F,1500,SF,5,2,Semifinals [ edit | edit source ] The first five of each semifinal (Q) plus the two fastest times (q) qualified.,2012_OG_F_1500.json
+2012,OG,F,200,H,3,6,rule: first 3 of each heat (Q) plus the 6 fastest times (q) qualified.,2012_OG_F_200.json
+2012,OG,F,200,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_F_200.json
+2012,OG,F,3000SC,H,4,3,rule: first 4 of each heat (Q) plus the 3 fastest times (q) qualified.,2012_OG_F_3000SC.json
+2012,OG,F,400,H,3,3,rule: first 3 of each heat (Q) plus the 3 fastest times (q) qualified.,2012_OG_F_400.json
+2012,OG,F,400,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_F_400.json
+2012,OG,F,400H,H,4,4,rule: first 4 of each heat (Q) plus the 4 fastest times (q) qualified.,2012_OG_F_400H.json
+2012,OG,F,400H,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_F_400H.json
+2012,OG,F,5000,H,5,5,rule: first 5 of each heat (Q) plus the 5 fastest times (q) qualified.,2012_OG_F_5000.json
+2012,OG,F,800,H,3,6,rule: first 3 of each heat (Q) plus the 6 fastest times (q) qualified.,2012_OG_F_800.json
+2012,OG,F,800,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_F_800.json
+2012,OG,M,100m,P,2,2,Preliminaries [ edit | edit source ] Qualification rule: The first two finishers in each heat (Q) plus the two fastest times of those who finished third or lower in their heat (q) qualified.,2012_OG_M_100m.json
+2012,OG,M,100m,H,3,3,Round 1 [ edit | edit source ] Qualification rule: The first three finishers in each heat (Q) plus the three fastest times of those who finished fourth or lower in their heat (q) qualified.,2012_OG_M_100m.json
+2012,OG,M,100m,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: The first two finishers in each heat (Q) plus the two fastest times of those who finished third or lower in their heat (q) qualified.,2012_OG_M_100m.json
+2012,OG,M,110H,H,3,6,rule: first 3 of each heat (Q) plus the 6 fastest times (q) qualified.,2012_OG_M_110H.json
+2012,OG,M,110H,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_M_110H.json
+2012,OG,M,1500,H,6,6,rule: first 6 of each heat (Q) plus the 6 fastest times (q) qualified.,2012_OG_M_1500.json
+2012,OG,M,1500,SF,5,2,rule: first 5 of each semifinal (Q) plus the 2 fastest times (q) qualified.,2012_OG_M_1500.json
+2012,OG,M,200,QF,3,3,rule: first 3 of each heat (Q) plus the 3 fastest times (q) qualified.,2012_OG_M_200.json
+2012,OG,M,200,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_M_200.json
+2012,OG,M,3000SC,H,4,3,rule: first 4 of each heat (Q) plus the 3 fastest times (q) qualified.,2012_OG_M_3000SC.json
+2012,OG,M,400,H,3,3,rule: first 3 of each heat (Q) plus the 3 fastest times qualified.,2012_OG_M_400.json
+2012,OG,M,400,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_M_400.json
+2012,OG,M,400H,QF,3,6,rule: first 3 of each heat (Q) plus the 6 fastest times (q) qualified.,2012_OG_M_400H.json
+2012,OG,M,400H,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_M_400H.json
+2012,OG,M,5000,H,5,5,rule: first 5 of each heat (Q) plus the 5 fastest times (q) qualified.,2012_OG_M_5000.json
+2012,OG,M,800,H,3,3,rule: first 3 of each heat (Q) plus the 3 fastest times (q) qualified.,2012_OG_M_800.json
+2012,OG,M,800,SF,2,2,rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2012_OG_M_800.json
+2013,WC,F,100H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advanced to the semifinals .,2013_WC_F_100H.json
+2013,WC,F,100H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2013_WC_F_100H.json
+2013,WC,F,100m,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 6 fastest (q) advanced to the semifinals .,2013_WC_F_100m.json
+2013,WC,F,100m,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2013_WC_F_100m.json
+2013,WC,F,1500,H,6,6,Heats [ edit | edit source ] Qualification: First 6 in each heat (Q) and the next 6 fastest (q) advanced to the semifinals.,2013_WC_F_1500.json
+2013,WC,F,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 2 fastest (q) advanced to the final.,2013_WC_F_1500.json
+2013,WC,F,200,H,3,3,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 3 fastest (q) advanced to the semifinals .,2013_WC_F_200.json
+2013,WC,F,200,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2013_WC_F_200.json
+2013,WC,F,3000SC,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 5 fastest (q) advanced to the final .,2013_WC_F_3000SC.json
+2013,WC,F,400,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advanced to the semifinals .,2013_WC_F_400.json
+2013,WC,F,400,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2013_WC_F_400.json
+2013,WC,F,400H,H,3,4,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) advanced to the semifinals .,2013_WC_F_400H.json
+2013,WC,F,400H,SF,3,2,Semifinals [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2013_WC_F_400H.json
+2013,WC,F,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 5 fastest (q) advanced to the final.,2013_WC_F_5000.json
+2013,WC,F,800,H,3,4,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 4 fastest (q) advanced to the semifinals .,2013_WC_F_800.json
+2013,WC,F,800,SF,3,2,Semifinals [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2013_WC_F_800.json
+2013,WC,M,100m,P,2,3,Preliminary round [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 3 fastest (q) advanced to the heats .,2013_WC_M_100m.json
+2013,WC,M,100m,H,3,3,Heats [ edit | edit source ] Heat 7 including Usain Bolt Qualification: First 3 in each heat (Q) and the next 3 fastest (q) advanced to the semifinals .,2013_WC_M_100m.json
+2013,WC,M,100m,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advance to the finals .,2013_WC_M_100m.json
+2013,WC,M,110H,H,3,3,6 m/ Qualification: First 3 in each heat (Q) and the next 3 fastest (q) advanced to the semifinals .,2013_WC_M_110H.json
+2013,WC,M,110H,SF,3,2,Semifinals [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2013_WC_M_110H.json
+2013,WC,M,1500,H,6,6,Heats [ edit | edit source ] Qualification: First 6 in each heat (Q) and the next 6 fastest (q) advanced to the semifinals .,2013_WC_M_1500.json
+2013,WC,M,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 2 fastest (q) advanced to the final.,2013_WC_M_1500.json
+2013,WC,M,200,H,3,3,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 3 fastest (q) advanced to the semifinals .,2013_WC_M_200.json
+2013,WC,M,200,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2013_WC_M_200.json
+2013,WC,M,3000SC,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 6 fastest (q) advanced to the final .,2013_WC_M_3000SC.json
+2013,WC,M,400,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advanced to the semifinals .,2013_WC_M_400.json
+2013,WC,M,400,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2013_WC_M_400.json
+2013,WC,M,400H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advanced to the semifinals .,2013_WC_M_400H.json
+2013,WC,M,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2013_WC_M_400H.json
+2013,WC,M,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 5 fastest (q) advanced to the final.,2013_WC_M_5000.json
+2013,WC,M,800,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 6 fastest (q) advanced to the semifinals .,2013_WC_M_800.json
+2013,WC,M,800,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2013_WC_M_800.json
+2015,WC,F,100H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advanced to the semifinals .,2015_WC_F_100H.json
+2015,WC,F,100H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final.,2015_WC_F_100H.json
+2015,WC,F,100m,H,3,3,Heats [ edit | edit source ] Qualification: Best 3 (Q) and next 3 fastest (q) qualify for the next round.,2015_WC_F_100m.json
+2015,WC,F,100m,SF,2,2,Semifinals [ edit | edit source ] Qualification: Best 2 (Q) and next 2 fastest (q) qualify for the next round.,2015_WC_F_100m.json
+2015,WC,F,1500,H,6,6,Heats [ edit | edit source ] Qualification: Best 6 (Q) and next 6 fastest (q) qualify for the next round.,2015_WC_F_1500.json
+2015,WC,F,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 2 fastest (q) advanced to the final.,2015_WC_F_1500.json
+2015,WC,F,200,H,3,3,Heats [ edit | edit source ] Qualification: Best 3 (Q) and next 3 fastest (q) qualify for the next round.,2015_WC_F_200.json
+2015,WC,F,200,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final.,2015_WC_F_200.json
+2015,WC,F,3000SC,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 6 fastest (q) advanced to the final .,2015_WC_F_3000SC.json
+2015,WC,F,400,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 6 fastest (q) advanced to the semifinals .,2015_WC_F_400.json
+2015,WC,F,400,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2015_WC_F_400.json
+2015,WC,F,400H,H,4,4,Heats [ edit | edit source ] Qualification: Best 4 (Q) and next 4 fastest (q) qualify for the next round.,2015_WC_F_400H.json
+2015,WC,F,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification: Best 2 (Q) and next 2 fastest (q) qualify for the next round.,2015_WC_F_400H.json
+2015,WC,F,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 5 fastest (q) advanced to the final.,2015_WC_F_5000.json
+2015,WC,F,800,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 6 fastest (q) advanced to the semifinals.,2015_WC_F_800.json
+2015,WC,F,800,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final.,2015_WC_F_800.json
+2015,WC,M,100m,P,3,3,Preliminary round [ edit | edit source ] Qualification: Best 3 (Q) and next 3 fastest (q) qualify for the next round.,2015_WC_M_100m.json
+2015,WC,M,100m,H,3,3,Heats [ edit | edit source ] Qualification: Best 3 (Q) and next 3 fastest (q) qualify for the next round.,2015_WC_M_100m.json
+2015,WC,M,100m,SF,2,2,Semifinals [ edit | edit source ] Qualification: Best 2 (Q) and next 2 fastest (q) qualify for the final.,2015_WC_M_100m.json
+2015,WC,M,110H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advanced to the Semifinals.,2015_WC_M_110H.json
+2015,WC,M,110H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2015_WC_M_110H.json
+2015,WC,M,1500,H,6,6,Heats [ edit | edit source ] Qualification: First 6 in each heat (Q) and the next 6 fastest (q) advanced to the semifinals .,2015_WC_M_1500.json
+2015,WC,M,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2015_WC_M_1500.json
+2015,WC,M,200,H,3,3,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 3 fastest (q) advanced to the semifinals .,2015_WC_M_200.json
+2015,WC,M,200,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2015_WC_M_200.json
+2015,WC,M,3000SC,H,3,6,Heats [ edit | edit source ] Qualification: Best 3 (Q) and next 6 fastest (q) qualify for the next round.,2015_WC_M_3000SC.json
+2015,WC,M,400,H,3,6,Heats [ edit | edit source ] Qualification: Best 3 (Q) and next 6 fastest (q) qualify for the next round.,2015_WC_M_400.json
+2015,WC,M,400,SF,2,2,Semifinals [ edit | edit source ] Qualification: Best 2 (Q) and next 2 fastest (q) qualify for the next round.,2015_WC_M_400.json
+2015,WC,M,400H,H,4,4,Heats [ edit | edit source ] Qualification: Best 4 (Q) and next 4 fastest (q) qualify for the next round.,2015_WC_M_400H.json
+2015,WC,M,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2015_WC_M_400H.json
+2015,WC,M,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 5 fastest (q) advanced to the final.,2015_WC_M_5000.json
+2015,WC,M,800,H,3,6,Heats [ edit | edit source ] Qualification: Best 3 (Q) and next 6 fastest (q) qualify for the next round.,2015_WC_M_800.json
+2015,WC,M,800,SF,2,2,Semifinals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the final .,2015_WC_M_800.json
+2016,OG,F,100H,H,3,6,Heats [ edit | edit source ] Qualification rule: first 3 of each heat (Q) plus the 6 fastest times (q) qualified.,2016_OG_F_100H.json
+2016,OG,F,100m,P,2,2,Qualification rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2016_OG_F_100m.json
+2016,OG,F,100m,H,2,8,Heats [ edit | edit source ] Qualification rule: first 2 of each heat (Q) plus the 8 fastest times (q) qualified.,2016_OG_F_100m.json
+2016,OG,F,1500,H,6,6,Heats [ edit | edit source ] Qualification rule: first 6 in each heat (Q) and the next 6 fastest times (q) qualified.,2016_OG_F_1500.json
+2016,OG,F,200,H,2,6,Heats [ edit | edit source ] Qualification rule: first 2 of each heat (Q) plus the 6 fastest times (q) qualified.,2016_OG_F_200.json
+2016,OG,F,200,SF,2,2,Semifinal [ edit | edit source ] Qualification rules: First 2 in each heat (Q) and the next 2 fastest (q) advance to the Final.,2016_OG_F_200.json
+2016,OG,F,3000SC,H,3,6,Round 1 [ edit | edit source ] Qualification rule: First 3 in each heat (Q) and the next 6 fastest (q) advance to the Final.,2016_OG_F_3000SC.json
+2016,OG,F,400H,H,3,6,Heats [ edit | edit source ] Qualification rule: first 3 of each heat (Q) plus the 6 fastest times (q) qualified.,2016_OG_F_400H.json
+2016,OG,F,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2016_OG_F_400H.json
+2016,OG,M,100m,P,2,2,Qualification rules: First 2 in each heat (Q) and the next 2 fastest (q) advance to Round 1.,2016_OG_M_100m.json
+2016,OG,M,100m,H,2,8,Heats [ edit | edit source ] Qualification rules: First 2 in each heat (Q) and the next 8 fastest (q) advance to the Semifinals.,2016_OG_M_100m.json
+2016,OG,M,100m,SF,2,2,Semifinals [ edit | edit source ] Qualification Rules: First 2 in each heat (Q) and the next 2 fastest (q) advance to the Final.,2016_OG_M_100m.json
+2016,OG,M,110H,H,4,4,Round 1 [ edit | edit source ] Qualification rule: first 4 of each heat (Q) plus the 4 fastest times (q) qualified.,2016_OG_M_110H.json
+2016,OG,M,200,QF,2,4,Quarterfinals [ edit | edit source ] Qualification rules: First 2 in each heat (Q) and the next 4 fastest (q) advance to the semifinals.,2016_OG_M_200.json
+2016,OG,M,200,SF,2,2,Semifinals [ edit | edit source ] Qualification rules: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final.,2016_OG_M_200.json
+2016,OG,M,400,H,3,3,Round 1 [ edit | edit source ] Qualification rule: first 3 of each heat (Q) plus the 3 fastest times (q) qualified.,2016_OG_M_400.json
+2016,OG,M,400H,QF,3,6,Quarterfinals [ edit | edit source ] Qualification rules: first 3 of each heat (Q) plus the 6 fastest times (q) qualified.,2016_OG_M_400H.json
+2016,OG,M,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification rules: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2016_OG_M_400H.json
+2016,OG,M,5000,H,5,5,Heats [ edit | edit source ] Qualification rules: First 5 in each heat (Q) and the next 5 fastest (q) advance to the Final.,2016_OG_M_5000.json
+2016,OG,M,800,H,3,3,Round 1 [ edit | edit source ] Qualification rule: First 3 in each heat (Q) and the next 3 fastest (q) advance to the Semifinals.,2016_OG_M_800.json
+2016,OG,M,800,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: First 2 in each heat (Q) and the next 2 fastest (q) advance to the Final.,2016_OG_M_800.json
+2019,WC,F,100H,H,4,4,Heats [ edit | edit source ] The first four in each heat (Q) and the next four fastest (q) qualified for the semi-final.,2019_WC_F_100H.json
+2019,WC,F,100H,SF,2,2,Semi-finals [ edit | edit source ] The first two in each heat (Q) and the next two fastest (q) qualified for the final.,2019_WC_F_100H.json
+2019,WC,F,100m,H,3,6,Heats [ edit | edit source ] The first 3 in each heat (Q) and the next six fastest (q) qualified for the semifinals.,2019_WC_F_100m.json
+2019,WC,F,100m,SF,2,2,Semi-finals [ edit | edit source ] Video on YouTube Official Video The first two in each heat (Q) and the next two fastest (q) qualify for the final.,2019_WC_F_100m.json
+2019,WC,F,1500,H,6,6,Heats [ edit | edit source ] The first six in each heat (Q) and the next six fastest (q) qualified for the semi-finals.,2019_WC_F_1500.json
+2019,WC,F,1500,SF,5,2,Semi-finals [ edit | edit source ] The first 5 in each heat (Q) and the next two fastest (q) qualified for the final.,2019_WC_F_1500.json
+2019,WC,F,200,H,3,6,Heats [ edit | edit source ] The first three in each heat (Q) and the next six fastest (q) qualify for the semifinal.,2019_WC_F_200.json
+2019,WC,F,200,SF,2,2,Semi-finals [ edit | edit source ] The first two in each heat (Q) and the next two fastest (q) qualified for the final.,2019_WC_F_200.json
+2019,WC,F,3000SC,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 6 fastest (q) advanced to the final .,2019_WC_F_3000SC.json
+2019,WC,F,400,H,3,6,Heats [ edit | edit source ] The first three in each heat (Q) and the next six fastest (q) qualified for the final.,2019_WC_F_400.json
+2019,WC,F,400,SF,2,2,Semi-finals [ edit | edit source ] Video on YouTube Official Video The first two in each heat (Q) and the next two fastest (q) qualified for the final.,2019_WC_F_400.json
+2019,WC,F,400H,H,4,4,The first four athletes in each heat (Q) and the next four fastest athletes overall (q) qualified for the semifinal.,2019_WC_F_400H.json
+2019,WC,F,400H,SF,2,2,The first two athletes in each heat (Q) and the next two fastest athletes overall (q) qualified for the final.,2019_WC_F_400H.json
+2019,WC,F,5000,H,5,5,Heats [ edit | edit source ] The first five in each heat (Q) and the next five fastest (q) qualified for the final.,2019_WC_F_5000.json
+2019,WC,F,800,H,3,6,Heats [ edit | edit source ] Qualification: First 3 in each heat (Q) and the next 6 fastest (q) advanced to the semi-finals .,2019_WC_F_800.json
+2019,WC,F,800,SF,2,2,Semi-finals [ edit | edit source ] Video on YouTube Official Video The first 2 in each heat (Q) and the next two fastest (q) qualified for the final.,2019_WC_F_800.json
+2019,WC,M,100m,P,1,5,Preliminary round [ edit | edit source ] The first athlete in each heat (Q) and the next five fastest (q) qualified for the first round proper.,2019_WC_M_100m.json
+2019,WC,M,100m,H,3,6,Heats [ edit | edit source ] The first 3 in each heat (Q) and the next six fastest (q) qualified for the semifinals.,2019_WC_M_100m.json
+2019,WC,M,100m,SF,2,2,Semi-finals [ edit | edit source ] Video on YouTube Official Video The first 2 in each heat (Q) and the next two fastest (q) qualified for the final.,2019_WC_M_100m.json
+2019,WC,M,110H,H,4,4,Heats [ edit | edit source ] The first four in each heat (Q) and the next four fastest (q) qualified for the semi-finals.,2019_WC_M_110H.json
+2019,WC,M,110H,SF,2,2,Semi-finals [ edit | edit source ] The first two in each heat (Q) and the next two fastest (q) qualify for the final.,2019_WC_M_110H.json
+2019,WC,M,1500,H,6,6,Heats [ edit | edit source ] The first six in each heat (Q) and the next six fastest (q) qualified for the semi-finals.,2019_WC_M_1500.json
+2019,WC,M,1500,SF,5,2,Semi-finals [ edit | edit source ] The first five in each heat (Q) and the next two fastest (q) qualified for the final.,2019_WC_M_1500.json
+2019,WC,M,200,H,3,3,Heats [ edit | edit source ] The first three in each heat (Q) and the next three fastest (q) qualified for the semifinals.,2019_WC_M_200.json
+2019,WC,M,200,SF,2,2,Semi-finals [ edit | edit source ] Video on YouTube Official Video The first 2 in each heat (Q) and the next two fastest (q) qualified for the final.,2019_WC_M_200.json
+2019,WC,M,3000SC,H,3,6,Heats [ edit | edit source ] The first three in each heat (Q) and the next six fastest (q) qualified for the final.,2019_WC_M_3000SC.json
+2019,WC,M,400,H,3,6,Heats [ edit | edit source ] The first three in each heat (Q) and the next six fastest (q) qualified for the semifinal.,2019_WC_M_400.json
+2019,WC,M,400,SF,2,2,Semi-finals [ edit | edit source ] The first two in each heat (Q) and the next two fastest (q) qualified for the final.,2019_WC_M_400.json
+2019,WC,M,400H,H,4,4,Heats [ edit | edit source ] Qualification: First 4 in each heat (Q) and the next 4 fastest (q) advanced to the semi-finals .,2019_WC_M_400H.json
+2019,WC,M,400H,SF,2,2,Semi-finals [ edit | edit source ] Qualification: First 2 in each heat (Q) and the next 2 fastest (q) advanced to the Final .,2019_WC_M_400H.json
+2019,WC,M,5000,H,5,5,Heats [ edit | edit source ] Qualification: First 5 in each heat (Q) and the next 5 fastest (q) advanced to the final .,2019_WC_M_5000.json
+2019,WC,M,800,H,3,6,Heats [ edit | edit source ] The first 3 in each heat (Q) and the next six fastest (q) qualified for the semifinals.,2019_WC_M_800.json
+2019,WC,M,800,SF,2,2,Semi-finals [ edit | edit source ] The first two in each heat (Q) and the next two fastest (q) qualified for the final.,2019_WC_M_800.json
+2021,OG,F,100H,H,4,4,Round 1 [ edit | edit source ] Qualification Rules: First 4 in each heat (Q) and the next 4 fastest (q) advance to the semifinals.,2021_OG_F_100H.json
+2021,OG,F,100H,SF,2,2,Semifinals [ edit | edit source ] Qualification rules: First 2 in each heat (Q) and the next 2 fastest (q) advance to the finals.,2021_OG_F_100H.json
+2021,OG,F,100m,P,3,1,Qualification rule: first 3 of each heat (Q) plus the fastest time (q) qualified.,2021_OG_F_100m.json
+2021,OG,F,100m,H,3,3,Heats [ edit | edit source ] Qualification Rules: First 3 in each heat (Q) and the next 3 fastest (q) advance to the Semifinals.,2021_OG_F_100m.json
+2021,OG,F,100m,SF,2,2,Semi-finals [ edit | edit source ] Qualification Rules: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final.,2021_OG_F_100m.json
+2021,OG,F,1500,H,6,6,Heats [ edit | edit source ] Qualification rule: first 6 in each heat (Q) and the next 6 fastest times (q) qualified.,2021_OG_F_1500.json
+2021,OG,F,1500,SF,5,2,Semifinals [ edit | edit source ] Qualification rule: first 5 in each heat (Q) and the next 2 fastest times (q) qualified.,2021_OG_F_1500.json
+2021,OG,F,200,H,3,3,Round 1 [ edit | edit source ] Qualification rule: first three finishers of each heat (Q) plus the next three fastest times (q) qualify to the semifinals.,2021_OG_F_200.json
+2021,OG,F,200,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2021_OG_F_200.json
+2021,OG,F,3000SC,H,3,6,Round 1 [ edit | edit source ] Qualification rule: First 3 in each heat (Q) and the next 6 fastest (q) advance to the Final.,2021_OG_F_3000SC.json
+2021,OG,F,400,H,3,6,Round 1 [ edit | edit source ] Qualification rule: first three finishers of each heat (Q) plus the next six fastest times (q) qualify to the semifinals.,2021_OG_F_400.json
+2021,OG,F,400,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: first two finishers of each heat (Q) plus the next two fastest times (q) qualify to the final.,2021_OG_F_400.json
+2021,OG,F,400H,H,4,4,The first four athletes in each heat (Q) and the next four fastest athletes overall (q) qualified to the semi-finals.,2021_OG_F_400H.json
+2021,OG,F,400H,SF,2,2,The first two athletes in each heat (Q) and the next two fastest athletes overall (q) qualified for the final.,2021_OG_F_400H.json
+2021,OG,F,5000,H,5,5,Round 1 [ edit | edit source ] Qualification Rules: First 5 in each heat (Q) and the next 5 fastest (q) advance to the Final.,2021_OG_F_5000.json
+2021,OG,F,800,H,3,6,Heats [ edit | edit source ] Progression rules: First 3 in each heat (Q) and the next 6 fastest (q) advance to the Semifinals.,2021_OG_F_800.json
+2021,OG,F,800,SF,2,2,Semifinals [ edit | edit source ] Progression rules: First 2 in each heat (Q) and the next 2 fastest (q) advance to the Final.,2021_OG_F_800.json
+2021,OG,M,100m,P,3,1,Preliminaries [ edit | edit source ] Qualification Rules: First 3 in each heat (Q) and the next 1 fastest (q) advance to Round 1.,2021_OG_M_100m.json
+2021,OG,M,100m,H,3,3,Round 1 [ edit | edit source ] Qualification Rules: First 3 in each heat (Q) and the next 3 fastest (q) advance to the semifinals.,2021_OG_M_100m.json
+2021,OG,M,100m,SF,2,2,Semifinals [ edit | edit source ] Qualification Rules: First 2 in each heat (Q) and the next 2 fastest (q) advance to the Final.,2021_OG_M_100m.json
+2021,OG,M,110H,H,4,4,Round 1 [ edit | edit source ] Qualification Rules: First 4 in each heat (Q) and the next 4 fastest (q) advance to the Semifinals.,2021_OG_M_110H.json
+2021,OG,M,110H,SF,2,2,Semifinals [ edit | edit source ] Qualification Rules: First 2 in each heat (Q) and the next two fastest (q) advance to the final.,2021_OG_M_110H.json
+2021,OG,M,200,H,3,3,Round 1 [ edit | edit source ] Qualification Rules: First 3 in each heat (Q) and the next 3 fastest (q) advance to Semifinals.,2021_OG_M_200.json
+2021,OG,M,200,SF,2,2,Semifinals [ edit | edit source ] Qualification rules: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final.,2021_OG_M_200.json
+2021,OG,M,3000SC,H,3,6,Heats [ edit | edit source ] Note: First 3 in each heat (Q) and the next 6 fastest (q) advance to the Final.,2021_OG_M_3000SC.json
+2021,OG,M,400,H,3,6,Round 1 [ edit | edit source ] Qualification rule: first 3 of each heat (Q) plus the 6 fastest times (q) qualified.,2021_OG_M_400.json
+2021,OG,M,400,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2021_OG_M_400.json
+2021,OG,M,400H,H,4,4,Round 1 [ edit | edit source ] Qualification rule: first 4 of each heat (Q) plus the 4 fastest times (q) qualified.,2021_OG_M_400H.json
+2021,OG,M,400H,SF,2,2,Semifinals [ edit | edit source ] Qualification rule: first 2 of each heat (Q) plus the 2 fastest times (q) qualified.,2021_OG_M_400H.json
+2021,OG,M,5000,H,5,5,Round 1 [ edit | edit source ] Qualification Rules: First 5 in each heat (Q) and the next 5 fastest (q) advance to the Final.,2021_OG_M_5000.json
+2021,OG,M,800,H,3,6,Round 1 [ edit | edit source ] Qualification Rules: First 3 in each heat (Q) and the next 6 fastest (q) advance to the semifinals.,2021_OG_M_800.json
+2021,OG,M,800,SF,2,2,Semifinals [ edit | edit source ] Progression rules: First 2 in each heat (Q) and the next 2 fastest (q) advance to the final.,2021_OG_M_800.json
+2022,WC,F,100H,H,3,6,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 6 fastest (q) qualify to the semi-finals.,2022_WC_F_100H.json
+2022,WC,F,100H,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualified to the final.,2022_WC_F_100H.json
+2022,WC,F,100m,H,3,3,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 3 fastest (q) qualify to the semi-finals.,2022_WC_F_100m.json
+2022,WC,F,1500,H,6,6,Heats [ edit | edit source ] The first 6 athletes in each heat (Q) and the next 6 fastest (q) qualify for the heats.,2022_WC_F_1500.json
+2022,WC,F,1500,SF,5,2,Semi-finals [ edit | edit source ] The first 5 athletes in each heat (Q) and the next 2 fastest (q) qualify for the final.,2022_WC_F_1500.json
+2022,WC,F,200,H,3,6,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 6 fastest (q) qualify for the semi-finals.,2022_WC_F_200.json
+2022,WC,F,200,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualify for the final.,2022_WC_F_200.json
+2022,WC,F,3000SC,H,3,6,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 6 fastest (q) qualified to the final.,2022_WC_F_3000SC.json
+2022,WC,F,400,H,3,6,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 6 fastest (q) qualify for the heats.,2022_WC_F_400.json
+2022,WC,F,400H,H,4,4,Twenty-four athletes advanced to the next round: the first four athletes in each heat (Q) and the next four fastest athletes overall (q) qualified for the semi-finals.,2022_WC_F_400H.json
+2022,WC,F,400H,SF,2,2,"Eight athletes, the first two athletes in each heat (Q) and the next two fastest athletes overall (q), qualified for the final.",2022_WC_F_400H.json
+2022,WC,F,5000,H,5,5,Heats [ edit | edit source ] The first 5 athletes in each heat (Q) and the next 5 fastest (q) qualify for the final.,2022_WC_F_5000.json
+2022,WC,F,800,H,3,6,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 6 fastest (q) qualify to the semi-finals.,2022_WC_F_800.json
+2022,WC,F,800,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualify to the final.,2022_WC_F_800.json
+2022,WC,M,100m,P,2,6,The first 2 athletes in each heat (Q) and the next 6 fastest (q) qualified for the round 1.,2022_WC_M_100m.json
+2022,WC,M,100m,H,3,3,The first 3 athletes in each heat (Q) and the next 3 fastest (q) qualified for the semi-final.,2022_WC_M_100m.json
+2022,WC,M,100m,SF,2,2,The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualified for the final.,2022_WC_M_100m.json
+2022,WC,M,110H,H,4,4,Heats [ edit | edit source ] The first 4 athletes in each heat (Q) and the next 4 fastest (q) qualify to the semi-finals.,2022_WC_M_110H.json
+2022,WC,M,110H,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualify to the finals.,2022_WC_M_110H.json
+2022,WC,M,1500,SF,5,2,Semi-finals [ edit | edit source ] The first five in each heat (Q) and the next two fastest (q) qualify for the final.,2022_WC_M_1500.json
+2022,WC,M,200,H,3,3,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 3 fastest (q) qualify for the semi-finals.,2022_WC_M_200.json
+2022,WC,M,200,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualify for the final.,2022_WC_M_200.json
+2022,WC,M,3000SC,H,3,6,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 6 fastest (q) qualified to the final.,2022_WC_M_3000SC.json
+2022,WC,M,400,H,3,6,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 6 fastest (q) qualify for the heats.,2022_WC_M_400.json
+2022,WC,M,400,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualify to the final.,2022_WC_M_400.json
+2022,WC,M,400H,H,4,4,Heats [ edit | edit source ] The first 4 athletes in each heat (Q) and the next 4 fastest (q) qualify to the semi-finals.,2022_WC_M_400H.json
+2022,WC,M,5000,H,5,5,Heats [ edit | edit source ] The first 5 athletes in each heat (Q) and the next 5 fastest (q) qualify for the final.,2022_WC_M_5000.json
+2022,WC,M,800,H,3,6,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 6 fastest (q) qualify for the semi-finals.,2022_WC_M_800.json
+2022,WC,M,800,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualify for the finals.,2022_WC_M_800.json
+2023,WC,F,100H,H,4,4,The first 4 athletes in each heat (Q) and the next 4 fastest (q) qualify for the semi-final.,2023_WC_F_100H.json
+2023,WC,F,100H,SF,2,2,The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualified for the final.,2023_WC_F_100H.json
+2023,WC,F,100m,H,3,3,The first 3 athletes in each heat (Q) and the next 3 fastest (q) qualified for the semi-final.,2023_WC_F_100m.json
+2023,WC,F,100m,SF,2,2,The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualified for the final.,2023_WC_F_100m.json
+2023,WC,F,1500,H,6,0,Heats [ edit | edit source ] First 6 of each heat (Q) qualified to the semi-finals.,2023_WC_F_1500.json
+2023,WC,F,1500,SF,6,0,Semi-finals [ edit | edit source ] First 6 of each semi-final (Q) qualified to the final.,2023_WC_F_1500.json
+2023,WC,F,200,H,3,6,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 6 fastest (q) qualify for the semi-finals.,2023_WC_F_200.json
+2023,WC,F,200,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualify for the final.,2023_WC_F_200.json
+2023,WC,F,3000SC,H,5,0,Heats [ edit | edit source ] The first 5 athletes in each heat (Q) qualify to the final.,2023_WC_F_3000SC.json
+2023,WC,F,400,H,3,6,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 6 fastest (q) qualify for the semi-finals.,2023_WC_F_400.json
+2023,WC,F,400,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualify for the final.,2023_WC_F_400.json
+2023,WC,F,400H,H,4,4,The first four athletes in each heat (Q) and the next four fastest athletes overall (q) qualified for the semi-finals.,2023_WC_F_400H.json
+2023,WC,F,400H,SF,2,2,The first two athletes in each heat (Q) and the next two fastest athletes overall (q) qualified for the final.,2023_WC_F_400H.json
+2023,WC,F,5000,H,8,0,Heats [ edit | edit source ] First 8 of each heat (Q) qualified to the final.,2023_WC_F_5000.json
+2023,WC,F,800,H,3,3,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 3 fastest (q) qualified for the semi-finals.,2023_WC_F_800.json
+2023,WC,F,800,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualified for the final.,2023_WC_F_800.json
+2023,WC,M,100m,P,2,2,The first two athletes in each heat (Q) and the next two fastest (q) qualified for round 1.,2023_WC_M_100m.json
+2023,WC,M,100m,H,3,3,The first 3 athletes in each heat (Q) and the next 3 fastest (q) qualified for the semi-finals.,2023_WC_M_100m.json
+2023,WC,M,100m,SF,2,2,The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualified for the final.,2023_WC_M_100m.json
+2023,WC,M,110H,H,4,4,The first 4 athletes in each heat (Q) and the next 4 fastest (q) qualified for the semi-final.,2023_WC_M_110H.json
+2023,WC,M,110H,SF,2,2,The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualified for the final.,2023_WC_M_110H.json
+2023,WC,M,1500,H,6,0,Heats [ edit | edit source ] First 6 of each heat (Q) qualify to the semi-finals.,2023_WC_M_1500.json
+2023,WC,M,1500,SF,6,0,Semi-finals [ edit | edit source ] First 6 of each semi-final (Q) qualify to the final.,2023_WC_M_1500.json
+2023,WC,M,200,H,3,3,The first 3 athletes in each heat (Q) and the next 3 fastest (q) qualified for the semi-final.,2023_WC_M_200.json
+2023,WC,M,200,SF,2,2,The first 2 athletes in each heat (Q) and the next 2 fastest (q) will qualify for the final.,2023_WC_M_200.json
+2023,WC,M,3000SC,H,5,0,Heats [ edit | edit source ] The first 5 athletes in each heat (Q) qualify to the final.,2023_WC_M_3000SC.json
+2023,WC,M,400,H,3,6,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 6 fastest (q) qualify for the semi-finals.,2023_WC_M_400.json
+2023,WC,M,400,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualify for the final.,2023_WC_M_400.json
+2023,WC,M,400H,H,4,4,Heats [ edit | edit source ] The first four athletes in each heat (Q) and the next four fastest (q) qualified to the semi-finals.,2023_WC_M_400H.json
+2023,WC,M,400H,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualified to the final.,2023_WC_M_400H.json
+2023,WC,M,5000,H,8,0,Heats [ edit | edit source ] The first 8 athletes in each heat (Q) qualified for the final.,2023_WC_M_5000.json
+2023,WC,M,800,H,3,3,Heats [ edit | edit source ] The first 3 athletes in each heat (Q) and the next 3 fastest (q) qualify for the semi-finals.,2023_WC_M_800.json
+2023,WC,M,800,SF,2,2,Semi-finals [ edit | edit source ] The first 2 athletes in each heat (Q) and the next 2 fastest (q) qualify for the final.,2023_WC_M_800.json
+2025,WC,F,100H,H,3,6,The first three athletes in each heat (Q) and the next six fastest (q) qualified for the semi-finals.,2025_WC_F_100H.json
+2025,WC,F,100H,SF,2,2,The first two athletes in each heat (Q) and the next two fastest (q) qualified for the inal.,2025_WC_F_100H.json
+2025,WC,F,100m,H,3,3,The first three athletes in each heat (Q) and the next three fastest (q) qualified for the semi-finals.,2025_WC_F_100m.json
+2025,WC,F,100m,SF,2,2,The first two athletes in each heat (Q) and the next two fastest (q) qualified for the final.,2025_WC_F_100m.json
+2025,WC,F,1500,H,6,0,The first six athletes in each heat (Q) qualified for the semi-finals.,2025_WC_F_1500.json
+2025,WC,F,1500,SF,6,0,The first six athletes in each heat (Q) qualified for the final.,2025_WC_F_1500.json
+2025,WC,F,200,H,3,6,The first three athletes in each heat (Q) and the next six fastest (q) qualified for the semi-finals.,2025_WC_F_200.json
+2025,WC,F,200,SF,2,3,The first two athletes in each heat (Q) and the next three fastest (q) qualified for the final.,2025_WC_F_200.json
+2025,WC,F,3000SC,H,5,0,The first five athletes in each heat (Q) qualified for the final.,2025_WC_F_3000SC.json
+2025,WC,F,400,H,3,6,The first three athletes in each heat (Q) and the six fastest (q) qualified for the semi-finals.,2025_WC_F_400.json
+2025,WC,F,400,SF,2,2,The first two athletes in each heat (Q) and the two fastest (q) qualified for the final.,2025_WC_F_400.json
+2025,WC,F,400H,H,4,4,"Twenty-four athletes, the first four athletes in each heat (Q) and the next four fastest athletes overall (q), qualified for the semi-finals.",2025_WC_F_400H.json
+2025,WC,F,400H,SF,2,2,"Eight athletes, the first two athletes in each heat (Q) and the next two fastest athletes overall (q), qualified for the final.",2025_WC_F_400H.json
+2025,WC,F,5000,H,8,0,The first eight athletes in each heat (Q) qualify for the final.,2025_WC_F_5000.json
+2025,WC,F,800,H,3,3,The first three athletes in each heat (Q) and the three fastest (q) qualified for the semi-finals.,2025_WC_F_800.json
+2025,WC,F,800,SF,2,2,The first two athletes in each heat (Q) and the two fastest (q) qualified for the final.,2025_WC_F_800.json
+2025,WC,M,100m,P,2,2,The first two athletes in each heat (Q) and the next two fastest (q) qualified for round 1.,2025_WC_M_100m.json
+2025,WC,M,100m,H,3,3,The first three athletes in each heat (Q) and the next three fastest (q) qualified for the semi-finals.,2025_WC_M_100m.json
+2025,WC,M,100m,SF,2,2,The first two athletes in each heat (Q) and the next two fastest (q) qualified for the final.,2025_WC_M_100m.json
+2025,WC,M,110H,H,4,4,The first four athletes in each heat (Q) and the next four fastest (q) qualified to the semi-finals.,2025_WC_M_110H.json
+2025,WC,M,110H,SF,2,2,The first two athletes in each heat (Q) and the next two fastest (q) qualified to the final.,2025_WC_M_110H.json
+2025,WC,M,1500,H,6,0,The first six athletes in each heat (Q) qualified for the semi-finals.,2025_WC_M_1500.json
+2025,WC,M,1500,SF,6,0,The first six athletes in each heat (Q) qualified for the final.,2025_WC_M_1500.json
+2025,WC,M,200,H,3,6,The first three athletes in each heat (Q) and the next six fastest (q) qualified for the semi-finals.,2025_WC_M_200.json
+2025,WC,M,200,SF,2,2,The first two athletes in each heat (Q) and the next two fastest (q) qualified for the final.,2025_WC_M_200.json
+2025,WC,M,3000SC,H,5,0,The first five athletes in each heat (Q) qualified for the final.,2025_WC_M_3000SC.json
+2025,WC,M,400,H,3,6,The first three athletes in each heat (Q) and the six fastest (q) qualify for the semi-finals.,2025_WC_M_400.json
+2025,WC,M,400,SF,2,2,The first two athletes in each heat (Q) and the two fastest (q) qualified for the final.,2025_WC_M_400.json
+2025,WC,M,400H,H,4,4,The first four athletes in each heat (Q) and the next four fastest (q) qualified for the semi-finals.,2025_WC_M_400H.json
+2025,WC,M,400H,SF,2,2,The first two athletes in each heat (Q) and the next two fastest (q) qualified for the final.,2025_WC_M_400H.json
+2025,WC,M,5000,H,8,0,The first eight athletes in each heat (Q) qualified for the final.,2025_WC_M_5000.json
+2025,WC,M,800,H,3,3,The first three athletes in each heat (Q) and the three fastest (q) qualified for the semi-finals.,2025_WC_M_800.json
+2025,WC,M,800,SF,2,2,The first two athletes in each heat (Q) and the two fastest (q) qualified for the final.,2025_WC_M_800.json

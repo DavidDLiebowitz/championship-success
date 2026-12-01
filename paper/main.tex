@@ -1,0 +1,54 @@
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}\onehalfspacing
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,longtable,threeparttable,array,multirow}
+\usepackage{placeins}
+\usepackage{graphicx}\graphicspath{{../output/figures/}}
+\usepackage{caption}\captionsetup{font=small,labelfont=bf}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{xcolor}
+\usepackage[en-US]{datetime2} % format date
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}   % wrapping label column for tables
+\input{numbers.tex}
+\input{numbers_rules.tex}
+
+\title{Making the Final: \\ Persistence and Performance after a Narrow Success in Elite Athletics\thanks{%
+Data compiled from multiple public repositories described in the paper. Replication code and data construction scripts are available at \todo{OSF/Drive link}. Analyses were conducted in R~4.6.1 with \texttt{rdrobust}, \texttt{rddensity}, \texttt{rdlocrand}, and \texttt{RDHonest}. I used Anthropic's Claude (Opus 5.5) to write code for collecting, cleaning, linking and analyzing the data, and to draft and edit text. I designed the study, made the substantive data and analytic decisions, verified the ambiguous qualification cases by hand, reviewed the code, and revised and edited all text. Separately, Claude sessions with no access to the project files independently audited the documented data-construction procedures against public sources, and blindly re-coded a random sample of the hand-verified cases (the audit report and agreement rates are in the replication materials). This research did not receive any specific support from funding agencies in the public, commercial, or not-for-profit sectors. All errors are my own.}}
+\author{David D. Liebowitz \\
+		\textit{University of Oregon}}
+\date{\today}
+
+\begin{document}
+	\DTMlangsetup{showdayofmonth=false}
+\singlespacing % title page single-spaced so it fits on one page
+\maketitle
+
+\begin{abstract}
+\noindent \input{sections/abstract.tex}
+
+\medskip
+\noindent \textbf{JEL codes:} D91, J24, L83, Z22. \quad \textbf{Keywords:} success, motivation, persistence, regression discontinuity, tournaments.
+\end{abstract}
+\thispagestyle{empty}
+\clearpage
+\onehalfspacing
+
+\input{sections/intro.tex}
+\input{sections/setting.tex}
+\input{sections/data.tex}
+\input{sections/design.tex}
+\input{sections/results.tex}
+\input{sections/discussion.tex}
+
+\clearpage
+\bibliographystyle{chicago}
+\bibliography{references}
+
+\clearpage
+\appendix
+\input{sections/appendix.tex}
+\end{document}

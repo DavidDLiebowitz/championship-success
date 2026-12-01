@@ -1,0 +1,22 @@
+case_id,comp_year,comp_type,sex,discipline,round,heat,athlete,mismatch
+C01,1999,WC,M,110H,SF,1,Peter COGHLAN,"faster than cutoff (13.35 vs 13.40), did not advance"
+C02,2008,OG,F,1500,H,1,Anna MISHCHENKO,"slower than cutoff (4:05.61 vs 4:04.66), advanced"
+C03,2007,WC,M,1500,SF,1,Juan Carlos HIGUERO,advanced while slower than non-advancers (presumed referee/jury)
+C04,2009,WC,M,5000,H,1,Ali ABDOSH,advanced while slower than non-advancers (presumed referee/jury)
+C05,2007,WC,F,1500,SF,1,Hilary STELLINGWERFF,"5th as listed (automatic under 5+2), did not advance"
+C06,2011,WC,F,800,SF,1,Jennifer MEADOWS,"2nd as listed (automatic under 2+2), did not advance"
+C07,2011,WC,M,100m,SF,1,Daniel BAILEY,"advanced with a time equal to the cutoff (10.14, tie with Bledman)"
+C08,2015,WC,M,100m,SF,1,Bingtian SU,advanced with a time equal to the cutoff (9.99)
+C09,2023,WC,F,100m,SF,1,Ewa SWOBODA,advanced with a time equal to the cutoff (11.01)
+C10,2016,OG,F,400,H,2,Tamara SALAŠKI,"2nd as listed (automatic under 2+8), did not advance"
+C11,2016,OG,M,110H,H,3,"Antonio ALKANA, Petr SVOBODA","slower than cutoff, advanced"
+C12,2012,OG,F,400H,H,4,Angela MOROŞANU,"4th as listed (automatic under 4+4), did not advance"
+C13,2011,WC,M,110H,H,4,Erik BALNUWEIT,"faster than cutoff (13.56 vs 13.57), did not advance"
+C14,2008,OG,F,800,H,5,Hazel CLARK,"faster than cutoff (2:01.59 vs 2:01.91), did not advance"
+C15,1993,WC,M,3000SC,H,2,Marc DAVIS,"slower than cutoff under 4+3, advanced"
+C16,1991,WC,M,1500,H,3,Alemayehu ROBA,"faster than cutoff under 6+7, did not advance"
+C17,2001,WC,M,100m,H,10,Tim MONTGOMERY,later-DQ advancer; original mark lost
+C18,2001,WC,F,400,H,1,Natallia SALAHUB,later-DQ advancer; original mark lost
+C19,1999,WC,M,1500,H,3,Ibrahim Mohamed ADEN,later-DQ advancer; original mark lost
+C20,1996,OG,F,100H,H,1,Natalya SHEKHODANOVA,later-DQ advancer; original mark lost
+C21,1993,WC,F,800,H,3,Liliya NURUTDINOVA,later-DQ advancer; original mark lost
